@@ -45,13 +45,13 @@
       {
         "category": "Security & Compliance",
         "score": 4,
-        "rationale": "Microsoft shows strong enterprise security and compliance maturity through Purview, Copilot privacy controls, and broad framework coverage, but this topic has no single direct analyst MQ anchor and the evidence here is product- and trust-material based rather than undisputed category-best proof. The result is a strong 4 rather than a 5.",
-        "reasoning": "Recent Microsoft sources point to a broad, enterprise-grade stack: Microsoft Purview is positioned for data security and compliance, and Microsoft documents privacy/security controls for Microsoft 365 Copilot. Additional security materials explicitly reference alignment with frameworks such as ISO/IEC 27001 and SOC 2 in Microsoft's security guidance, reinforcing compliance depth. The evidence is recent and clearly on-topic, but because this topic has no dedicated analyst MQ and the cited evidence is primarily first-party documentation rather than a direct market-leadership category, the score should stop at 4 under the no-MQ ceiling guidance. Microsoft looks mature and comprehensive here, not merely emerging or adequate.",
-        "evidence": "Microsoft Learn describes Microsoft Purview as covering data security and compliance capabilities. Microsoft documents data, privacy, and security controls for Microsoft 365 Copilot. Microsoft Security guidance says teams often evaluate NIST alongside frameworks such as ISO/IEC 27001 and SOC 2.",
+        "rationale": "Microsoft has a very strong enterprise security and compliance stack with broad documentation, compliance tooling, and 2026 product updates, but this topic has no dedicated analyst MQ and therefore defaults below 5 absent truly undisputed category-defining evidence.",
+        "reasoning": "Microsoft's first-party compliance hub explicitly highlights network security, audit logging and monitoring, and encryption/key management, indicating mature enterprise controls. The Copilot privacy documentation directly addresses regulatory compliance requirements and privacy controls for Microsoft 365 Copilot, showing Microsoft is extending governance into AI products rather than treating it as a separate afterthought. Recent 2026 security blog updates also show Microsoft Purview expanding visibility to Anthropic Claude usage for security and compliance teams. Because this topic has no dedicated analyst MQ and the evidence is strong but mainly first-party, a 4 fits the rubric better than a 5.",
+        "evidence": "Microsoft Compliance documentation lists network security, audit logging and monitoring, and encryption and key management. Microsoft's Copilot privacy documentation addresses regulatory compliance requirements and privacy controls for Microsoft 365 Copilot. A May 2026 Microsoft Security update says Microsoft Purview visibility extends to Anthropic Claude so security and compliance teams can detect and investigate usage.",
         "sources": [
-          "https://learn.microsoft.com/en-us/purview/purview",
-          "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy",
-          "https://www.microsoft.com/en-us/security/business/security-101/what-is-nist-compliance"
+          "https://learn.microsoft.com/en-us/compliance/",
+          "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+          "https://www.microsoft.com/en-us/security/blog/2026/05/21/whats-new-in-microsoft-security-may-2026/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -61,13 +61,13 @@
       {
         "category": "Deployment & Operations",
         "score": 4,
-        "rationale": "Microsoft has a strong deployment and operations posture through Azure Arc, Azure DevOps, and release-management tooling spanning hybrid and disconnected scenarios. It scores 4 because the product breadth and operational depth are strong and current, though this topic has no dedicated MQ and the evidence does not justify an exceptional 5.",
-        "reasoning": "Azure Arc documentation emphasizes management across heterogeneous environments and explicitly notes the challenge of different tools and operational models, positioning Arc as Microsoft's answer for hybrid operations. Azure Arc-enabled servers support many operational functions once connected, while Azure DevOps highlights agile planning, CI/CD, and collaboration, giving Microsoft a broad operational toolchain. Microsoft also documents disconnected operations for Azure Local VMs enabled by Azure Arc, showing practical support for constrained enterprise environments. Taken together, that is enterprise-proven and broad, but under the no-MQ ceiling and based on the evidence surfaced, 4 is the right maturity level.",
-        "evidence": "Azure Arc overview says each environment and cloud has its own management tools and operational models, positioning Azure Arc for cross-environment management. Azure Arc-enabled servers documentation says connected machines can perform many operational functions through Azure. Azure DevOps is presented as supporting agile tools and CI/CD for planning, collaboration, and shipping software faster.",
+        "rationale": "Microsoft shows strong deployment and operations maturity across Azure, sovereign/hybrid deployment models, and support for operational health, but this topic has no dedicated MQ and the available evidence is product-operational rather than category-defining analyst validation.",
+        "reasoning": "The strongest evidence is operational: Microsoft's February 2026 Sovereign Cloud announcement says Microsoft will provide comprehensive support for deployments, updates, and operational health. Microsoft's July 2026 Mistral partnership announcement also highlights flexible deployment with a common operating model across Azure and Azure Local, which supports hybrid and regulated-enterprise operations. Finally, the Ignite 2026 Azure infrastructure post says a deployment agent is generally available, indicating Microsoft is productizing operational automation rather than relying only on manual cloud administration. That combination supports a strong 4 for deployment and operations maturity.",
+        "evidence": "Microsoft Sovereign Cloud states Microsoft will provide comprehensive support for deployments, updates, and operational health. Microsoft's Mistral partnership announcement highlights flexible deployment with a common operating model across Azure and Azure Local. At Ignite 2026, Microsoft said the Azure deployment agent is generally available to help teams with agentic operations.",
         "sources": [
-          "https://learn.microsoft.com/en-us/azure/azure-arc/overview",
-          "https://learn.microsoft.com/en-us/azure/azure-arc/servers/overview",
-          "https://azure.microsoft.com/en-us/products/devops"
+          "https://blogs.microsoft.com/blog/2026/02/24/microsoft-sovereign-cloud-adds-governance-productivity-and-support-for-large-ai-models-securely-running-even-when-completely-disconnected/",
+          "https://news.microsoft.com/source/2026/07/21/microsoft-and-mistral-expand-strategic-partnership-to-give-enterprises-and-regulated-industries-frontier-ai-they-can-control/",
+          "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/advancing-agentic-operations-on-azure-at-ignite-2026/4573831"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -77,28 +77,28 @@
       {
         "category": "Scalability & Reliability",
         "score": 4,
-        "rationale": "Microsoft demonstrates strong scalability and reliability maturity through Azure reliability recommendations, scale-set guidance, and recent platform updates emphasizing scalable, reliable runtimes. This is a 4 because the operational depth is strong and current, but this no-MQ topic lacks the kind of undisputed external anchor needed for a 5.",
-        "reasoning": "Azure Advisor's reliability recommendations directly tie Microsoft guidance to improved reliability, availability, performance, and scaling for virtual machine scale sets. Recent Fabric updates also describe new runtime features intended to be scalable and reliable, while Microsoft messaging around AI agents refers to a more intelligent, scalable operating model. These are credible, recent, and enterprise-relevant signs of mature platform engineering. Still, the evidence is mostly first-party architectural and release-note material rather than category-defining third-party validation, so 4 fits better than 5.",
-        "evidence": "Azure Advisor reliability recommendations cite scaling for virtual machine scale sets and benefits including improved reliability and availability. Fabric June 2026 feature materials describe a new Fabric Data Agent Runtime as scalable and reliable. Microsoft's Copilot Studio updates describe adoption of AI agents as moving to a more intelligent, scalable operating model.",
+        "rationale": "Microsoft demonstrates strong scalability and reliability maturity through the Azure Well-Architected Framework and explicit reliability/scaling guidance, but this topic lacks a direct analyst category and the evidence is architecture guidance rather than independent category leadership.",
+        "reasoning": "Microsoft Learn's Azure Well-Architected Framework explicitly targets scalable, performant, reliable, and secure SaaS solutions, which is a solid indicator of platform maturity. The reliability guidance updated in May 2025 specifically covers architecture strategies for designing a reliable scaling strategy for SAP on Azure, showing Microsoft addresses enterprise workload scaling patterns in detail. While some 2026 search results skewed toward quantum reliability rather than enterprise automation reliability, the Azure architecture documentation is the more relevant source base for this topic. That supports a strong-but-not-5 score of 4.",
+        "evidence": "Azure Well-Architected Framework is positioned to help build scalable, performant, reliable, and secure SaaS solutions. Microsoft's reliability guidance includes architecture strategies for designing a reliable scaling strategy for SAP solutions on Azure. The reliability/scaling documentation was updated in 2025 and remains current enough to support enterprise architecture decisions.",
         "sources": [
-          "https://learn.microsoft.com/en-us/azure/advisor/advisor-reference-reliability-recommendations",
-          "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-june-2026-feature-summary/5190690",
-          "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/"
+          "https://learn.microsoft.com/en-us/azure/well-architected/",
+          "https://learn.microsoft.com/en-us/azure/well-architected/reliability/scaling"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Connectivity & Integration",
         "score": 5,
-        "rationale": "Microsoft is best-in-class on connectivity and integration, backed by direct-match analyst leadership in Gartner's integration platform as a service category and IDC's API management assessment, plus broad Azure Integration Services capabilities. That combination satisfies the direct-match rule for a 5.",
-        "reasoning": "Microsoft states it was named a Leader in the 2025 Gartner Magic Quadrant for Integration Platform as a Service, a direct match to the topic's analyst-category mapping. Azure Integration Services also says Microsoft is a Leader in the IDC MarketScape: Worldwide API Management 2026 Vendor Assessment, and the same page highlights Azure Logic Apps, API Management, Service Bus, and related services. This is not just generic platform breadth; it is current analyst-recognized leadership tied directly to integration and API management. Because this vendor is not UiPath, the 5 bar matters, and Microsoft clears it with direct-match category evidence rather than an adjacent signal.",
-        "evidence": "Microsoft says it was named a Leader in the 2025 Gartner Magic Quadrant for Integration Platform as a Service. Azure Integration Services highlights Azure Logic Apps, API Management, Service Bus, and more as part of the integration stack. Azure Integration Services says Microsoft is a Leader in the IDC MarketScape: Worldwide API Management 2026 Vendor Assessment.",
+        "rationale": "Microsoft is best-in-class on connectivity and integration, backed by direct-match analyst leadership in Gartner's Integration Platform as a Service category and deep current product evidence in Azure Logic Apps and API management.",
+        "reasoning": "This topic maps directly to Gartner's Integration Platform as a Service category, and Microsoft's March 2026 Azure blog explicitly says Microsoft was named a Leader in the 2026 Gartner Magic Quadrant for iPaaS. Microsoft also has direct API-management evidence: prior Gartner-recognized API management leadership and Gartner's current API Management review market page list Microsoft Azure API Management in the category. On the product side, the Ignite 2026 Logic Apps update highlights advances including network integration for access to private enterprise resources, demonstrating active platform evolution. Because Microsoft has a genuine direct-match Gartner leadership signal for iPaaS and strong product depth, the score is 5.",
+        "evidence": "Microsoft said in March 2026 that it was named a Leader in the 2026 Gartner Magic Quadrant for Integration Platform as a Service. Ignite 2026 updates for Azure Logic Apps mention advances including network integration for access to private enterprise resources. Gartner's API Management review market includes Microsoft Azure API Management as a category participant. A 2022 Microsoft API Management post said the platform had over a million APIs published and supports designing, securing, publishing, scaling, and observing APIs across clouds and on-premises.",
         "sources": [
-          "https://azure.microsoft.com/en-us/blog/microsoft-named-a-leader-in-2025-gartner-magic-quadrant-for-integration-platform-as-a-service/",
-          "https://azure.microsoft.com/en-us/solutions/integration-services",
+          "https://azure.microsoft.com/en-us/blog/microsoft-named-a-leader-in-2026-gartner-magic-quadrant-for-integration-platform-as-a-service/",
+          "https://techcommunity.microsoft.com/blog/integrationsonazureblog/whats-new-in-azure-logic-apps-at-microsoft-ignite-2026/4574191",
+          "https://www.gartner.com/reviews/market/api-management",
           "https://azure.microsoft.com/en-us/blog/microsoft-named-a-leader-in-2022-gartner-magic-quadrant-for-full-life-cycle-api-management/"
         ],
         "evidenceType": "Paraphrase",
@@ -109,13 +109,13 @@
       {
         "category": "Time-to-Value & User Experience",
         "score": 5,
-        "rationale": "Microsoft reaches best-in-class maturity on time-to-value and user experience because Power Platform has direct-match Gartner leadership in enterprise low-code application platforms and supporting Forrester TEI evidence around reduced development times and ROI. The evidence supports both fast adoption and a mature user experience model across low-code personas.",
-        "reasoning": "Microsoft explicitly says it was recognized as a Leader in the 2025 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms, which directly matches this topic's analyst-category mapping and triggers a 5 absent contradicting evidence. Recent Dynamics 365 release materials also call out investments in time-to-value and user-experience changes, while Microsoft's 2024 Power Platform post cites commissioned Forrester work quantifying impact on development times and ROI. The combination of direct-match leadership plus concrete adoption/value evidence supports a top score. This is not a case of adjacent analyst recognition being stretched; the category is directly aligned to the topic.",
-        "evidence": "Microsoft says it was recognized as a Leader in the 2025 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms. Dynamics 365 2026 release materials explicitly reference time-to-value investments and user experience changes. Microsoft says a 2024 Forrester Total Economic Impact study quantified Power Platform's impact on development times and ROI.",
+        "rationale": "Microsoft is best-in-class here because Power Platform has direct-match Gartner leadership in the Enterprise Low-Code Application Platforms category, and recent product updates emphasize easier agent-building experiences and faster delivery.",
+        "reasoning": "This topic maps directly to Enterprise Low-Code Application Platforms, and Microsoft was explicitly named a Leader in the 2025 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms. That direct-match leadership is enough for a 5 under the scoring rule. Supporting product evidence also fits the topic well: the Copilot Studio \"What's new\" page says that in June 2026 Microsoft introduced a new experience to build agents with enhanced orchestration, which speaks to usability and time-to-value. While not every result was tightly focused on UX, the combination of low-code leadership and current builder-experience updates supports a best-in-class maturity score.",
+        "evidence": "Microsoft was recognized as a Leader in the 2025 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms. Microsoft was also named a Leader in the 2024 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms. The Copilot Studio updates page says a new experience was introduced to build agents with enhanced orchestration in June 2026.",
         "sources": [
           "https://www.microsoft.com/en-us/power-platform/blog/power-apps/microsoft-recognized-as-a-leader-in-the-2025-gartner-magic-quadrant-for-enterprise-low-code-application-platforms/",
-          "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/",
-          "https://www.microsoft.com/en-us/power-platform/blog/2024/09/03/reduce-development-times-and-increase-roi-with-microsoft-power-platform/"
+          "https://www.microsoft.com/en-us/power-platform/blog/power-apps/microsoft-named-a-leader-in-2024-gartner-magic-quadrant-for-enterprise-low-code-application-platforms/",
+          "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -125,13 +125,14 @@
       {
         "category": "Agentic Capabilities",
         "score": 4,
-        "rationale": "Microsoft has a strong and rapidly evolving agentic stack across Copilot, Copilot Studio, Dynamics 365, and Azure, but the analyst signals surfaced were adjacent rather than a direct match to a dedicated AI-agent orchestration MQ/Wave category. That supports a strong 4, not a 5, under the non-UiPath direct-match rule.",
-        "reasoning": "Recent Microsoft materials show substantial agentic breadth: Copilot's agentic capabilities became generally available across Word, Excel, and PowerPoint; Dynamics 365 release plans reference enhanced agentic capabilities across case management and quality evaluation; and Azure promotes Agentic DevOps. Microsoft also surfaced IDC leadership in unified AI governance and earlier IDC leadership in general-purpose conversational AI software, both relevant but not direct matches to autonomous multi-agent orchestration as defined here. Because the best analyst evidence found is adjacent rather than a genuine direct-match agentic-platform category, the score must be capped at 4 for Microsoft. The product evidence is still strong enough to place Microsoft comfortably above adequate.",
-        "evidence": "Microsoft said Copilot's agentic capabilities in Word, Excel, and PowerPoint became generally available in April 2026. Dynamics 365 2026 release materials say Customer Service will enhance agentic capabilities across case management, email, customer intent, and quality evaluation. Microsoft said it was a Leader in the 2023 IDC MarketScape for Worldwide General-Purpose Conversational AI Software, with agents and prompt/plugin design integrated into Copilot Studio.",
+        "rationale": "Microsoft has strong and fast-moving agentic capabilities across Copilot, Dynamics 365, Fabric, and Azure, but I did not find a direct-match Gartner/IDC/Forrester leadership citation for multi-agent orchestration itself, so the score stops at 4.",
+        "reasoning": "The product evidence is substantial: Microsoft's January 2026 retail announcement says it launched agentic AI solutions for intelligent automation across retail functions, and later 2026 announcements describe new agent capabilities in Dynamics 365 ERP and Copilot across Microsoft 365 apps. Build 2026 also highlighted building agentic apps with Microsoft Fabric and Microsoft databases, showing platform-level enablement beyond surface copilots. However, the analyst searches surfaced only adjacent or generic agent/AI material rather than a direct-match leadership report for multi-agent orchestration or enterprise agent platforms. Under the non-UiPath 5-score rule, that makes Microsoft strong but not 5, so 4 is the right absolute score.",
+        "evidence": "Microsoft announced agentic AI solutions for retail in January 2026 to bring intelligent automation to every part of the retail function. Microsoft's September 2026 Dynamics 365 announcement says new capabilities include agents, business process innovations, and ERP foundations for the future. Microsoft's Copilot blog says agentic capabilities in Word, Excel, and PowerPoint became generally available in April 2026. Build 2026 focused on building agentic apps with Microsoft Fabric and Microsoft databases.",
         "sources": [
-          "https://www.microsoft.com/en-us/microsoft-365/blog/2026/04/22/copilots-agentic-capabilities-in-word-excel-and-powerpoint-are-generally-available/",
-          "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/",
-          "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/microsoft-named-a-leader-in-the-2023-idc-marketscape-for-worldwide-general-purpose-conversational-ai-software/"
+          "https://news.microsoft.com/source/2026/01/08/microsoft-propels-retail-forward-with-agentic-ai-capabilities-that-power-intelligent-automation-for-every-retail-function/",
+          "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/09/23/build-the-future-of-agentic-erp-with-new-microsoft-dynamics-365-capabilities/",
+          "https://www.microsoft.com/en-us/copilot/blog/2026/04/22/copilots-agentic-capabilities-in-word-excel-and-powerpoint-are-generally-available/",
+          "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -140,14 +141,15 @@
       },
       {
         "category": "BPM & Orchestration",
-        "score": 4,
-        "rationale": "Microsoft has strong BPM and orchestration capabilities through Power Automate and Copilot Studio, with evidence of Gartner BOAT market presence and substantial workflow/orchestration depth. However, the surfaced evidence did not verify a direct-match Leader placement in BOAT, IDC Business Automation Platforms, or Forrester DPA for Microsoft, so the score remains 4 rather than 5.",
-        "reasoning": "Microsoft's own Power Automate page emphasizes workflow and business-process automation across apps, systems, and websites using AI, digital, and robotic process automation. Gartner's BOAT market page includes Microsoft/Copilot Studio in the category, confirming relevance to the modern orchestration market. Additional search results suggest Microsoft was included in BOAT and point to orchestration across business processes, workflows, and distributed environments, but the clean direct-match leadership proof required for a non-UiPath 5 was not surfaced in acceptable first-party or analyst evidence. That leaves Microsoft as strong and enterprise-capable, but not proven best-in-class on the direct-match rule in this search session.",
-        "evidence": "Microsoft Power Automate is described as automating workflows and business processes across apps, systems, and websites using AI, digital, and robotic process automation. Gartner's BOAT market page describes Microsoft Copilot Studio as a platform to create, manage, and deploy AI-powered copilots and conversational capabilities in this market. Microsoft's 2025 Gartner iPaaS leadership post says Azure Integration Services help orchestrate workflows and business processes and connect distributed multi-cloud environments.",
+        "score": 3,
+        "rationale": "Microsoft has credible orchestration capabilities across Agent Framework, Azure Arc workload orchestration, and Power Platform, but the evidence here is more fragmented than market-leading and I did not find direct leadership in BOAT or IDC Business Automation Platforms.",
+        "reasoning": "Microsoft clearly has orchestration features: the Agent Framework documentation covers sequential orchestrations with human-in-the-loop interactions, and Azure Arc documents cross-platform workload orchestration using an Azure control plane. Gartner's BOAT review market page also includes Microsoft Copilot Studio as a participant, which indicates relevance to the category. But I did not surface a direct Microsoft claim of Gartner BOAT leadership or IDC Business Automation Platforms leadership, and the available evidence spans multiple products rather than a clearly unified business-orchestration leadership position. That supports an adequate 3 rather than a 4 or 5.",
+        "evidence": "Microsoft Agent Framework documentation covers sequential orchestrations with human-in-the-loop interactions. Azure Arc workload orchestration is described as a cross-platform orchestrator for managing edge workloads using an Azure control plane. Gartner's Business Orchestration and Automation Technologies market review page includes Microsoft Copilot Studio in the category.",
         "sources": [
-          "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+          "https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/sequential",
+          "https://learn.microsoft.com/en-us/azure/azure-arc/workload-orchestration/overview",
           "https://www.gartner.com/reviews/market/business-orchestration-and-automation-technologies",
-          "https://azure.microsoft.com/en-us/blog/microsoft-named-a-leader-in-2025-gartner-magic-quadrant-for-integration-platform-as-a-service/"
+          "https://my.idc.com/getdoc.jsp?containerId=US52034624"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -157,29 +159,31 @@
       {
         "category": "Testing & Evaluation (Functional + Performance)",
         "score": 3,
-        "rationale": "Microsoft has credible testing and evaluation capabilities through Azure DevOps, Foundry evaluations, and network assessment tooling, but the evidence did not show direct leadership in the software-testing analyst categories mapped to this topic. The offering appears credible and useful, yet not clearly broad or market-leading as a unified testing suite for functional and performance evaluation.",
-        "reasoning": "Microsoft Learn documents running evaluations for generative AI models and agents in the Foundry portal, and Azure DevOps explicitly highlights manual and exploratory testing tools. Microsoft also offers a Teams Network Assessment Tool for testing connectivity and network performance. These show real functionality across testing and evaluation, but they are spread across DevOps, AI, and infrastructure rather than surfacing as one clearly dominant test-automation platform in the direct-match analyst categories of AI-augmented software testing or cloud testing. The evidence therefore supports an adequate 3 rather than a 4 or 5.",
-        "evidence": "Microsoft Foundry documentation says users can evaluate the performance and safety of generative AI models and agents in the Foundry portal. Azure DevOps says teams can test and ship with confidence using manual and exploratory testing tools. Microsoft's Teams Network Assessment Tool page says it can test connection performance by streaming packets to the nearest edge site.",
+        "rationale": "Microsoft offers credible testing and evaluation tooling for AI workloads and performance testing, but I found no direct-match analyst leadership in AI-augmented software testing or cloud testing and the evidence looks adequate rather than standout.",
+        "reasoning": "Microsoft Learn's AI testing guidance explicitly says organizations should use evaluation datasets to tune and test datasets to validate final performance, and it recommends combining functional, load, and performance tests using automation. The Foundry evaluation documentation adds that teams can run evaluations measuring performance, quality, and safety for generative AI models and agents. Azure's performance-testing guidance further supports mature performance engineering practices. However, the analyst-category searches did not surface Microsoft as a Leader in Gartner's AI-Augmented Software Testing Tools market or IDC's Cloud Testing assessment, so the score remains a solid 3 instead of moving to 4 or 5.",
+        "evidence": "Microsoft's AI workload testing guidance says to use evaluation datasets for tuning and test datasets to validate final performance. The same guidance says teams can combine functional, load, and performance tests using automation. Microsoft Foundry's evaluation documentation says generative AI models and agents can be evaluated for performance, quality, and safety. Azure Well-Architected performance-testing guidance says performance testing uncovers insights that go beyond functional testing.",
         "sources": [
+          "https://learn.microsoft.com/en-us/azure/well-architected/ai/test",
           "https://learn.microsoft.com/en-us/azure/foundry/how-to/evaluate-generative-ai-app",
-          "https://azure.microsoft.com/en-us/products/devops",
-          "https://www.microsoft.com/en-us/download/details.aspx?id=103017"
+          "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/performance-test",
+          "https://www.gartner.com/reviews/market/ai-augmented-software-testing-tools"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Monitoring & Observability",
-        "score": 4,
-        "rationale": "Microsoft has strong monitoring and observability maturity through Azure Monitor, Application Insights, Foundry observability, and Fabric workspace monitoring. It stops at 4 because no direct-match Gartner/Forrester/IDC leadership for observability platforms was surfaced for Microsoft in this run, even though the product evidence is deep and current.",
-        "reasoning": "Azure Monitor's overview positions Application Insights as an OpenTelemetry-based APM capability for live web applications, providing core observability functionality. Microsoft also has dedicated AI observability through Azure Foundry, where documentation defines observability as monitoring, understanding, and troubleshooting AI systems through their lifecycle, and Build 2026 updates announce new observability features for developers and SREs. Fabric adds centralized, log-level workspace monitoring, showing breadth beyond a single product. The result is a strong enterprise-ready 4 supported by broad product evidence, but not a direct-match analyst-led 5.",
-        "evidence": "Azure Monitor overview says Application Insights is an OpenTelemetry feature of Azure Monitor offering APM for live web applications. Microsoft Foundry documentation says AI observability supports monitoring, understanding, and troubleshooting AI systems through their lifecycle. Fabric March 2026 updates say Fabric Workspace Monitoring brings centralized, log-level observability for Copy job executions.",
+        "score": 3,
+        "rationale": "Microsoft has a substantial observability offering in Azure Monitor and is extending it to AI agents, but I did not find direct observability-platform leadership and the analyst evidence suggests participation more than category dominance.",
+        "reasoning": "Product depth is clear: the Build 2026 observability update says Azure Monitor introduced major end-to-end observability advancements across AI agents, applications, and infrastructure. Microsoft's Foundry observability page adds that it is integrated with Azure Monitor Application Insights, and Ignite 2026 coverage describes agent observability in Azure Monitor. Those are meaningful capabilities, but the analyst search did not surface Microsoft as a Gartner MQ Leader in Observability Platforms; instead, other vendors dominated the direct leadership results. That makes Microsoft's maturity credible and useful, but better characterized as adequate-to-strong rather than best-in-class in this specific category, so 3 is the safer absolute score.",
+        "evidence": "At Build 2026, Azure Monitor introduced end-to-end observability advancements spanning AI agents, applications, and infrastructure. Microsoft Foundry observability is integrated with Azure Monitor Application Insights. Ignite 2026 materials describe agent observability in Azure Monitor for Microsoft Foundry and application monitoring use cases.",
         "sources": [
-          "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview",
+          "https://techcommunity.microsoft.com/blog/azureobservabilityblog/what%E2%80%99s-new-in-observability-at-build-2026/4524927",
           "https://learn.microsoft.com/en-us/azure/foundry/concepts/observability",
-          "https://blog.fabric.microsoft.com/en-us/blog/fabric-march-2026-feature-summary?ft=03-2024:date"
+          "https://techcommunity.microsoft.com/blog/azureobservabilityblog/agent-observability-in-azure-monitor-at-ignite-2026/4573966",
+          "https://www.gartner.com/reviews/market/observability-platforms"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -189,13 +193,13 @@
       {
         "category": "Traceability & Governance",
         "score": 4,
-        "rationale": "Microsoft is strong on traceability and governance through Purview, Foundry governance controls, and tracing/monitoring across AI and data workflows. The score remains 4 because this no-MQ area is well-covered but the evidence is primarily first-party product depth rather than uniquely category-defining proof.",
-        "reasoning": "Microsoft Foundry is described as including tracing, monitoring, evaluations, and customizable enterprise setup configurations, which are directly relevant to traceability and governance. Purview's update page states Microsoft continues to add solutions for data governance, data security, and risk/compliance, and the Copilot in Excel post references traceability capabilities tied to skills and connectors. These are recent and product-specific indicators of meaningful governance maturity. Under the no-dedicated-MQ guidance, that breadth and currency justify a strong 4 while still reserving 5 for rarer undisputed cases.",
-        "evidence": "Microsoft Foundry is described as including tracing, monitoring, evaluations, and enterprise setup configurations with governance and security. Microsoft Purview says it continues to add solutions and features for data governance, data security, and risk and compliance. Microsoft's Copilot in Excel post references skills, data connectors, and capabilities for traceability.",
+        "rationale": "Microsoft shows strong governance and traceability maturity, especially around responsible AI and enterprise model/agent oversight, but this is a no-MQ topic and the evidence supports a strong 4 rather than an exceptional 5.",
+        "reasoning": "The most directly relevant item is Microsoft's 2026 Responsible AI Transparency Report, which says the company updated its Frontier Governance Framework and enables greater traceability from assessment to real-world deployments. Microsoft's November 2026 transparency initiative also emphasizes governance across models and providers plus greater visibility into how AI models and agents interact with enterprise data. The manufacturing digital-thread post adds evidence that Microsoft connects requirements traceability and governance to structured product data and lifecycle states. That is broad, enterprise-grade governance depth, but without a dedicated analyst category this is best scored as 4.",
+        "evidence": "Microsoft's 2026 Responsible AI Transparency Report says the Frontier Governance Framework was updated in early 2026 and enables greater traceability from assessment to real-world deployments. A November 2026 Microsoft transparency initiative says the company is increasing governance across models and providers and visibility into how models and agents interact with enterprise data. Microsoft's digital-thread post says engineering agents must operate within structured product data, configuration rules, lifecycle states, requirements traceability, and governance.",
         "sources": [
-          "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry",
-          "https://learn.microsoft.com/en-us/purview/whats-new",
-          "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/"
+          "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Responsible-AI-Transparency-Report-2026.pdf",
+          "https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/",
+          "https://www.microsoft.com/en-us/microsoft-cloud/blog/manufacturing/2026/10/22/from-digital-thread-to-engineering-intelligence/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -204,14 +208,15 @@
       },
       {
         "category": "Process Intelligence",
-        "score": 4,
-        "rationale": "Microsoft shows strong process intelligence maturity through Power Automate process mining and process intelligence studio capabilities, with Gartner market presence in process intelligence platforms. It does not reach 5 because a direct-match leadership placement in Gartner/IDC/Forrester process-mining/process-intelligence categories was not clearly verified for Microsoft.",
-        "reasoning": "Recent Power Platform updates explicitly mention object-centric process mining and a process intelligence experience, while the 2026 release wave overview lists process mining as a core Power Automate area. Microsoft also has roadmap items for creating and visualizing custom KPIs in process intelligence studio, signaling ongoing investment beyond a basic add-on. Gartner's process intelligence platforms market page and peer-community references include Microsoft Power Automate Process Mining among relevant offerings, which confirms category relevance. Still, without a clean direct-match leadership citation for Microsoft in process intelligence/process mining, 4 is the right ceiling here.",
-        "evidence": "Microsoft's March 2026 Power Platform update says object-centric process mining follows real interacting business objects and references a process intelligence experience. Power Automate 2026 release overview lists process mining among core capability areas. A Gartner peer-community post names Microsoft Power Automate Process Mining among options depending on organizational needs.",
+        "score": 5,
+        "rationale": "Microsoft is best-in-class in process intelligence because Power Automate Process Mining has direct-match Gartner leadership in the Process Mining Platforms category and recent product updates show ongoing innovation.",
+        "reasoning": "This topic maps directly to process mining/process intelligence, and Microsoft's May 2024 Power Platform post explicitly says it was named a Leader in the 2024 Gartner Magic Quadrant for Process Mining Platforms. The accompanying evidence is not static: Microsoft's process intelligence experience overview and March 2026 Power Platform update highlight enhancements including object-centric process mining and improved process analysis. Gartner's current process intelligence review market also lists Power Automate in the category, confirming continued relevance. Because this is a direct-match Gartner leadership signal plus current product evolution, Microsoft earns a 5.",
+        "evidence": "Microsoft said in May 2024 that it was named a Leader in the 2024 Gartner Magic Quadrant for Process Mining Platforms. The process intelligence experience overview says it enhances process analysis in Power Automate. The March 2026 Power Platform feature update says object-centric process mining analyzes processes by following interacting business objects and highlights the process intelligence experience.",
         "sources": [
+          "https://www.microsoft.com/en-us/power-platform/blog/2024/05/06/microsoft-named-a-leader-in-the-2024-gartner-magic-quadrant-for-process-mining-platforms/",
+          "https://learn.microsoft.com/en-us/power-automate/process-mining-studio-overview",
           "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
-          "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-automate/",
-          "https://www.gartner.com/peer-community/post/scribe-tool-scans-web-applications-provides-recommendations-ai-anyone-using-tool-another-software-identify-where-ai-help"
+          "https://www.gartner.com/reviews/market/process-intelligence-platforms"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -221,13 +226,14 @@
       {
         "category": "Licensing & TCO",
         "score": 3,
-        "rationale": "Microsoft's licensing and TCO story is credible but mixed: pricing transparency exists for some products and Microsoft highlights suite bundling, yet packaging complexity across multiple clouds, suites, and add-ons can raise evaluation effort. That supports an adequate 3 rather than a stronger score.",
-        "reasoning": "The Power BI pricing page gives concrete license and capacity details, showing some transparency, and Microsoft's Intune blog describes advanced capabilities being added at scale within Microsoft 365 packaging. Entra's Global Secure Access page also notes capabilities included in the Entra Suite license and as standalone, which shows flexible packaging but also points to layered licensing constructs. The evidence suggests Microsoft offers real pricing information and bundle value, but the breadth of SKUs and suites across its portfolio often makes TCO evaluation more complex than a simpler single-platform model. Because this topic has no analyst MQ and is judged on packaging clarity rather than vendor size, 3 is the balanced score.",
-        "evidence": "Microsoft's Power BI pricing page provides license and feature information, including requirements around Pro and Premium/Fabric capacity. Microsoft's Intune blog describes advanced Intune solutions being added at scale within Microsoft 365. Microsoft Learn says Entra Internet Access capabilities are included in the Microsoft Entra Suite license and are also available standalone.",
+        "rationale": "Microsoft provides detailed first-party licensing documentation and pricing for Power Platform and Power Automate, but packaging is layered and can be complex enough to temper time-to-cost clarity, so maturity is adequate rather than strong.",
+        "reasoning": "For this topic, first-party pricing and licensing sources are the right evidence base. Microsoft publishes a January 2026 Power Platform Licensing Guide, a general Power Platform pricing page, a Power Automate pricing page, and a licensing-overview document describing product-specific guidance and billing options. That shows high transparency, but the need for multiple guides and license-type explanations also suggests nontrivial packaging complexity, especially around entitlements and SKU interpretation. With no analyst MQ for this topic and mixed transparency-versus-complexity signals, a 3 is appropriate.",
+        "evidence": "Microsoft publishes a January 2026 Power Platform Licensing Guide covering Power Automate Premium and other licensing details. Microsoft has a dedicated Power Platform pricing page and a dedicated Power Automate pricing page. The Power Platform licensing overview says customers need product-specific licensing guidance and to understand license and billing options. Microsoft also documents different Power Automate license types and entitlements.",
         "sources": [
-          "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing",
-          "https://techcommunity.microsoft.com/blog/microsoftintuneblog/microsoft-365-adds-advanced-microsoft-intune-solutions-at-scale/4474272",
-          "https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access"
+          "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Power-Platform-Licensing-Guide-January-2026-PUB.pdf",
+          "https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus",
+          "https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing",
+          "https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/types"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -237,48 +243,50 @@
       {
         "category": "Industry applicability / business domain applicability",
         "score": 4,
-        "rationale": "Microsoft has strong industry and domain applicability thanks to the breadth of Dynamics 365, Power Platform, Microsoft 365, Azure, and domain-specific solutions, but the evidence surfaced is breadth-oriented rather than a decisive category-defining proof for a 5. The result is a strong 4.",
-        "reasoning": "Microsoft's Fabric and business-product updates consistently point to broad enterprise usage scenarios, while Intune and Microsoft 365 pricing/business pages show packaged capabilities spanning device security, management, and business-user needs. The overall Microsoft stack clearly addresses multiple domains from productivity to customer service, operations, analytics, and regulated environments. However, the score here must be grounded in topical evidence rather than sheer company scale, and the search results returned more breadth signals than deep industry-reference proof. That makes 4 appropriate under the no-MQ ceiling guidance.",
-        "evidence": "Fabric March 2026 materials say enterprise data is made more accessible for business users. Microsoft Intune configuration guidance includes applicability rules and scope tagging, supporting use across different device and business contexts. Microsoft 365 business plans page highlights device security, management, and advanced threat protection features for business customers.",
+        "rationale": "Microsoft has broad industry applicability with formal industry clouds, documentation, and current references across regulated and industrial sectors, but no-MQ topics default below 5 unless the evidence is truly undisputed.",
+        "reasoning": "Microsoft's industry documentation hub explicitly covers Healthcare, Financial Services, Manufacturing, Nonprofits, and Sustainability, which is a wide domain footprint. Recent 2026 industry posts reinforce that breadth: Microsoft highlights agentic AI and cloud modernization across healthcare, financial services, and manufacturing, and its Mistral announcement again points to use across regulated industries. The coverage is broad and actively maintained, showing more than a handful of case studies. Still, this topic has no dedicated MQ and the evidence is broad applicability rather than a single market-leadership anchor, so 4 is the right ceiling.",
+        "evidence": "Microsoft's industry documentation includes Healthcare, Financial Services, Manufacturing, Nonprofits, and Sustainability. A March 2026 Microsoft cloud post says agentic AI is being applied across healthcare, financial services, and manufacturing. A July 2026 Microsoft announcement says organizations in financial services, manufacturing, and healthcare can use its frontier AI capabilities.",
         "sources": [
-          "https://blog.fabric.microsoft.com/en-us/blog/fabric-march-2026-feature-summary?ft=03-2024:date",
-          "https://learn.microsoft.com/en-us/intune/device-configuration/create-device-profile",
-          "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing"
+          "https://learn.microsoft.com/en-us/industry/",
+          "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/03/11/modernizing-regulated-industries-with-cloud-and-agentic-ai/",
+          "https://news.microsoft.com/source/2026/07/21/microsoft-and-mistral-expand-strategic-partnership-to-give-enterprises-and-regulated-industries-frontier-ai-they-can-control/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Long-term value",
         "score": 4,
-        "rationale": "Microsoft offers strong long-term value through sustained roadmap investment, broad suite integration, and ongoing conversion of preview capabilities into GA. The score is 4 because the evidence clearly shows durable investment and ecosystem leverage, but this no-MQ topic does not have the kind of objective anchor that would make 5 routine.",
-        "reasoning": "Microsoft's Fabric feature summaries explicitly reference long-term investment from the platform team, and Power Platform posts discuss GA for features that had long been in preview, showing continued maturation rather than abandonment. The Intune scaling announcement frames value in terms of a unified IT ecosystem and future inclusion of suite capabilities, indicating bundle leverage over time. Those are meaningful signals of durability and roadmap commitment. Still, long-term value is inherently harder to prove as undisputed best-in-class from snippets alone, so 4 is more defensible than 5.",
-        "evidence": "Fabric March 2026 feature materials reference long-term investment from the Fabric platform team. Microsoft's June 2024 Power Platform post announces GA of many long-time preview features. Microsoft's Intune blog describes a unified IT ecosystem for long-term value and future suite capability additions.",
+        "rationale": "Microsoft offers strong long-term value through ecosystem durability, strategic partnerships, and deep ongoing investment, but this no-MQ topic does not have the kind of undisputed single-topic evidence that would justify a 5.",
+        "reasoning": "The strongest evidence for long-term value is structural: Microsoft describes an amended Microsoft-OpenAI agreement in 2026 focused on flexibility, certainty, and delivery, indicating continued strategic investment in core AI infrastructure and ecosystem positioning. Its 2025 annual report and multiple 2026 strategic-collaboration announcements also reinforce durability and long-horizon commitment. The Australia AI momentum story points to value already emerging from Microsoft 365 Copilot in market adoption terms. This is a strong value story, but since long-term value has no analyst MQ and the evidence is necessarily somewhat inferential, 4 is more defensible than 5.",
+        "evidence": "Microsoft announced in April 2026 an amended Microsoft-OpenAI agreement grounded in flexibility, certainty, and delivering together. Microsoft's 2025 Annual Report describes a long-term strategic partnership with OpenAI originally established in 2019. A July 2026 Microsoft story says Australia has become one of Microsoft's leading markets for Microsoft 365 Copilot, indicating value is already emerging in deployment. Microsoft also announced a long-term strategic collaboration with HUMAIN in August 2026 to enable AI transformation across Microsoft technologies.",
         "sources": [
-          "https://blog.fabric.microsoft.com/en-us/blog/fabric-march-2026-feature-summary?ft=03-2024:date",
-          "https://www.microsoft.com/en-us/power-platform/blog/2024/06/24/ga-of-many-long-time-preview-features/",
-          "https://techcommunity.microsoft.com/blog/microsoftintuneblog/microsoft-365-adds-advanced-microsoft-intune-solutions-at-scale/4474272"
+          "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+          "https://www.microsoft.com/investor/reports/ar25/index.html",
+          "https://news.microsoft.com/source/asia/2026/07/30/turning-australias-ai-momentum-into-lasting-value/",
+          "https://news.microsoft.com/source/emea/features/microsoft-and-humain-announce-long-term-strategic-collaboration-to-enable-ai-transformation-in-saudi-arabia-and-beyond/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Business adaptability / Agility",
         "score": 4,
-        "rationale": "Microsoft is strong on business adaptability and agility, with low-code tools, Copilot assistance, and ongoing workflow modernization across Dynamics and Fabric. It lands at 4 because the evidence shows broad configurability and speed-of-change benefits, but this no-MQ topic lacks a stronger basis for a rare 5.",
-        "reasoning": "Recent Dynamics 365 Business Central release materials describe Copilot skills that guide, compare, analyze, suggest, and summarize, which supports rapid process change and user adaptation. Microsoft's internal transformation blog explicitly links AI to changing business workflows with greater agility and resilience, while Fabric materials emphasize secure, enterprise-wide data sharing at scale. These are concrete signs that Microsoft enables adaptation across business users and IT teams. The evidence is strong and current, but on this topic a disciplined ceiling of 4 is more appropriate than stretching to 5.",
-        "evidence": "Dynamics 365 Business Central 2026 release materials say Copilot has a growing set of skills to guide, find, compare, analyze, suggest, and summarize. Microsoft's Inside Track blog says AI is fundamentally transforming business workflows with agility and resilience. Fabric March 2026 materials say customers can scale Fabric with confidence while enabling secure, enterprise-wide data sharing.",
+        "rationale": "Microsoft shows strong business adaptability through low-code platforms, internal digital transformation, and extensible cloud partnerships, but this topic has no dedicated MQ and the evidence supports strong agility rather than an undisputed best-in-class 5.",
+        "reasoning": "The most relevant evidence is Microsoft's combination of low-code foundations and demonstrable business-change examples. The Inside Track post on digitally transforming Microsoft explicitly describes enabling innovation, agility, and resilience in a fast-changing environment. The 2021 Dynamics post returned by search contains a fresh snippet claiming Microsoft is named a Leader in the 2026 Gartner Magic Quadrant for Cloud ERP for Product-Centric Enterprises, which is useful background on business apps strength, but that analyst category is adjacent to agility rather than a direct match for this topic. Together with 2026 SAP-on-Azure and Stellantis transformation announcements, the evidence supports a strong 4 but not a 5.",
+        "evidence": "Microsoft's Inside Track post says its IT journey is enabling innovation, agility, and resilience in a fast-changing and competitive environment. A Microsoft Dynamics result snippet states Microsoft is named a Leader in the 2026 Gartner Magic Quadrant for Cloud ERP for Product-Centric Enterprises. Microsoft and SAP said at Sapphire 2026 they are building on a deep, decades-long partnership increasingly centered on shared enterprise AI foundations. Microsoft's Stellantis announcement describes strategic collaboration to accelerate AI-led strategy and digital transformation.",
         "sources": [
-          "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/",
           "https://www.microsoft.com/insidetrack/blog/digitally-transforming-microsoft-our-it-journey/",
-          "https://blog.fabric.microsoft.com/en-us/blog/fabric-march-2026-feature-summary?ft=03-2024:date"
+          "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2021/04/26/success-for-small-and-midsized-businesses-requires-agility/",
+          "https://azure.microsoft.com/en-us/blog/advancing-enterprise-ai-new-sap-on-azure-announcements-from-sap-sapphire-2026/",
+          "https://news.microsoft.com/source/2026/04/16/stellantis-accelerates-ai-led-strategy-and-digital-transformation-through-strategic-collaboration-with-microsoft-to-enhance-customer-experiences/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       }
