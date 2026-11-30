@@ -295,14 +295,13 @@
       {
         "category": "Security & Compliance",
         "score": 4,
-        "rationale": "Appian shows strong enterprise-grade security and compliance maturity with certified cloud controls, HIPAA support, and tiered Appian Protect offerings. The evidence supports a robust, production-proven capability, but this topic has no dedicated analyst MQ and the available evidence is primarily first-party, so 4 is the appropriate ceiling.",
-        "reasoning": "Appian’s own trust and documentation pages show enterprise security depth rather than superficial checkbox claims: Appian AI features are stated to operate within Appian’s certified cloud, and Appian Cloud is explicitly described as compliant with HIPAA security requirements. The Appian Protect announcement and security page indicate layered monitoring, encryption, and premium security tiers, which suggests mature operational security packaging for regulated deployments. Because Security & Compliance has no dedicated analyst MQ in the scoring framework, the ceiling is normally 4 unless there is truly exceptional undisputed outside validation. The combination of recent first-party documentation and trust materials supports a strong score, but not a 5.",
-        "evidence": "Appian documentation says its AI capabilities are designed to meet enterprise security and compliance requirements and operate within Appian's certified cloud. Appian Cloud compliance materials state that Appian Cloud is compliant with HIPAA security requirements. Appian Protect security materials describe strong security out of the box, premium-tier advanced security features, and encryption/data protections. Appian announced tiered Appian Protect offerings that provide heightened security and compliance capabilities aligned to different security postures.",
+        "rationale": "Appian shows strong enterprise security and compliance maturity with broad first-party evidence of major certifications and trust controls, but this topic has no dedicated analyst MQ and the evidence is primarily vendor-supplied. Its posture is clearly enterprise-grade rather than basic, supporting a strong score of 4.",
+        "reasoning": "Appian’s trust and compliance materials directly state Appian Cloud maintains SOC 2 Type II, ISO 27001, HIPAA, and PCI DSS-related compliance coverage, and its Trust Center lists ISO 27017, ISO 27018, and SOC 1 Type II artifacts. Appian’s AI security/compliance documentation also says AI capabilities operate within Appian’s certified cloud and enterprise security requirements. That combination indicates mature controls spanning both core platform and AI usage, which is stronger than merely claiming secure development practices. Because Security & Compliance has no direct analyst MQ anchor and the available proof is mainly first-party trust documentation rather than independent category leadership, 4 is the appropriate ceiling-consistent score.",
+        "evidence": "Appian Cloud compliance materials state that the SOC 2 Type II report is independently audited and that ISO certification applies to all Appian Cloud customers worldwide. Appian Trust Center lists Appian Cloud ISO 27001, ISO 27017, ISO 27018, ISO 9001, and SOC 1 Type II artifacts. Appian AI security documentation says Appian Cloud maintains compliance with standards including SOC 2 Type II, ISO 27001, HIPAA, and PCI DSS, and that AI features operate within Appian's certified cloud.",
         "sources": [
-          "https://docs.appian.com/suite/help/26.7/security-compliance.html",
           "https://appian.com/support/resources/trust/compliance",
-          "https://appian.com/support/resources/trust/security",
-          "https://investors.appian.com/news-releases/news-release-details/new-appian-protect-security-offerings-deliver-enhanced"
+          "https://trustcenter.appian.com/",
+          "https://docs.appian.com/suite/help/26.10/security-compliance.html"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -312,13 +311,13 @@
       {
         "category": "Deployment & Operations",
         "score": 4,
-        "rationale": "Appian has strong deployment and operational maturity, reflected in native release management, frequent release-note evidence, and support for different deployment models including self-managed limitations. Its 2026 release cadence and admin-focused deployment controls indicate a well-developed operational platform.",
-        "reasoning": "The clearest recent evidence is Appian’s June 2026 launch of native release management, which directly addresses a core deployment-and-operations requirement and is described as admin-toggle-enabled with deployment-wide applicability. Release notes further support operational depth and continuous platform evolution rather than a static deployment model. The pricing page snippet also implies differentiated functionality between cloud and self-managed deployments, which is useful evidence that Appian supports multiple operating models, though with some feature tradeoffs. Since this topic has no dedicated analyst MQ, the evidence supports a strong enterprise-ready operational capability but not a 5.",
-        "evidence": "Appian introduced native release management in June 2026, enabled by an administrator through the Admin console for deployments containing supported objects. Appian maintains current release notes that reference deployment capability changes and deprecated-feature transition guidance. Appian pricing materials indicate some features may have limited functionality in self-managed deployments, implying both cloud and self-managed operational models.",
+        "rationale": "Appian has strong deployment and operational maturity, with native release management, detailed release documentation, and admin-controlled rollout capabilities. The evidence points to an enterprise-proven operational model, though this topic lacks a direct analyst category for a 5.",
+        "reasoning": "Appian’s 2026 native release management announcement says administrators can enable release controls with a single toggle and apply the feature to deployments, which is a concrete operational capability rather than a generic DevOps claim. The release notes and control plane announcement also show ongoing platform-level operational investment in 2026, including safety and control features rather than only historical deployment tooling. That breadth suggests Appian is beyond adequate and supports structured enterprise operations. Since Deployment & Operations has no dedicated MQ and the evidence does not establish an undisputed category-defining lead over the whole market, 4 fits best.",
+        "evidence": "Appian introduced Native Release Management in June 2026 to help teams deploy faster and with fewer issues. Appian release notes show current platform release cadence and administrative feature rollout details in version 26.10. Appian's 2026 control plane announcement emphasizes new control and safety capabilities for enterprise operations.",
         "sources": [
           "https://appian.com/blog/pm/appian-releases-native-release-management",
-          "https://docs.appian.com/suite/help/26.7/Appian_Release_Notes.html",
-          "https://appian.com/products/pricing"
+          "https://docs.appian.com/suite/help/26.10/Appian_Release_Notes.html",
+          "https://appian.com/about/explore/press-releases/2026/appian-advances-control-plane-capabilities"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -328,30 +327,29 @@
       {
         "category": "Scalability & Reliability",
         "score": 4,
-        "rationale": "Appian demonstrates strong scalability and reliability through dedicated Appian Cloud scalability messaging and documentation aimed at mission-critical enterprise workloads. The capability appears mature and enterprise-proven, but the evidence set is mostly first-party and this topic has no analyst MQ anchor.",
-        "reasoning": "Appian’s trust resource explicitly says customers can scale Appian Cloud across the enterprise and expand capacity without sacrificing reliability, which is a direct fit for this topic. Supporting documentation around secure, scalable deployment options in Appian solution docs reinforces that scalability is designed into the platform architecture rather than treated as an afterthought. The evidence does not surface a named external SLA benchmark or third-party reliability ranking in the results reviewed, so the score should remain at 4 rather than stretch to 5. This is strong, credible enterprise infrastructure evidence with good topical alignment.",
-        "evidence": "Appian Cloud scalability materials state customers can reliably scale Appian across the enterprise and expand capacity as needed without sacrificing reliability. Appian documentation for packaged government solutions references secure, scalable deployment and configuration options. System and platform materials indicate hardware/capability-tier requirements for larger data sync scenarios, suggesting operational planning for scale.",
+        "rationale": "Appian demonstrates strong scalability and reliability through documented high availability, disaster recovery, backup strategy, and cloud architecture support. The capability is enterprise-grade, but without a dedicated analyst category this remains a 4 rather than a 5.",
+        "reasoning": "Appian’s availability trust page explicitly describes regular full and incremental backups to minimize recovery point objectives, which is direct evidence of reliability engineering rather than marketing shorthand. Its RPA high-availability documentation references Enhanced Business Continuity for cross-region disaster recovery and distributed HA architecture, while Appian Protect describes the cloud platform as built for security, scalability, and reliability. Together these sources show real operational depth across both platform and automation components. The evidence is broad and current, but because this topic has no named analyst market and the proof is mostly first-party architecture material, the score should stop at 4.",
+        "evidence": "Appian Cloud High Availability documentation describes regular full and incremental backups designed to minimize disaster recovery recovery point objectives. Appian's RPA HA documentation states Enhanced Business Continuity is available in applicable regions for cross-region disaster recovery and that RPA HA uses a distributed architecture. Appian Protect describes Appian's cloud platform as built for security, scalability, and reliability.",
         "sources": [
-          "https://appian.com/support/resources/trust/scalability",
-          "https://docs.appian.com/suite/help/26.6/gcm-26.3.3.8/gcm-appian-government-clause-automation.html",
-          "https://docs.appian.com/suite/help/26.7/System_Requirements.html"
+          "https://appian.com/support/resources/trust/availability",
+          "https://docs.appian.com/suite/help/26.9/rpa-9.25/high-availability-rpa.html",
+          "https://docs.appian.com/suite/help/26.10/Appian_Protect.html"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Connectivity & Integration",
-        "score": 3,
-        "rationale": "Appian has credible, practical integration capability with API connectivity, external document-store sync, and Appian Cloud external connectivity options. However, the research did not surface direct-match analyst leadership in iPaaS or API management, so the evidence supports adequate-to-strong functionality but not top-tier market leadership for this specific topic.",
-        "reasoning": "Product evidence is solid: Appian’s 2026 product updates mention external document store integration, and Appian Cloud documentation details connectivity options such as Dynamic VPN Routing, AWS PrivateLink Integration, and Cloud Secure Link. Appian’s API integration page and Gartner Peer Insights snippet also point to broad integration via REST, SOAP, databases, and RPA components. That said, the analyst signals surfaced were mostly in adjacent areas such as low-code and BOAT, not a direct Gartner iPaaS or API Management leadership category required for a non-UiPath 5. On balance, this is a credible enterprise integration capability with some breadth, but the available evidence is better calibrated to a 3 than a 4 because the results emphasize platform integration enablement rather than leadership in integration as a market of its own.",
-        "evidence": "Appian's 2026 Q1 product highlights mention external document store integration that syncs external document-system metadata into Appian. Appian Cloud external connectivity documentation lists Dynamic VPN Routing, AWS PrivateLink Integration, and Cloud Secure Link. Gartner Peer Insights snippet says Appian integrates with external systems via REST APIs, SOAP services, databases, and RPA components. Appian's API integration page describes modular, reusable API connections to enterprise systems.",
+        "score": 4,
+        "rationale": "Appian has a strong integration story with external connectivity options, API/document-store integration, and Gartner BOAT recognition that explicitly references connectivity. However, I did not find direct iPaaS-category leadership evidence for Appian, so the score remains 4 instead of 5.",
+        "reasoning": "Appian’s external connectivity documentation details multiple connectivity options, including static and dynamic VPN approaches, which indicates substantial enterprise integration depth. The Q1 2026 product highlights add external document store integration and data-fabric connectivity, showing current investment in integration breadth. Analyst-wise, Gartner’s BOAT framing and Appian’s 2025/2026 BOAT leadership mentions explicitly tie business orchestration platforms to connectivity, but BOAT is broader than the direct iPaaS category specified for this topic. Because the strongest analyst signal is adjacent rather than a direct iPaaS/ API management leadership match, Appian earns a strong 4, not a 5.",
+        "evidence": "Appian's cloud external connectivity documentation compares multiple connection options, including Static VPN and Dynamic VPN. Appian's Q1 2026 product highlights announce external document store integration that syncs external document-system metadata with Appian. Appian's 2025/2026 BOAT leadership materials quote Gartner that BOAT platforms unify process orchestration, connectivity, and agentic features.",
         "sources": [
+          "https://docs.appian.com/suite/help/26.10/Appian_cloud_external_connectivity.html",
           "https://appian.com/blog/2026/q1-release-highlights",
-          "https://docs.appian.com/suite/help/26.7/Appian_cloud_external_connectivity.html",
-          "https://www.gartner.com/reviews/product/appian-platform",
-          "https://appian.com/products/platform/process-automation/api-integration"
+          "https://appian.com/about/explore/press-releases/2025/appian-is-named-a-leader-in-inaugural-gartner-magic-quadrant-for-business-orchestration-and-automation-technologies"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -361,14 +359,13 @@
       {
         "category": "Time-to-Value & User Experience",
         "score": 5,
-        "rationale": "Appian qualifies as best-in-class on this topic because the research surfaced direct-match analyst leadership in the Gartner Magic Quadrant for Enterprise Low-Code Application Platforms, which maps directly to time-to-value and user experience. Its low-code and AI-assisted development evidence reinforces that leadership with product depth focused on fast delivery and usable design.",
-        "reasoning": "The scoring framework maps this topic to Enterprise Low-Code Application Platforms, and the search results directly surfaced Appian as a Leader in that Gartner Magic Quadrant. Under the analyst leadership rule, a direct-match MQ Leader warrants a 5 unless there is contradicting evidence, and none was found. Product evidence also aligns: Appian’s low-code platform emphasizes visual app design, and 2026 release content highlights Composer, AI-assisted editing, and multi-file requirements upload that should reduce build time. Because both direct-match analyst recognition and current feature evidence point the same way, this is one of the clearest 5s in the set.",
-        "evidence": "Search results state Appian was a Leader in the Gartner Magic Quadrant for Enterprise Low-Code Application Platforms. Appian's low-code platform page says it empowers pro and citizen developers with visual and intuitive low-code application design capabilities. Appian's 2026 Q1 release highlights say Composer generates complete application plans from requirements documents and notes, and adds direct AI editing and multi-file requirements upload.",
+        "rationale": "Appian merits a 5 here because it has direct-match analyst leadership in the 2025 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms, the analyst category mapped to this topic. Its low-code and AI-assisted app-building evidence supports fast delivery and strong user experience for enterprise process apps.",
+        "reasoning": "For this topic, the system rubric maps directly to Enterprise Low-Code Application Platforms, and Appian has a recent direct-match leadership claim: Appian was recognized as a Leader in the 2025 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms. First-party product pages also show generative AI and low-code app building, while recent product and customer-facing materials emphasize governed workflows and business/IT co-creation speed. That combination of direct analyst leadership plus current product evidence satisfies the rule for a 5. Unlike adjacent-category reasoning, this one is a genuine direct match to the topic’s analyst category.",
+        "evidence": "Appian announced it was recognized as a Leader in the 2025 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms. Appian's low-code platform page says users can use generative AI to build next-gen apps or create custom AI models with low-code. Appian's 2026 ERP modernization content says Appian's low-code tools, pre-built SAP connectors, and governed workflows help business and IT co-create quickly.",
         "sources": [
-          "https://investors.appian.com/news-releases/news-release-details/appian-named-leader-2024-gartnerr-magic-quadranttm-process",
-          "https://www.gartner.com/reviews/market/enterprise-low-code-application-platform",
+          "https://investors.appian.com/news-releases/news-release-details/appian-recognized-leader-2025-gartnerr-magic-quadranttm",
           "https://appian.com/products/platform/low-code",
-          "https://appian.com/blog/2026/q1-release-highlights"
+          "https://appian.com/blog/2026/appian-erp-modernization"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -378,14 +375,13 @@
       {
         "category": "Agentic Capabilities",
         "score": 4,
-        "rationale": "Appian has moved beyond basic AI features into enterprise-grade agentic automation with Agent Studio, orchestration, and governance capabilities. The offering looks strong and recent, but the analyst evidence surfaced was adjacent through BOAT and low-code/AI categories rather than a clean direct-match agentic analyst category, so the score is capped at 4.",
-        "reasoning": "Appian’s AI agents page explicitly says customers can build, govern, and orchestrate AI agents in Agent Studio, which is direct product evidence for this topic. Recent 2025-2026 releases also emphasize agentic automation, AI-assisted development, and process insights via the MCP Server, showing current investment rather than stale experimentation. Analyst-adjacent evidence exists: BOAT coverage references agentic features and Appian’s 2025 BOAT leadership is a strong supporting signal, but BOAT is broader than pure agentic capability and therefore does not justify a 5 for a non-UiPath vendor under the strict direct-match rule. That leaves Appian as strong, recent, and enterprise-oriented here, but not analyst-anchored enough for best-in-class.",
-        "evidence": "Appian's AI Agents page says customers can build, govern, and orchestrate enterprise-grade AI agents in Agent Studio. Appian's April 2026 announcement says new capabilities in agentic automation and AI-assisted spec-driven development transform complex work. Appian's November 2025 press release says it launched new AI capabilities to automate complex work and accelerate application modernization. Appian release notes say process insights capabilities were added to the Appian MCP Server, enabling questions such as how long cases are taking.",
+        "rationale": "Appian now has substantial agentic capabilities, including Agent Studio and explicit build-govern-orchestrate messaging for AI agents, but I did not find a direct-match Gartner/Forrester/IDC leadership report specifically for agentic platforms. The evidence supports a strong 4 rather than a 5.",
+        "reasoning": "Appian’s AI Agents page says Agent Studio lets users build, govern, and orchestrate AI agents in one platform, which is a concrete and current capability claim. Its April and November 2026 announcements add agentic automation, AI-assisted spec-driven development, agent management, and a simplified agentic interface, showing rapid recent product progress. Gartner BOAT recognition and commentary about orchestration/governance for safely deploying agentic AI are strong supporting evidence, but BOAT is broader than a direct analyst category exclusively for agentic platforms. Under the non-UiPath 5-score rule, that adjacent analyst signal caps the score at 4.",
+        "evidence": "Appian's AI Agents page says Agent Studio allows customers to build, govern, and orchestrate AI agents in one platform. Appian's April 2026 announcement says new capabilities in agentic automation and AI-assisted spec-driven development were introduced at Appian World. Appian's November 2026 control plane announcement says Appian shared new agent management capabilities and an agentic interface.",
         "sources": [
-          "https://appian.com/products/platform/artificial-intelligence/ai-agents",
-          "https://investors.appian.com/news-releases/news-release-details/appian-advances-ai-process-deliver-enterprise-outcomes-scale",
-          "https://appian.com/about/explore/press-releases/2025/appian-launches-new-ai-capabilities-to-automate-complex-work",
-          "https://docs.appian.com/suite/help/26.7/Appian_Release_Notes.html"
+          "https://appian.com/ai/ai-agents",
+          "https://appian.com/about/explore/press-releases/2026/appian-advances-ai-in-process-to-deliver-enterprise-outcomes-at-scale",
+          "https://appian.com/about/explore/press-releases/2026/appian-advances-control-plane-capabilities"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -395,14 +391,13 @@
       {
         "category": "BPM & Orchestration",
         "score": 5,
-        "rationale": "Appian is best-in-class on BPM & Orchestration because the research surfaced direct-match leadership in the 2025 Gartner Magic Quadrant for Business Orchestration and Automation Technologies and in the 2025 Forrester Wave for Digital Process Automation. That combination, alongside Appian’s longstanding BPM product depth, squarely meets the rubric for a 5.",
-        "reasoning": "This is the strongest topic in the set from an analyst-evidence standpoint. The results explicitly show Appian named as a Leader in Gartner’s inaugural BOAT Magic Quadrant, which directly matches the topic per the topic-to-analyst mapping. Separate results also show Appian as a Leader in the 2025 Forrester Wave for Digital Process Automation, a second direct market signal that reinforces the score rather than serving as adjacent evidence. With direct-match analyst leadership plus Appian’s BPM product page emphasizing workflow, governance, and continuous process improvement, a 5 is required by the rubric.",
-        "evidence": "Appian's analyst-report page and press release state Appian is a Leader in the 2025 Gartner Magic Quadrant for Business Orchestration and Automation Technologies. The BOAT press release quotes Gartner's definition that BOAT platforms unify process orchestration, connectivity, and agentic features. Appian's Forrester Wave report page says Appian was named a leader in the Q3 2025 Digital Process Automation evaluation. Appian's BPM product page says its BPM capabilities help customers build workflows, enhance governance, increase efficiency, and continuously improve processes.",
+        "rationale": "Appian deserves a 5 on BPM & Orchestration because it has direct-match analyst leadership in the Gartner Magic Quadrant for Business Orchestration and Automation Technologies, which maps precisely to this topic. Additional evidence from Forrester DPA recognition and Appian’s BPM/orchestration product depth reinforces best-in-class maturity.",
+        "reasoning": "The topic maps directly to BOAT, and Appian’s analyst-report page and 2026 blog both state Appian is a Leader in the 2026 Gartner Magic Quadrant for Business Orchestration and Automation Technologies. Appian also surfaced in other evidence as a Leader in Forrester’s 2025 Digital Process Automation wave, which reinforces but is not required once the direct BOAT leadership is established. Product materials further describe end-to-end process design, automation, and optimization, consistent with a mature orchestration platform. Because the analyst leadership is a genuine direct match to the topic, the rubric requires a 5.",
+        "evidence": "Appian's analyst report page states Appian has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Business Orchestration and Automation Technologies. Appian's September 2026 BOAT blog states Appian was named a Leader in the 2026 Gartner Magic Quadrant for BOAT. A 2025 industry article reports Forrester named Appian a Leader in Digital Process Automation technology.",
         "sources": [
           "https://appian.com/resources/analyst-reports/gartner-boat-magic-quadrant",
-          "https://appian.com/about/explore/press-releases/2025/appian-is-named-a-leader-in-inaugural-gartner-magic-quadrant-for-business-orchestration-and-automation-technologies",
-          "https://appian.com/resources/analyst-reports/forrester-wave-digital-process-automation",
-          "https://appian.com/products/platform/process-automation/business-process-management-bpm"
+          "https://appian.com/blog/2026/gartner-boat-automation-trends",
+          "https://automationtoday.net/news/forrester-names-appian-ibm-pegasystems-salesforce-and-servicenow-as-dpa-leaders/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -412,13 +407,13 @@
       {
         "category": "Testing & Evaluation (Functional + Performance)",
         "score": 2,
-        "rationale": "The search results did not surface a dedicated Appian testing product or direct analyst coverage in AI-augmented software testing or cloud testing. There is some adjacent evidence around accessibility and system logging, but not enough to show a mature standalone testing capability, so this lands as emerging/basic rather than unsupported.",
-        "reasoning": "I ran direct testing-oriented searches plus Gartner and IDC category searches, and the results stayed mostly adjacent: accessibility conformance, system logs, low-code development guidance, and general platform pages. That is not evidence of a full-featured testing suite on par with vendors recognized in software testing analyst categories. At the same time, the presence of functional performance statements in the VPAT and performance-related system logs shows some real but limited support around evaluation and platform performance rather than complete absence. Because there is thin, differently labeled evidence instead of strong product proof, 2 is the better fit than 1.",
-        "evidence": "Appian's accessibility conformance report includes Functional Performance Statements and product accessibility features such as extending the user session. Appian system logs documentation provides performance measurements on reporting functionality and metrics tied to long evaluation times and memory usage. An Appian low-code guide snippet mentions AI tools that provide design suggestions and generate testing, but the results did not surface a dedicated testing product or testing analyst recognition.",
+        "rationale": "I found only thin, indirect evidence for Appian on dedicated functional/performance testing capabilities, and no direct analyst or product evidence of a mature testing suite comparable to its BPM and low-code strengths. That supports an emerging/basic score rather than confident absence or enterprise strength.",
+        "reasoning": "The searches did not surface a first-party Appian testing product page or direct evidence of broad functional/performance testing tooling; instead, results were mostly adjacent materials such as low-code reviews, AI-assisted development, and indirect mentions of testing OCR or deployment quality. Gartner search results pointed to broader low-code categories, not AI-augmented software testing leadership for Appian. That gap is meaningful because this topic expects dedicated test automation depth, not just general software delivery capability. Since there is some inference that application teams can test as part of delivery workflows but little direct proof of a full testing product, 2 is more appropriate than 1 or 3.",
+        "evidence": "Searches for Appian in AI-augmented software testing surfaced broad Gartner low-code review pages rather than a dedicated Appian testing offering or leadership claim. Appian's AI-assisted development and agent release materials appeared in testing searches, indicating adjacent delivery support but not direct evidence of a mature functional and performance testing suite. The strongest 2026 third-party result was an Appian competitive analysis page focused on document processing rather than dedicated software testing capabilities.",
         "sources": [
-          "https://appian.com/legal/accessibility-conformance-report-vpat-508",
-          "https://docs.appian.com/suite/help/26.7/Logging.html",
-          "https://appian.com/blog/acp/low-code/comprehensive-guide-low-code-development"
+          "https://www.gartner.com/reviews/market/ai-augmented-low-code-application-platforms",
+          "https://appian.com/ai/ai-assisted-development",
+          "https://idp-software.com/evaluate/appian/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -428,14 +423,13 @@
       {
         "category": "Monitoring & Observability",
         "score": 3,
-        "rationale": "Appian has credible internal monitoring and observability support through process monitors, application monitoring, system-resource guidance, and business observability content. However, the evidence points to adequate platform observability rather than leadership in an observability-platform market.",
-        "reasoning": "Appian documentation directly addresses monitoring applications and system resources, which is a strong fit for the operational half of this topic. Community evidence also shows users relying on Appian’s process monitor for flow and subprocess visibility, indicating the capability is real in practice rather than merely marketed. At the same time, the analyst-category search did not surface Appian as a leader in Gartner’s Observability Platforms category, which would be expected for a 5 in this topic area. The result is an adequate and practical observability posture, but not one evidenced as a market-leading observability platform.",
-        "evidence": "Appian documentation says it is important to monitor system resources and ensure sufficient capacity, indicating built-in operational monitoring guidance. A 2025 Appian Community thread says Appian's process monitor allows users to see flow behavior across orchestrator and subprocess flows. Appian's AI page asks what monitoring or analytics are available for AI performance and ROI, indicating platform-level monitoring constructs. Appian's 2024 business observability article focuses on real-time data monitoring for process management.",
+        "rationale": "Appian has credible monitoring and observability support through process/log monitoring, operational docs, and business observability guidance, but the evidence does not indicate a top-tier observability platform. That makes Appian adequate rather than strong on this topic.",
+        "reasoning": "Appian’s documentation tells operators to monitor processes and logs after each release and provides DevOps monitoring guidance, which is core but conventional functionality. Its business observability content discusses logs, metrics, and traces conceptually, and Appian AI materials mention observability among controls, but I did not find evidence of direct leadership in the observability-platform market or unusually deep technical monitoring product breadth. This suggests Appian supports monitoring well enough for its platform operations without being a best-of-breed observability vendor. The result is a 3: credible and working, but not obviously broad or differentiated enough for a 4 or 5.",
+        "evidence": "Appian's DevOps monitoring documentation instructs teams to monitor processes and logs for errors after each release. Appian's 2024 business observability article describes observability in terms of logs, metrics, and traces to explain why issues occur. Appian's AI platform page lists observability alongside access controls, guardrails, traceability, and auditability.",
         "sources": [
-          "https://docs.appian.com/suite/help/26.6/monitoring-applications.html",
-          "https://community.appian.com/process-modeling-15/how-to-enable-early-error-detection-and-observability-in-orchestrator-and-subprocess-flows-14807",
-          "https://appian.com/products/platform/artificial-intelligence",
-          "https://appian.com/blog/acp/process-mining/improve-business-observability-steps"
+          "https://docs.appian.com/suite/help/26.10/monitoring-applications.html",
+          "https://appian.com/blog/acp/process-mining/improve-business-observability-steps",
+          "https://appian.com/ai"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -445,31 +439,29 @@
       {
         "category": "Traceability & Governance",
         "score": 4,
-        "rationale": "Appian appears strong on traceability and governance through audit-oriented process/data traceability, AI governance controls, and newer native release-management capabilities. The evidence supports broad governance maturity, though the topic lacks a dedicated analyst category and the support is mainly first-party.",
-        "reasoning": "Traceability is explicitly surfaced in older but still relevant Appian messaging about process and data traceability, while more recent evidence shows governance controls for AI actions and native release management that should improve deployment traceability. This mix suggests Appian treats governance as a platform concern spanning AI, releases, and regulated workflows. I excluded competitor comparison pages from the score even though they appeared in search results, so the judgment rests on first-party topic-aligned evidence. Given the no-MQ structure of this topic, Appian’s breadth and recency support a 4.",
-        "evidence": "Appian's AI platform page explicitly references governance controls over AI actions. Appian's 2022 release announcement says Appian Portals inherits the traceability of Appian processes and data. Appian's June 2026 native release management announcement says the feature helps teams deploy faster and with fewer issues, supporting change governance and release traceability. Appian Community's Correspondence Center listing describes governance-risk and compliance-gap reduction features for handling correspondence.",
+        "rationale": "Appian is strong on traceability and governance, with explicit controls for auditability, policy enforcement, cost governance, and process/data traceability. The evidence indicates broad governance depth, though this no-MQ topic should generally cap at 4 absent undisputed category-defining proof.",
+        "reasoning": "Appian’s AI platform page explicitly lists access and permissions, guardrails and policy enforcement, traceability and auditability, observability, and model controls. The 2022 platform release note also stated Appian Portals inherited the traceability of processes and data, and 2026 release-management capabilities show additional governance over deployments. This is more than generic compliance language: it points to real operational and AI-governance controls across lifecycle and runtime. Because Traceability & Governance has no dedicated analyst MQ and the available evidence is strong but primarily first-party, 4 is the right score.",
+        "evidence": "Appian's AI platform page lists access and permissions, guardrails and policy enforcement, traceability and auditability, observability, and model controls. A 2022 Appian platform release announcement said Appian Portals inherit the traceability of Appian processes and data. Appian's Native Release Management capability adds platform-level governance over deployments to help teams deploy faster with fewer issues.",
         "sources": [
-          "https://appian.com/products/platform/artificial-intelligence",
+          "https://appian.com/ai",
           "https://investors.appian.com/news-releases/news-release-details/latest-version-appian-low-code-platform-now-available-0",
-          "https://appian.com/blog/pm/appian-releases-native-release-management",
-          "https://community.appian.com/b/appmarket/posts/correspondence-center"
+          "https://appian.com/blog/pm/appian-releases-native-release-management"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Process Intelligence",
         "score": 5,
-        "rationale": "Appian is best-in-class on Process Intelligence because the evidence surfaced direct-match leadership in the Gartner Magic Quadrant for Process Mining Platforms, which maps directly to this topic. Appian also supports the score with product evidence around Process HQ, process mining, and process intelligence workflows.",
-        "reasoning": "This topic has clean direct-match analyst evidence: Appian’s product and press results state it was named a Leader in the 2024 Gartner Magic Quadrant for Process Mining Platforms. Under the analyst leadership rule, that direct-match leadership is sufficient for a 5 absent contradicting evidence, and none appeared in the search results. Product materials reinforce the fit by describing Process HQ as Appian’s process intelligence tool using data fabric and process mining, and the Gartner market page describes the expected capability set such as advanced analysis and SLA tracking. With both analyst recognition and substantive product depth, 5 is the correct absolute maturity score.",
-        "evidence": "Appian's process intelligence product page says Appian is recognized as a leader in the Gartner Magic Quadrant for Process Mining Platforms. Appian's May 2024 press release says Gartner defines process mining platforms as tools that deliver visibility and insights to innovation leaders. Appian's Process HQ session describes the tool as using data fabric, process mining, and related capabilities to turn data into actionable insight. A Gartner market page for process intelligence platforms lists capabilities such as process/task mining, advanced analysis, alerting, and SLA tracking, aligning with Appian's positioning in this space.",
+        "rationale": "Appian merits a 5 because I found direct-match analyst leadership for process mining/process intelligence: Appian was named a Leader in the 2024 Gartner Magic Quadrant for Process Mining Platforms. Product evidence around Process HQ and end-to-end optimization reinforces that best-in-class standing.",
+        "reasoning": "This topic maps to process mining/process intelligence platforms, and Appian’s 2024 investor release explicitly states Appian was named a Leader in Gartner’s Magic Quadrant for Process Mining. Its process-intelligence product page describes Process HQ measuring and monitoring process performance with AI, data fabric, and business insights, which shows concrete product depth beyond analyst branding alone. Additional first-party educational material also aligns Appian with the process intelligence category vocabulary rather than treating it as a side feature. Because the analyst leadership is a direct match to the topic, the rubric supports a 5.",
+        "evidence": "Appian announced in May 2024 that it was named a Leader in the 2024 Gartner Magic Quadrant for Process Mining. Appian's process intelligence product page says Process HQ measures and monitors process performance and key business insights using AI and data fabric. Appian's process intelligence materials frame process mining and process intelligence as enterprise tools for optimizing operational performance.",
         "sources": [
-          "https://appian.com/products/platform/process-intelligence",
           "https://investors.appian.com/news-releases/news-release-details/appian-named-leader-2024-gartnerr-magic-quadranttm-process",
-          "https://appian.com/learn/events/event-videos/appian-world-2025/transforming-data-into-actionable-insight-with-process-intelligence",
-          "https://www.gartner.com/reviews/market/process-intelligence-platforms"
+          "https://appian.com/products/platform/process-intelligence",
+          "https://appian.com/learn/topics/process-intelligence/what-is-business-process-intelligence"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -478,46 +470,45 @@
       },
       {
         "category": "Licensing & TCO",
-        "score": 2,
-        "rationale": "Appian’s Licensing & TCO picture is relatively opaque in the search results: there is an official pricing page, but much of the surfaced discussion around TCO comes from disallowed third-party pricing-benchmark content rather than clear first-party packaging detail. That supports an emerging/basic score for transparency rather than a stronger score for mature, buyer-friendly licensing clarity.",
-        "reasoning": "This topic is specifically about pricing transparency and packaging, not broader platform strength. The official pricing page was surfaced, but the snippet mostly notes that some features may be limited in self-managed deployments and does not provide much concrete pricing transparency in the available result summary. Most other search results were consultancy or pricing-benchmark sites that are explicitly disallowed as sources, so I did not use them. Because the citable, first-party evidence on packaging/TCO clarity is thin, the score should be kept low rather than inferred upward from Appian’s overall product maturity.",
-        "evidence": "Appian's pricing page indicates some features may not be available or may have limited functionality in self-managed deployments. The available official search-result evidence provided limited first-party detail on transparent price structure in the snippet, making TCO assessment less clear than other topics.",
+        "score": 3,
+        "rationale": "Appian’s licensing story is credible but only moderately transparent: it offers a free version and plan structure, yet detailed enterprise cost mechanics are not fully exposed in first-party results. The evidence supports an adequate score rather than clearly low or strongly differentiated maturity.",
+        "reasoning": "For this topic, pricing pages are appropriate, and Appian’s pricing page shows a free version and references feature entitlements and possible limitations for self-managed deployments. The plans page confirms that Appian packages the platform into formal plan structures, but the search results did not expose broad first-party numeric pricing transparency or detailed TCO tooling. That means prospective buyers get some packaging clarity, but not unusually open or simple enterprise pricing evidence from the surfaced results. Since Licensing & TCO has no analyst MQ and the available proof is mixed rather than exceptional, 3 is the best fit.",
+        "evidence": "Appian's pricing page states there is a free version for exploring the platform and building applications in a personal development environment. The pricing page notes that some features may not be available or may have limited functionality in self-managed deployments. Appian's plans page indicates formal plan packaging for the enterprise AI automation platform.",
         "sources": [
           "https://appian.com/products/pricing",
-          "https://docs.appian.com/suite/help/26.7/System_Requirements.html"
+          "https://appian.com/support/resources/plans"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "low",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Industry applicability / business domain applicability",
         "score": 4,
-        "rationale": "Appian has broad industry applicability across regulated sectors and government, with evidence spanning public sector, healthcare compliance, banking operations, ERP modernization, and domain-specific solutions. The platform appears strong in cross-industry applicability, especially for process-heavy enterprises.",
-        "reasoning": "The evidence repeatedly points to Appian being used in heavily regulated, domain-intensive environments rather than only generic workflow scenarios. Trust/compliance materials include healthcare relevance via HIPAA, and Appian’s public-sector press release says it is trusted by every cabinet-level agency in the US government. Additional evidence shows ERP modernization for SAP-centered enterprises and banking-specific value messaging, which together suggest wide business-domain applicability. Because this topic has no analyst MQ and the evidence is still mostly first-party, 4 is the right ceiling and score.",
-        "evidence": "Appian Cloud compliance materials state Appian Cloud is compliant with HIPAA security requirements, supporting healthcare applicability. Appian says it is trusted by every cabinet-level agency in the US government, indicating deep public-sector applicability. Appian's ERP modernization content targets SAP and S/4HANA transformation use cases. Appian published banking-operations content focused on AI-driven automation reducing total cost of operations.",
+        "rationale": "Appian shows strong cross-industry applicability with evidence spanning financial services, life sciences, public sector, healthcare, manufacturing, and insurance ecosystems. The breadth is clearly enterprise-wide, though this no-MQ topic does not have enough undisputed evidence to justify a 5.",
+        "reasoning": "Recent Appian partner and customer ecosystem materials mention delivery across financial services, life sciences, public sector, healthcare, automotive, energy, telecom, manufacturing, retail, and insurance. Appian also publishes industry solution pages such as supply chain orchestration, indicating reusable business-domain templates and packaged applicability rather than one-off use cases. This breadth supports a strong score because it demonstrates repeated applicability across multiple regulated and operationally complex verticals. I did not see enough direct evidence of category-defining dominance in industry solutions to exceed the default ceiling of 4 for a no-MQ topic.",
+        "evidence": "Appian's 2025 partner award announcement references work across financial services, life sciences, public sector, healthcare, automotive, energy, and manufacturing. Appian partner ecosystem pages describe solutions across Financial Services & Insurance, Public Sector, Healthcare, Telecom, Manufacturing, Pharmaceutical, Retail, and other industries. Appian publishes industry-specific solution content such as supply chain orchestration.",
         "sources": [
-          "https://appian.com/support/resources/trust/compliance",
-          "https://investors.appian.com/news-releases/news-release-details/appian-trusted-every-cabinet-level-agency-us-government",
-          "https://appian.com/blog/2026/appian-erp-modernization",
-          "https://appian.com/blog/2025/proving-the-value-of-ai-driven-automation-for-banking-ops"
+          "https://investors.appian.com/news-releases/news-release-details/appian-congratulates-2025-partner-award-winners-delivering",
+          "https://appian.com/partners/partner-program/all-partners/yexle",
+          "https://appian.com/industries/broad-markets/supply-chain-orchestration"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Long-term value",
         "score": 4,
-        "rationale": "Appian shows strong long-term value signals through ongoing 2025-2026 product investment, analyst recognition in core process categories, and positioning around avoiding technical debt in enterprise AI/process work. The evidence supports durable strategic value, though this topic has no analyst MQ of its own and the strongest proof is directional rather than financial-outcome specific.",
-        "reasoning": "Recent release notes and product announcements show continued investment in process insights, AI-assisted development, and agentic automation, which are relevant indicators of roadmap durability. Appian’s media-coverage page surfaces messaging around long-term business value rather than runaway technical debt, aligning with the platform’s positioning for sustainable enterprise transformation. The vendor also continues to win major analyst recognition in adjacent core markets like BOAT and process mining, which strengthens the case that the platform is not stagnating. Still, since Long-term value has no direct analyst category and the surfaced evidence is not full of quantified multiyear customer-outcome metrics, 4 is more disciplined than 5.",
-        "evidence": "Appian release notes show ongoing platform investment, including process insights capabilities added to the Appian MCP Server. Appian's 2026 media-coverage page references long-term business value rather than runaway technical debt. Recent 2025-2026 Appian materials show active investment in AI, process orchestration, and enterprise automation capabilities.",
+        "rationale": "Appian offers strong long-term value signals through continued 2025-2026 product investment, durable analyst recognition, and enterprise customer orientation, but the public evidence surfaced is still mostly qualitative rather than definitive proof of undisputed category leadership on value realization. That supports a 4.",
+        "reasoning": "The 2026 and 2025 materials show ongoing investment in control plane, agentic automation, process intelligence, and low-code platform enhancements, which are positive indicators for platform durability and roadmap commitment. Appian also continues to earn major analyst recognition across BOAT, low-code, DPA, and process mining, suggesting sustained market relevance rather than a narrow legacy niche. However, the search results here did not surface a rich set of first-party ROI benchmarks or long-horizon customer outcome studies specific to this topic; much of the strongest available evidence is indirect. Because Long-term value has no dedicated MQ and the proof is strong but not undisputedly exceptional, 4 is the right score.",
+        "evidence": "Appian's 2026 announcements show continued investment in control plane, safety, agent management, and agentic automation capabilities. Appian's 2025-2026 analyst-related materials show leadership recognition in BOAT and low-code-adjacent markets, indicating sustained strategic relevance. Appian's overall platform messaging focuses on accelerating work, reducing cost, and managing risk for large organizations, indicating enterprise value orientation.",
         "sources": [
-          "https://docs.appian.com/suite/help/26.7/Appian_Release_Notes.html",
-          "https://appian.com/about/explore/media-coverage",
-          "https://investors.appian.com/news-releases/news-release-details/appian-advances-ai-process-deliver-enterprise-outcomes-scale"
+          "https://appian.com/about/explore/press-releases/2026/appian-advances-control-plane-capabilities",
+          "https://appian.com/about/explore/press-releases/2026/appian-advances-ai-in-process-to-deliver-enterprise-outcomes-at-scale",
+          "https://appian.com/about/explore/overview"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -527,14 +518,13 @@
       {
         "category": "Business adaptability / Agility",
         "score": 4,
-        "rationale": "Appian is strong on business adaptability and agility thanks to its low-code design model, ERP agility-layer messaging, and frequent feature delivery aimed at faster change. The evidence points to real configurability and speed of adaptation, but this no-MQ topic should generally cap at 4 absent indisputable category-defining proof.",
-        "reasoning": "Appian’s low-code platform explicitly emphasizes visual, intuitive application design and adaptability as business needs evolve, which is directly on-topic. The ERP modernization and agility-layer materials further position Appian as a way to unlock continuous improvement and composable change on top of existing enterprise systems. Supporting signals from partner-award and public-sector content suggest these adaptability claims are being applied in live, domain-specific programs rather than only in demos. The result is a strong agility profile backed by current evidence, but still within the normal 4 ceiling for a no-analyst-MQ topic.",
-        "evidence": "Appian's low-code platform page says it empowers pro and citizen developers with visual, intuitive design capabilities and supports adaptability as business needs evolve. Appian's ERP modernization blog says S/4HANA migration will unlock needed agility and positions Appian around orchestration-led modernization. Appian's ERP modernization webinar describes Appian as a low-code agility layer that unlocks adaptability and empowers business users to drive continuous improvement. A 2024 partner-award release says Appian-powered capabilities were designed for adaptability and real-time operation.",
+        "rationale": "Appian is strong on adaptability and agility, with low-code development, drag-and-drop customization, pre-built connectors, and governed workflow changes aimed at faster business response. The evidence indicates mature flexibility, but this no-MQ topic still stops at 4.",
+        "reasoning": "Appian’s 2025 government procurement customization post says developers and even business analysts can tailor templates through drag-and-drop configuration, which is direct evidence of change agility. The 2026 ERP modernization material adds low-code tools, pre-built SAP connectors, and governed workflows that let business and IT co-create quickly, while Appian’s low-code platform page reinforces generative-AI-assisted app creation. These are practical signs of rapid adaptability rather than vague low-code claims. Since Business adaptability / Agility has no dedicated analyst category and the evidence, while strong, is not uniquely category-defining, 4 is appropriate.",
+        "evidence": "Appian's customization blog says developers and business analysts can tailor templates through drag-and-drop configuration. Appian's ERP modernization article says low-code tools, pre-built SAP connectors, and governed workflows empower business and IT to co-create fast. Appian's low-code platform page states customers can use generative AI to build next-gen apps or create custom AI models with low-code.",
         "sources": [
-          "https://appian.com/products/platform/low-code",
+          "https://appian.com/blog/2025/low-code-government-procurement-customization",
           "https://appian.com/blog/2026/appian-erp-modernization",
-          "https://appian.com/resources/webinars/low-code-agility-layer-erp-modernization",
-          "https://investors.appian.com/news-releases/news-release-details/appian-names-2024-public-sector-partner-award-winners"
+          "https://appian.com/products/platform/low-code"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
