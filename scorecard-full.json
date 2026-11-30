@@ -1036,13 +1036,13 @@
       {
         "category": "Security & Compliance",
         "score": 4,
-        "rationale": "UiPath shows strong enterprise-grade security and compliance maturity with built-in AI security controls, audit-oriented role visibility, and on-prem/self-hosted deployment support, but this topic has no direct analyst-MQ anchor and the evidence is primarily first-party. The platform is clearly more than basic or adequate, yet the available snippet set does not justify an exceptional no-MQ 5.",
-        "reasoning": "Recent first-party evidence is substantial: UiPath's May 2026 Automation Suite announcement emphasizes self-hosted AI capabilities to meet security and compliance requirements, and September 2025 investor-relations material highlights new AI security and compliance features. Automation Suite release notes from November 2025 add centralized role-assignment visibility explicitly tied to simplifying audits, compliance, and reporting, which indicates operationalized controls rather than generic trust claims. The evidence is current and topic-specific, but mostly vendor-published and not independently benchmarked in a dedicated analyst category, so the strongest objective maturity judgment is 4 rather than 5. This score reflects broad, enterprise-ready controls with minor evidence limitations around third-party validation depth on this exact topic.",
-        "evidence": "UiPath's May 2026 Automation Suite announcement says agencies can run recommended open-source models entirely within their own environments to meet security and compliance requirements. UiPath's September 2025 platform expansion announcement says powerful new AI security and compliance features are built into the platform. Automation Suite 2.2510.0 release notes say centralized role-assignment visibility simplifies audits, compliance, and reporting.",
+        "rationale": "UiPath shows strong enterprise security and compliance maturity, with a formal trust center and broad certification coverage including SOC 1 Type 2, SOC 2 Type 2, ISO/IEC 27001:2022, 27017, 27018, and ISO/IEC 42001:2023. This is strong rather than a 5 because this topic has no direct analyst-MQ anchor and the evidence, while robust, is primarily first-party trust material.",
+        "reasoning": "Recent first-party trust materials give direct evidence of a mature security and compliance program. UiPath's Trust Center lists SOC 1 Type 2, SOC 2 Type 2, ISO/IEC 27001:2022, ISO/IEC 27017:2015, ISO/IEC 27018:2019, and ISO 9001:2015, while the trust FAQs explicitly reference independent certification and attestation processes. Documentation for Delegate states that the service inherits the Automation Cloud compliance posture, showing controls are applied across newer agentic offerings as well. Under the no-MQ rule for this topic, the evidence supports a strong 4 with enterprise-grade breadth, but not an analyst-anchored 5.",
+        "evidence": "UiPath Trust Center lists SOC 1 Type 2, SOC 2 Type 2, ISO/IEC 42001:2023, ISO/IEC 27001:2022, ISO/IEC 27017:2015, ISO/IEC 27018:2019, and ISO 9001:2015. UiPath Trust and Security FAQs state UiPath has engaged accredited or independent third parties for ISO/IEC 27001 and SOC 2 assessments. Delegate documentation says the service inherits the compliance posture of UiPath Automation Cloud, including SOC 1/SOC 2 Type 2 and ISO/IEC 27001, 27017, and 27018.",
         "sources": [
-          "https://www.uipath.com/newsroom/uipath-automation-suite-delivers-agentic-ai-for-public-sector",
-          "https://ir.uipath.com/news/detail/407/uipath-accelerates-ai-transformation-with-expanded-capabilities-for-its-uipath-platform-for-agentic-automation-and-orchestration",
-          "https://docs.uipath.com/automation-suite/automation-suite/2.2510/release-notes/automation-suite-on-eks-aks-2-2510-0"
+          "https://trust.uipath.com/",
+          "https://www.uipath.com/legal/trust-and-security/faqs",
+          "https://docs.uipath.com/delegate/standalone/latest/user-guide/data-and-compliance"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1052,29 +1052,29 @@
       {
         "category": "Deployment & Operations",
         "score": 4,
-        "rationale": "UiPath has strong deployment and operations maturity through Automation Cloud plus Automation Suite for self-hosted and public-sector use cases, with ongoing release management and governance updates. The deployment breadth is enterprise-proven, but this no-MQ topic lacks enough independent evidence to elevate it to an undisputed 5.",
-        "reasoning": "UiPath's May 2026 public-sector announcement explicitly positions Automation Suite as bringing on-premises agentic AI beyond the cloud, showing meaningful deployment flexibility rather than SaaS-only delivery. The February 2026 Academy update snippet references deployment and governance challenges, while deprecation and release-note materials indicate active lifecycle management and product-operational discipline. Those signals support a broad deployment and operations capability spanning cloud and self-managed environments. Because the evidence is largely first-party and not anchored by a dedicated analyst category, the score lands at 4: strong and enterprise-ready, with no concrete weakness surfaced but also no basis for a no-MQ 5.",
-        "evidence": "UiPath Automation Suite was announced in May 2026 as delivering on-premises agentic AI capabilities beyond the cloud for the public sector. UiPath's February 2026 platform-updates course references deployment and governance as practical platform concerns addressed in the product. UiPath maintains a documented deprecation timeline and release-note cadence, evidencing operational lifecycle governance across the platform.",
+        "rationale": "UiPath has strong deployment and operational maturity, with cloud and self-hosted Automation Suite options and ongoing release management for enterprise operations. The platform's flexibility across operating constraints and documented upgrade/deprecation timelines support a strong score.",
+        "reasoning": "UiPath's Automation Suite product page explicitly positions the platform for different operating constraints and self-hosted deployments, while 2025 Automation Cloud release notes show continuing operational controls such as configurable own-LLM setup. The deprecation timeline documents phased migration and retirement planning through 2026, which is a sign of disciplined product operations rather than ad hoc change management. The agentic-automation platform messaging also points to a unified operating plane across people, robots, and agents. Because this topic has no dedicated analyst MQ and the evidence is mainly architectural and release-process depth, 4 is appropriate.",
+        "evidence": "UiPath Automation Suite is positioned as a self-hosted platform where customers can choose the right deployment for their operating constraints. Automation Cloud May 2025 release notes added the ability to configure customers' own LLMs, showing operational control over AI services. UiPath documentation publishes a deprecation timeline with phased changes extending into 2026, indicating managed lifecycle operations.",
         "sources": [
-          "https://www.uipath.com/newsroom/uipath-automation-suite-delivers-agentic-ai-for-public-sector",
-          "https://academy.uipath.com/courses/UiPath-Platform-February-2026-updates",
+          "https://www.uipath.com/product/automation-suite",
+          "https://docs.uipath.com/automation-cloud/automation-cloud/latest/release-notes/may-2025",
           "https://docs.uipath.com/overview/other/latest/overview/deprecation-timeline"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Scalability & Reliability",
         "score": 4,
-        "rationale": "UiPath demonstrates strong scalability and reliability through enterprise SaaS positioning, resilient automation features, and claims of unmatched scalability in recent platform launches. The evidence shows mature capability, but without a dedicated analyst category and with limited architecture-detail snippets, the most defensible score is 4.",
-        "reasoning": "The platform page states Automation Cloud provides the full UiPath platform with scalability and flexibility to automate any process, which is broad but somewhat marketing-led. More concretely, the April 2025 launch of the agentic automation platform describes reliable AI agents, robots, and people with unmatched scalability, flexibility, and compliance, and the November 2024 Test Suite release adds advanced test reporting described as essential for enterprise scalability. Together these indicate UiPath is building for enterprise scale, not just departmental automation. However, the snippets do not expose deeper HA/DR or SLA specifics in this session, so the evidence supports strong maturity rather than a best-in-class claim.",
-        "evidence": "UiPath's platform page says Automation Cloud provides scalability and flexibility to automate any process. UiPath's April 2025 agentic automation launch says the platform brings reliable AI agents, robots, and people together with unmatched scalability. UiPath's 2024.10 Test Suite release says advanced test reporting features are essential for enterprise scalability.",
+        "rationale": "UiPath demonstrates strong scalability and reliability through documented high availability and disaster recovery patterns for both Orchestrator and Automation Cloud. The evidence shows resilient multi-node and regional-outage design, but this no-MQ topic does not warrant a 5 absent truly undisputed external proof.",
+        "reasoning": "The Orchestrator high-availability documentation directly states that multi-node deployments provide redundancy and stability through failure resistance. Automation Cloud documentation separately describes a high-availability and disaster-recovery strategy designed to minimize service disruptions and protect data during regional outages. Automation Suite deployment documentation also references autoscaling considerations on EKS and AKS, which is relevant operational depth for scaled deployments. Taken together, this is clear enterprise-grade reliability engineering and merits a 4.",
+        "evidence": "UiPath Orchestrator documentation says high availability provides redundancy and stability for multi-node deployments through failure resistance. Automation Cloud documentation describes a high-availability and disaster-recovery strategy designed to minimize service disruptions and protect data during regional outages. Automation Suite deployment scenarios documentation discusses autoscaling behavior on EKS versus AKS for self-hosted deployments.",
         "sources": [
-          "https://www.uipath.com/platform/agentic-automation",
-          "https://ir.uipath.com/news/detail/388/uipath-launches-the-first-enterprise-grade-platform-for-agentic-automation",
-          "https://www.uipath.com/blog/product-and-updates/test-suite-2024-10-release-updates"
+          "https://docs.uipath.com/orchestrator/standalone/2025.10/installation-guide/high-availability",
+          "https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/high-availability-and-disaster-recovery-strategy",
+          "https://docs.uipath.com/automation-suite/automation-suite/2024.10/installation-guide-eks-aks/deployment-scenarios"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1084,29 +1084,29 @@
       {
         "category": "Connectivity & Integration",
         "score": 4,
-        "rationale": "UiPath has strong connectivity and integration maturity via Integration Service, API automation, and custom-connector support, but the analyst evidence found is adjacent rather than a direct iPaaS leadership anchor. That makes this a strong 4 rather than a direct-match 5.",
-        "reasoning": "First-party evidence shows meaningful integration depth: UiPath introduced Integration Service and in 2022 added Connector Builder for custom RESTful API connectors, indicating both packaged and extensible integration patterns. The deprecation timeline also references ongoing connection-management changes in Integration Service as recently as March 2026, which suggests the capability is actively developed rather than legacy. On analyst evidence, the search surfaced Gartner's application integration platform review category but did not yield a direct UiPath leadership position in a matching iPaaS report. Accordingly, UiPath appears broad and enterprise-capable on integration, but the direct-match analyst bar for a 5 was not met in this search set.",
-        "evidence": "UiPath introduced Integration Service as a platform capability for connecting applications and automations. UiPath's Connector Builder supports creation of custom connectors using any RESTful API. UiPath documentation references Integration Service connection-management changes in March 2026, showing ongoing product investment.",
+        "rationale": "UiPath's integration layer is strong, with Integration Service positioned as agent-ready enterprise connectivity and explicit connection management in Orchestrator. The evidence supports broad, mature integration capabilities, but I did not find a direct iPaaS/API-management analyst leadership match to justify a 5 on this topic.",
+        "reasoning": "Recent product evidence is good: the UiPath blog highlights Integration Service as the agent-ready connectivity layer for enterprise automation and AI, and 2026 agent release notes show agents can use Integration Service connections on their behalf. The deprecation timeline also confirms connection creation and management moved into Orchestrator in 2026, indicating platform-level consolidation of integration administration. UiPath's reference context additionally states 1,000+ Integration Service connectors, which aligns with the direction of the search findings, though I rely here on citable web evidence for the claims included. Because analyst evidence surfaced was adjacent rather than a direct iPaaS/API-management leadership signal, the topic lands at a strong 4 rather than 5.",
+        "evidence": "UiPath described Integration Service in September 2026 as the agent-ready connectivity layer for enterprise automation and AI. August 2026 agent release notes state agents can use Integration Service connections on their behalf. UiPath documentation says connection creation and management moved to Orchestrator starting March 12, 2026, with no impact on automations.",
         "sources": [
-          "https://www.uipath.com/blog/product-and-updates/introducing-uipath-integration-service",
-          "https://www.uipath.com/blog/product-and-updates/connector-builder-public-preview",
+          "https://www.uipath.com/blog/product-and-updates",
+          "https://docs.uipath.com/agents/automation-cloud/latest/release-notes/august-2026",
           "https://docs.uipath.com/overview/other/latest/overview/deprecation-timeline"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Time-to-Value & User Experience",
         "score": 4,
-        "rationale": "UiPath presents a strong case for fast time-to-value and improving user experience through healing, AI-assisted development, and explicit ROI acceleration messaging. The capability looks enterprise-proven, but the evidence here is mostly first-party and not enough to claim undisputed best-in-class status on this no-direct-MQ topic mapping.",
-        "reasoning": "UiPath's May 2025 Agents release notes describe Healing Agent reducing automation downtime, which directly supports faster value realization and lower support friction. Its September 2025 platform announcement explicitly says solutions accelerate ROI and time-to-value across agent-building, automation, and orchestration. Earlier product updates and Process Mining messaging also emphasize improved developer experiences and better user experience. These are strong indicators of mature UX and adoption-oriented design, but without a dedicated low-code analyst leadership citation surfaced in this session, 4 is the safest evidence-based score.",
-        "evidence": "UiPath's May 2025 Healing Agent update says the feature reduces automation downtime. UiPath's September 2025 platform expansion announcement says the solutions accelerate ROI and time-to-value across deployment stages. UiPath's 2023.4 release overview says new AI-powered features and developer experiences aim to improve time to automation value.",
+        "rationale": "UiPath offers a strong mix of AI assistance, self-healing automation, and browser-based/citizen-developer tooling that shortens time-to-value and broadens usability. It is a strong 4 because the UX evidence is substantial but not directly anchored by fresh enterprise low-code analyst leadership in the search results used here.",
+        "reasoning": "UiPath's AI Summit announcement linked GenAI Activities to faster time to value, and the May 2025 agent release notes introduced Healing Agent for intelligent self-healing of UI automations, reducing maintenance friction after deployment. On the usability side, UiPath's citizen-development guidance says Studio Web is the natural starting point for most citizen developers because it is browser-based and cross-platform, and Studio is positioned as one AI-native development experience spanning low-code and code-first work. Those pieces collectively indicate a well-developed UX and onboarding path across skill levels. I kept the score at 4 because the evidence shows strong practical usability improvements, but the analyst-category proof for low-code leadership was not directly established in the cited sources.",
+        "evidence": "UiPath said GenAI Activities provide access to a growing collection of GenAI use cases aimed at accelerating time to value. UiPath's May 2025 agent release notes introduced Healing Agent for intelligent, dynamic self-healing of UI-based automations. UiPath says Studio Web is a browser-based, cross-platform starting point for citizen developers, and Studio supports low-code, code-first, and AI-assisted development.",
         "sources": [
+          "https://www.uipath.com/newsroom/uipath-unveils-new-family-of-llms-at-ai-summit",
           "https://docs.uipath.com/agents/automation-cloud/latest/release-notes-ha/may-2025",
-          "https://ir.uipath.com/news/detail/407/uipath-accelerates-ai-transformation-with-expanded-capabilities-for-its-uipath-platform-for-agentic-automation-and-orchestration",
-          "https://www.uipath.com/blog/product-and-updates/2023-4-release-overview"
+          "https://www.uipath.com/product/studio"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1116,13 +1116,13 @@
       {
         "category": "Agentic Capabilities",
         "score": 4,
-        "rationale": "UiPath now has broad and rapidly maturing agentic capabilities, including agent creation, orchestration, governance, feedback loops, and on-prem support. The evidence is strong and recent, but the session did not surface a direct Gartner/IDC/Forrester leadership category exactly matching standalone agentic orchestration, so the score remains 4.",
-        "reasoning": "First-party evidence is substantial: the agentic automation platform page states Agent Builder lets enterprises create, customize, and deploy AI agents, while the February 2026 course references episodic memory, evaluations, and feedback loops. Automation Suite 2.2510.2 adds newly onboarded agentic capabilities in April 2026, and the May 2026 public-sector announcement extends these capabilities beyond cloud deployments. IDC Business Automation recognition and broader platform positioning mention agentic AI capabilities, governance, orchestration, and HITL workflows, but that category is closer to business automation platforms than a direct analyst category solely for agentic capabilities. That combination supports a strong 4 with high confidence rather than a direct-match 5.",
-        "evidence": "UiPath's agentic automation page says Agent Builder lets enterprises create, customize, and deploy AI agents for complex processes. UiPath's February 2026 platform-updates course references episodic memory, evaluations, and feedback loops for agentic automation. Automation Suite 2.2510.2 release notes say new agentic capabilities were onboarded in April 2026.",
+        "rationale": "UiPath has strong agentic capability maturity with Maestro orchestration, on-premises agentic AI support, and explicit observability, memory, and evaluation concepts in 2026 materials. I did not find a direct Gartner/Forrester/IDC agent-orchestration leadership match specific enough to force a 5, so the evidence supports a strong 4.",
+        "reasoning": "The current UiPath platform messaging explicitly says it coordinates people, agents, and systems with built-in orchestration, and the May 2026 public-sector announcement highlights expanded agentic capabilities beyond the cloud with self-hosted AI options. The April 2026 Automation Suite release notes say new agentic capabilities were onboarded to Automation Suite, while UiPath Academy's February 2026 update materials reference episodic memory, evaluations, and feedback loops as part of the platform's agentic feature set. Those are substantive signs of product depth rather than superficial marketing. Without a direct-match analyst leadership result for agentic orchestration itself, 4 is the disciplined score.",
+        "evidence": "UiPath's platform page says the Business Orchestration and Automation Platform coordinates people, agents, and systems with built-in orchestration. UiPath's May 2026 public-sector announcement says Automation Suite delivers on-premises agentic AI and expanded agentic capabilities beyond the cloud. UiPath Academy's February 2026 platform updates describe agentic features including episodic memory, evaluations, and feedback loops.",
         "sources": [
           "https://www.uipath.com/platform/agentic-automation",
-          "https://academy.uipath.com/courses/UiPath-Platform-February-2026-updates",
-          "https://docs.uipath.com/automation-suite/automation-suite/2.2510/release-notes/automation-suite-on-eks-aks-2-2510-2"
+          "https://www.uipath.com/newsroom/uipath-automation-suite-delivers-agentic-ai-for-public-sector",
+          "https://academy.uipath.com/courses/UiPath-Platform-February-2026-updates"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1132,13 +1132,13 @@
       {
         "category": "BPM & Orchestration",
         "score": 5,
-        "rationale": "UiPath scores 5 because recent evidence directly ties it to leadership in IDC's Business Automation Platforms assessment and positions it as an enterprise orchestration platform connecting AI agents, robots, and people across end-to-end processes. Combined with dedicated business-orchestration productization, that satisfies the direct-match analyst leadership rule for UiPath on this topic.",
-        "reasoning": "UiPath's business orchestration page explicitly describes software that connects AI agents, robots, and people across enterprise systems for end-to-end process execution. More importantly, May 2025 news says UiPath was named a Leader in the IDC MarketScape: Worldwide Business Automation Platforms 2025 Vendor Assessment, a direct and current analyst category match for this topic per the reference mapping. Gartner BOAT-specific search results were noisier, but the IDC leadership finding is current, named, and on-topic, and TechTarget's 2026 BPM roundup also describes UiPath as having evolved into an AI-powered automation and orchestration platform. Under the stated rules, that direct-match analyst leadership is enough to award a 5 absent contradicting evidence, and no contradicting evidence surfaced.",
-        "evidence": "UiPath's business orchestration product page says it connects AI agents, robots, and people across enterprise systems to execute end-to-end processes. UiPath's May 2025 newsroom announcement says it was named a Leader in the IDC MarketScape: Worldwide Business Automation Platforms 2025 Vendor Assessment. TechTarget's February 2026 BPM tools roundup says UiPath has evolved into an AI-powered automation and orchestration platform.",
+        "rationale": "UiPath is best-in-class on BPM & Orchestration because it is explicitly cited as a Leader in the 2026 Gartner Magic Quadrant for Business Orchestration and Automation Technologies and a Leader in the 2025 IDC MarketScape for Worldwide Business Automation Platforms. Its Maestro-centered orchestration story also shows current product depth beyond legacy RPA alone.",
+        "reasoning": "This topic has a direct analyst-category match, and the evidence is decisive. UiPath's September 2026 materials state it was named a Leader in Gartner's Magic Quadrant for Business Orchestration and Automation Technologies (BOAT), while the May 2025 IDC announcement states UiPath was named a Leader in IDC MarketScape: Worldwide Business Automation Platforms 2025 Vendor Assessment. The business orchestration product page reinforces that the platform coordinates agents, robots, APIs, and people under a governance and observability layer, which fits the category definition rather than merely adjacent automation tooling. Under the analyst leadership rule, the direct-match Gartner and IDC leadership makes this a required 5.",
+        "evidence": "UiPath's September 2026 announcement says it was named a Leader in the Gartner Magic Quadrant for Business Orchestration and Automation Technologies. UiPath's May 2025 announcement says it was named a Leader in IDC MarketScape: Worldwide Business Automation Platforms 2025 Vendor Assessment. UiPath's business orchestration page says the platform coordinates agents, robots, APIs, and people under one governance, audit, and observability layer.",
         "sources": [
-          "https://www.uipath.com/platform/agentic-automation/business-orchestration",
+          "https://ir.uipath.com/news/detail/466/uipath-recognized-as-a-leader-in-the-gartner-magic-quadrant-for-business-orchestration-and-automation-technology",
           "https://www.uipath.com/newsroom/uipath-named-a-leader-in-idc-marketscape-assessment",
-          "https://www.techtarget.com/searchcio/tip/17-top-business-process-management-tools"
+          "https://www.uipath.com/platform/agentic-automation/business-orchestration"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1148,13 +1148,13 @@
       {
         "category": "Testing & Evaluation (Functional + Performance)",
         "score": 5,
-        "rationale": "UiPath is best-in-class on this topic based on direct analyst leadership plus broad functional and performance testing coverage in Test Cloud. The score is mandated by the analyst-leadership rule and reinforced by recent product evidence.",
-        "reasoning": "This topic has the strongest evidence set in the session. UiPath has a direct-match leadership citation in the Gartner Magic Quadrant for AI-Augmented Software Testing Tools, and the reference context also establishes IDC MarketScape cloud-testing leadership; the search results surfaced citable URLs for both. First-party product evidence further shows Test Cloud covers performance testing, test automation, and mobile, while recent release and investor materials highlight evaluation features and enterprise testing breadth. With direct analyst leadership and no contradictory evidence, the correct score is 5.",
-        "evidence": "UiPath's analyst-report page says UiPath was named a Leader in the Gartner Magic Quadrant for AI-Augmented Software Testing Tools. UiPath's agentic testing page states Test Cloud supports performance testing, test automation, and mobile testing. UiPath's agentic testing page also states UiPath was named a Leader in the IDC MarketScape: Worldwide Cloud Testing 2022 Vendor Assessment.",
+        "rationale": "UiPath is best-in-class in testing and evaluation because it is directly recognized as a Leader in the Gartner Magic Quadrant for AI-Augmented Software Testing Tools and as a Leader in the IDC MarketScape for Worldwide Cloud Testing, with current Test Cloud positioning across the software-testing lifecycle. This score is required by the analyst leadership rule and UiPath reference context.",
+        "reasoning": "This is the clearest 5 in the set. UiPath's 2025 and 2026 materials tie Test Cloud to agentic testing across design, automation, execution, and management, and multiple result snippets directly cite Gartner and IDC leadership for the matching testing categories. The agentic-testing product page explicitly states Leader status in IDC MarketScape: Worldwide Cloud Testing 2022 Vendor Assessment, while Gartner-related result pages and newsroom items state Leader recognition in AI-Augmented Software Testing Tools and the newer agentic software QA framing. Because the system context already establishes the direct-match leadership facts and the search surfaced fresh citable URLs, Testing & Evaluation must score 5.",
+        "evidence": "UiPath's agentic testing page states it is a Leader in the IDC MarketScape: Worldwide Cloud Testing 2022 Vendor Assessment. UiPath's October 2025 materials state it was named a Leader in the Gartner Magic Quadrant for AI-Augmented Software Testing Tools. UiPath's 2026 analyst-report page says Test Cloud brings agentic testing across the software testing lifecycle to design, automate, execute, and manage tests.",
         "sources": [
-          "https://www.uipath.com/resources/automation-analyst-reports/gartner-magic-quadrant-ai-augmented-software-testing-tools",
           "https://www.uipath.com/platform/agentic-testing",
-          "https://www.uipath.com/newsroom/uipath-named-a-leader-gartner-magic-quadrant-ai-testing-tools"
+          "https://www.uipath.com/newsroom/uipath-named-a-leader-gartner-magic-quadrant-ai-testing-tools",
+          "https://www.uipath.com/resources/automation-analyst-reports/gartner-magic-quadrant-agentic-software-quality-assurance"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1164,13 +1164,13 @@
       {
         "category": "Monitoring & Observability",
         "score": 4,
-        "rationale": "UiPath has strong monitoring and observability capabilities through Insights/agent monitoring, engineering investment in OpenTelemetry-based observability, and platform-level monitoring features. However, no direct observability-platform analyst leadership was surfaced, so the evidence supports a strong 4 rather than 5.",
-        "reasoning": "The engineering post from July 2025 is especially valuable because it is concrete and technical: UiPath describes scaling observability with OpenTelemetry and ADX while retaining full Kusto capabilities for queries, joins, and visualizations. Product documentation adds that the Agents page acts as a centralized registry and observability hub to monitor performance and testing, and Automation Suite release notes mention monitoring features with L7 load balancers. This combination suggests meaningful internal and productized observability maturity. Still, the session did not surface evidence that UiPath is recognized in the dedicated observability-platform market, so the score remains 4.",
-        "evidence": "UiPath engineering described scaling observability with OpenTelemetry and ADX while retaining full Kusto query and visualization capabilities. UiPath documentation says the Agents page serves as a centralized registry and observability hub for all UiPath agents. Automation Suite 2.2510.0 release notes reference monitoring and security features with L7 load balancers.",
+        "rationale": "UiPath has strong monitoring and observability capabilities spanning Orchestrator monitoring, agent observability dashboards, and internal OpenTelemetry-based observability engineering. It does not qualify for a 5 because I did not find direct analyst leadership in the Observability Platforms market for UiPath itself.",
+        "reasoning": "UiPath's documentation shows multiple monitoring surfaces rather than a single basic dashboard. Orchestrator tenant monitoring uses enhanced monitoring powered by Insights real-time functionality with granular process data, while the Agents documentation describes a centralized registry and observability hub to monitor performance and testing of UiPath agents. The engineering blog adds technical depth by describing scaling observability with OpenTelemetry and Azure Data Explorer, suggesting this is backed by substantive platform engineering. Those signals justify a strong 4, with the ceiling constrained by the lack of direct-match observability-platform analyst evidence.",
+        "evidence": "UiPath Orchestrator documentation says enhanced monitoring leverages Insights real-time monitoring functionality and provides granular process information. UiPath says the Agents page in Automation Cloud is a centralized registry and observability hub for all UiPath agents. UiPath engineering described scaling observability using OpenTelemetry and Azure Data Explorer to improve monitoring at lower cost.",
         "sources": [
-          "https://engineering.uipath.com/scaling-observability-with-opentelemetry-adx-how-we-improve-the-monitoring-with-cost-reduced-42100a99b89a",
+          "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/tenant-monitoring",
           "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/managing-uipath-agents",
-          "https://docs.uipath.com/automation-suite/automation-suite/2.2510/release-notes/automation-suite-2-2510-0"
+          "https://engineering.uipath.com/scaling-observability-with-opentelemetry-adx-how-we-improve-the-monitoring-with-cost-reduced-42100a99b89a"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1180,13 +1180,13 @@
       {
         "category": "Traceability & Governance",
         "score": 4,
-        "rationale": "UiPath demonstrates strong governance and traceability through audit logs, role-based controls, PII masking, and unified audit capabilities across the platform. The evidence is recent and specific, but since this topic lacks a dedicated analyst category the documented maturity supports a 4 rather than a 5.",
-        "reasoning": "Recent product evidence is solid: Data Service July 2025 release notes tie audit logs to governance, traceability, and compliance, and the November 2025 governance blog describes role-based controls, folder permissions, and unified audit capabilities for traceable automation operations. September 2025 Automation Cloud notes also add PII In-Flight Masking in the AI Trust Layer governance panel, showing the governance stack extends into AI-specific controls. This is a broad and modern governance posture, not a basic control set. The absence of a named analyst category is not a weakness by itself, but it means the evidence ceiling is best interpreted as strong enterprise maturity rather than undisputed best-in-class.",
-        "evidence": "UiPath Data Service July 2025 release notes say audit logs support governance, traceability, and compliance. UiPath's November 2025 governance blog says role-based controls, folder permissions, and unified audit capabilities make automation intentional and traceable. UiPath's September 2025 Automation Cloud release notes say PII In-Flight Masking became generally available in the AI Trust Layer AI Governance panel.",
+        "rationale": "UiPath is strong on traceability and governance, with AI Trust Layer controls such as PII in-flight masking and explicit messaging around accountability and traceability across automations and AI. The evidence supports enterprise-grade governance depth, but this no-MQ topic remains a 4 rather than a 5.",
+        "reasoning": "The strongest direct evidence comes from 2025-2026 governance materials. Automation Cloud release notes state that PII In-Flight Masking became generally available in the AI Trust Layer AI Governance panel, providing real-time pseudonymization controls. UiPath's platform messaging says it makes every process accountable and every outcome traceable, and community-posted AI guardrails materials describe monitoring AI interactions, automations, and decisions for accountability and traceability. This combination of product control, auditability, and privacy support is strong and current, which fits a 4 on a topic without a standard analyst MQ.",
+        "evidence": "UiPath's September 2025 Automation Cloud release notes say PII In-Flight Masking is generally available in the AI Trust Layer AI Governance panel for real-time pseudonymization. UiPath's platform messaging says the platform makes every process accountable and every outcome traceable. UiPath AI Guardrails materials describe monitoring AI interactions, automations, and decisions for accountability and traceability.",
         "sources": [
-          "https://docs.uipath.com/data-service/automation-cloud/latest/release-notes/july-2025",
-          "https://www.uipath.com/blog/product-and-updates/agentic-enterprise-governance-and-security-2025-10-release",
-          "https://docs.uipath.com/automation-cloud/automation-cloud/latest/release-notes/september-2025"
+          "https://docs.uipath.com/automation-cloud/automation-cloud/latest/release-notes/september-2025",
+          "https://www.uipath.com/platform/agentic-automation",
+          "https://forum.uipath.com/t/uipath-ai-guardrails-where-innovation-meets-trust/5665377"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1195,80 +1195,81 @@
       },
       {
         "category": "Process Intelligence",
-        "score": 4,
-        "rationale": "UiPath has strong process-intelligence maturity with embedded process mining and task/process discovery, and third-party coverage indicates it has reached Leader status in Gartner's process-mining market. The evidence is good but slightly mixed in source quality and directness, so 4 is the most defensible current score.",
-        "reasoning": "The session surfaced current third-party commentary that UiPath moved into the Leaders quadrant for process mining and that its offering includes UiPath Process Mining. Gartner's process-intelligence market page defines the category scope around process and task mining, analysis, alerting, and SLA tracking, which is aligned with the capability being scored. UiPath's own July 2025 RPA MQ announcement also mentions embedded process intelligence, reinforcing that process insights are platformized rather than standalone afterthoughts. Because the clearest leadership evidence came through secondary coverage rather than a direct UiPath or Gartner vendor-specific press release for process mining, I stop at 4 with medium confidence instead of invoking a hard-rule 5.",
-        "evidence": "Solutions Review's May 2024 summary says UiPath moved from Challenger to Leader in Gartner's process mining Magic Quadrant and that its offering includes UiPath Process Mining. Gartner's process intelligence platform review category describes capabilities including process and task mining, process modeling, advanced analysis, alerting, and SLA tracking. UiPath's July 2025 RPA Magic Quadrant release says the platform includes embedded process intelligence.",
+        "score": 5,
+        "rationale": "UiPath is best-in-class in process intelligence because recent direct-match evidence shows it was named a Leader in the 2024 Gartner Magic Quadrant for Process Mining, and its product documentation includes conformance checking and simulation. This meets the direct analyst leadership rule for a 5.",
+        "reasoning": "This topic has a real analyst category and UiPath meets it directly. UiPath's May 2024 newsroom announcement states it was named a Leader in the Gartner Magic Quadrant for Process Mining, and the Gartner vendor review pages also place UiPath in the Process Intelligence Platforms market. Product documentation further confirms depth through conformance checking dashboards and process simulation capabilities in Automation Cloud. With direct-match Gartner leadership plus concrete feature depth, Process Intelligence earns a 5.",
+        "evidence": "UiPath's May 2024 announcement states it was named a Leader in the Gartner Magic Quadrant for Process Mining. UiPath Process Mining documentation includes a conformance checking dashboard for determining whether execution complies with a process model or conformance rules. UiPath Process Mining documentation includes process simulation to compare real-world process behavior against a modeled version.",
         "sources": [
-          "https://solutionsreview.com/business-process-management/key-takeaways-2024-gartner-magic-quadrant-for-process-mining-tools/",
-          "https://www.gartner.com/reviews/market/process-intelligence-platforms",
-          "https://ir.uipath.com/news/detail/400/uipath-recognized-as-a-leader-in-the-2025-gartner-magic-quadrant-for-robotic-process-automation"
+          "https://www.uipath.com/newsroom/uipath-named-leader-in-gartner-magic-quadrant-process-mining",
+          "https://docs.uipath.com/process-mining/automation-cloud/latest/user-guide/conformance-checking",
+          "https://docs.uipath.com/process-mining/automation-cloud/latest/user-guide/process-simulation"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Licensing & TCO",
         "score": 3,
-        "rationale": "UiPath appears adequate rather than strong on Licensing & TCO: there is evidence of platform packaging and some TCO messaging, but the public evidence surfaced here does not show especially transparent, simple, or low-cost packaging. The topic-specific source coverage is also thinner than for most other areas.",
-        "reasoning": "This topic is harder to score because the acceptable evidence is narrow and comparison-style pricing pages from third parties are not suitable. UiPath's Automation Cloud page confirms formal licensing constructs such as AI Units and capability packaging, while the ScreenPlay documentation claims value in lowering TCO for that component. At the same time, the search session did not surface a clear first-party pricing structure or transparent broad licensing explanation specific enough to support a strong score, and one candidate result was an excluded comparison page. That combination supports a 3: credible enterprise packaging exists, but pricing transparency and TCO clarity are not especially evident from the sources found.",
-        "evidence": "UiPath's Automation Cloud page references licensing constructs including AI Units. UiPath's ScreenPlay overview says the offering lowers total cost of ownership for that use case. The search session did not surface a strong first-party public pricing page or detailed packaging explanation sufficient to evidence especially high transparency.",
+        "rationale": "UiPath's licensing appears credible and structured, with standardized plans, platform-plan packaging, and documented unified pricing concepts, but pricing transparency is only moderate from the publicly surfaced evidence. The score is adequate rather than strong because real TCO still depends on platform units, plan tier, and add-on usage details that are not fully transparent in the search evidence.",
+        "reasoning": "This topic has no analyst MQ, so the judgment rests on packaging clarity and public pricing evidence. UiPath's pricing page presents standard and enterprise platform plans and references business-grade support and reliability, while Process Mining documentation spells out prerequisites around Standard or Enterprise platform plan licensing and Platform Units. The licensing portal also shows Automation Suite and Automation Cloud usage are governed by distinct licensing constructs. That is enough to show a credible commercial model, but not enough public transparency to call it strong; buyers likely still need sales engagement to model full TCO accurately.",
+        "evidence": "UiPath's pricing page presents Standard and Enterprise-oriented plans and ties them to scalable agentic automation packaging. Process Mining unified pricing documentation says customers need a Standard or Enterprise platform plan and available Platform Units. UiPath's licensing portal states Pricing Platform Units are licensed for use within Automation Cloud only and distinguishes self-hosted Automation Suite delivery.",
         "sources": [
-          "https://www.uipath.com/product/automation-cloud",
-          "https://docs.uipath.com/agents/automation-cloud/latest/user-guide-screenplay/overview"
+          "https://www.uipath.com/pricing",
+          "https://docs.uipath.com/process-mining/automation-cloud/latest/user-guide/unified-pricing",
+          "https://licensing.uipath.com/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "low",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Industry applicability / business domain applicability",
         "score": 4,
-        "rationale": "UiPath has strong industry applicability because its automation platform is used across virtually every industry and supports broad business-process coverage, while also adding domain-specific AI customization. The evidence indicates breadth and growing vertical depth, but not enough undisputed vertical specialization evidence to justify a no-MQ 5.",
-        "reasoning": "UiPath's RPA overview says robots are at work around the world touching virtually every industry and business process, which is a direct breadth signal. The 2025 Bring Your Own Model announcement adds that customers can integrate and customize AI models, improving fit for domain-specific use cases rather than forcing one-size-fits-all AI. Financial filings further reinforce enterprise-scale customer adoption, although scale alone is not the scoring basis here. The combined evidence supports wide industry applicability with meaningful extensibility, but the snippets surfaced fewer named packaged vertical solutions than would be ideal for a 5.",
-        "evidence": "UiPath's RPA overview says robots are used around the world across virtually every industry and business process. UiPath's May 2025 Bring Your Own Model announcement says the platform supports seamless AI model integration and customization. UiPath's FY2026 annual report highlights ARR as a key subscription metric, reinforcing sustained enterprise adoption at scale.",
+        "rationale": "UiPath has broad industry applicability, with product messaging that its robots touch virtually every industry and SEC disclosures that it serves government and highly regulated customers. The breadth of named applicability is strong, though the search results did not surface enough recent industry-solution detail to justify a higher score under a no-MQ topic.",
+        "reasoning": "UiPath's RPA overview states that millions of robots are at work around the world touching virtually every industry and business process, which is a clear breadth claim from the vendor. The FY2026 annual-report material separately references government customers and highly regulated industries, indicating applicability beyond generic back-office use cases. Everest's 2026 process orchestration report result also suggests UiPath is relevant where automation spans people, applications, and systems. The evidence supports a strong 4 for broad cross-industry fit, but I did not see enough topic-specific solution detail in the surfaced results to push higher.",
+        "evidence": "UiPath says millions of robots are at work around the world, touching virtually every industry and business process. UiPath's FY2026 annual-report materials reference government customers and customers in highly regulated industries. Everest Group's 2026 process orchestration report snippet discusses automation expanding across people, applications, and systems, a context where UiPath appears among enterprise options.",
         "sources": [
           "https://www.uipath.com/rpa/robotic-process-automation",
-          "https://www.uipath.com/blog/product-and-updates/introducing-bring-your-own-model-to-uipath",
-          "https://ir.uipath.com/financials/sec-filings/content/0001734722-26-000030/0001734722-26-000030.pdf"
+          "https://ir.uipath.com/financials/sec-filings/content/0001734722-26-000012/path-20260131.htm",
+          "https://www.everestgrp.com/report/egr-2026-38-r-8428/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Long-term value",
         "score": 4,
-        "rationale": "UiPath offers strong long-term value through ongoing product investment, enterprise platform expansion, and durable ecosystem signals, though the evidence also shows some portfolio evolution and deprecation that temper a perfect score. The result is a solid 4 for strategic durability rather than an undisputed 5.",
-        "reasoning": "Recent release notes and investor materials show UiPath is continuing to invest actively in Orchestrator, Maestro, and the broader agentic automation platform, which supports roadmap durability. The platform was also highlighted as one of TIME's Best Inventions of 2025 on the platform page, indicating ongoing market relevance beyond legacy RPA. At the same time, Automation Suite notes show some feature rationalization such as the removal trajectory for unassisted Task Mining in that deployment model, which is not fatal but does show that the portfolio is still being reshaped. That mix supports strong expected long-term value with manageable product-transition risk.",
-        "evidence": "UiPath's April 2026 Orchestrator release notes show active ongoing platform enhancement. UiPath's platform page says the UiPath Platform for agentic automation and orchestration was named one of TIME's Best Inventions of 2025. Automation Suite 2.2510.0 release notes say Unassisted Task Mining is deprecated and will be removed in that environment, showing some portfolio evolution.",
+        "rationale": "UiPath shows strong long-term value indicators through a large partner ecosystem, recurring-revenue strength, and ongoing platform investment into agentic automation. It stays at 4 because this topic has no analyst category and the surfaced evidence is more ecosystem and business durability than direct longitudinal outcome proof.",
+        "reasoning": "The partner-network page points to an ecosystem built to accelerate customer value and adoption, which matters for long-term viability and implementation support. UiPath's annual-report materials highlight subscription-oriented economics and adoption acceleration, while 2026 platform communications show continued investment in the business orchestration and agentic-automation stack rather than product stagnation. Those are meaningful durability signals for an enterprise platform purchase. The missing piece in the search evidence is more direct, recent customer-outcome proof tied specifically to long-horizon realized value, so 4 is the disciplined score.",
+        "evidence": "UiPath's partner-network page says partners deliver advisory, implementation, and managed services that drive long-term value and accelerate adoption across the ecosystem. UiPath's FY2025 annual-report materials discuss helping customers accelerate adoption and time-to-value. UiPath's current platform messaging emphasizes continued investment in business outcomes through the Business Orchestration and Automation Platform.",
         "sources": [
-          "https://docs.uipath.com/orchestrator/automation-cloud/latest/release-notes/april-2026",
-          "https://www.uipath.com/platform/agentic-automation",
-          "https://docs.uipath.com/automation-suite/automation-suite/2.2510/release-notes/automation-suite-on-eks-aks-2-2510-0"
+          "https://www.uipath.com/partners/become-a-partner",
+          "https://ir.uipath.com/financials/sec-filings/content/0001734722-25-000023/0001734722-25-000023.pdf",
+          "https://www.uipath.com/platform/agentic-automation"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Business adaptability / Agility",
         "score": 4,
-        "rationale": "UiPath is strong on business adaptability and agility because its orchestration layer, process flexibility messaging, and customer outcomes all point to fast change management across operations. The evidence supports broad configurability and responsiveness, but not an exceptional no-MQ 5.",
-        "reasoning": "UiPath's process-orchestration page explicitly says organizations can easily adjust processes as business needs evolve, which is directly relevant to agility. A customer-story result from 2023 cites increased resiliency and agility in scaled automation deployments for leading Polish banks, showing the claims are not purely theoretical. More broadly, UiPath's orchestration and agentic platform design supports modifying flows across people, agents, and robots rather than hard-coding brittle scripts. This is strong evidence of adaptability, but the session did not surface especially deep low-code governance or change-cycle metrics that would justify a 5 on a no-MQ topic.",
-        "evidence": "UiPath's process orchestration page says users can easily adjust processes as the business evolves, improving agility and responsiveness. A UiPath newsroom item on Polish banks cites increased resiliency and agility from scaled automation deployments. UiPath's orchestration approach coordinates agents, robots, and people, supporting process adaptation across changing workflows.",
+        "rationale": "UiPath is strong on business adaptability because it supports low-code to pro-code development, citizen development in Studio Web, and AI-native building patterns for agents and automations. The evidence shows significant configurability and speed-of-change support, but under the no-MQ rule this is best expressed as a 4 rather than a 5.",
+        "reasoning": "UiPath's FY2026 filing references low-code to pro-code agent development, which aligns with adaptation across business and developer personas. Product and developer materials reinforce that Studio supports low-code, code-first, AI-assisted, or mixed approaches, while Studio Web is positioned as a browser-based entry point for citizen developers and the getting-started docs note no prior UiPath experience is required for building low-code agents in Studio Web. That is a persuasive combination for agility in changing processes and expanding participation. The evidence is strong and current, but without a direct analyst anchor or undisputed category-defining proof, 4 is the right score.",
+        "evidence": "UiPath's FY2026 annual-report materials reference low-code to pro-code agent development. UiPath Studio is described as one AI-native development experience for agents, automation, and apps that supports low-code, code-first, AI-assisted, or mixed approaches. UiPath's developer and citizen-development materials say Studio Web is browser-based and suitable for low-code agent building with no prior UiPath experience required.",
         "sources": [
-          "https://www.uipath.com/ai/process-orchestration",
-          "https://www.uipath.com/newsroom/uipath-enables-leading-polish-banks-to-scale-automation",
-          "https://www.uipath.com/platform/agentic-automation/business-orchestration"
+          "https://ir.uipath.com/financials/sec-filings/content/0001734722-26-000012/path-20260131.htm",
+          "https://www.uipath.com/product/studio",
+          "https://docs.uipath.com/getting-started/other/latest/developer-guide/overview"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       }
