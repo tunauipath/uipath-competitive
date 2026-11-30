@@ -1994,45 +1994,45 @@
       {
         "category": "Security & Compliance",
         "score": 4,
-        "rationale": "Automation Anywhere shows strong enterprise security and compliance maturity with published SOC and ISO attestations plus a dedicated compliance portal. The evidence supports a strong, enterprise-ready posture, though this topic has no analyst-MQ anchor and therefore does not warrant a 5 by default.",
-        "reasoning": "Search results surfaced multiple first-party security sources rather than generic marketing pages, including a product security page, compliance portal, and EKB documentation. The snippets explicitly cite SOC 1, SOC 2, and SOC 3 compliance, ISO 27001, and availability of compliance reports, which indicates substantive governance and audit readiness. This is stronger than a basic trust-center claim because the portal appears to expose multiple certificates and reports. The score remains 4, not 5, because Security & Compliance has no direct analyst category and the available evidence, while solid, does not establish undisputed best-in-class differentiation across the market.",
-        "evidence": "Automation Anywhere's product security page states the company is SOC 1, SOC 2, and SOC 3 compliant. Automation Anywhere's compliance portal snippet lists ISO 27001, ISO 9001:2015, Cyber Essentials, SOC 1 Type 2, and SOC 2 Type 2 materials. Automation Anywhere's security documentation says it provides AICPA SOC 2 Type II reports and ISO 27001 compliance reports.",
+        "rationale": "Automation Anywhere shows strong enterprise security posture evidence, including GDPR-ready claims, secure cloud architecture elements, and repeated references to enterprise-grade security certifications and compliance frameworks. The evidence is solid but largely first-party and partly dated, so this lands at strong rather than best-in-class maturity.",
+        "reasoning": "Search results surfaced a 2018 press release explicitly claiming GDPR compliance readiness and a 2019 security blog detailing secure cloud architecture with network firewalls and web application firewall capabilities. More recent 2026 vendor materials on agentic AI also reference enterprise-grade security certifications and built-in compliance frameworks for industry regulations, indicating the security story has continued into the current platform era. This is meaningful enterprise evidence, but there was no direct recent trust-portal or independent analyst category for this topic to anchor a 5, and the most specific technical evidence in the snippets is older than ideal. On the no-MQ rubric, that combination supports a strong 4 with medium confidence rather than an undisputed 5.",
+        "evidence": "Automation Anywhere said its platform was 'GDPR compliance-ready' in a March 2018 press release. A 2019 Automation Anywhere security post referenced secure cloud architecture with network firewalls and web application firewall capabilities. A 2026 Automation Anywhere buyer's guide snippet states the platform has enterprise-grade security certifications and built-in compliance frameworks for industry regulations.",
         "sources": [
-          "https://www.automationanywhere.com/products/security",
-          "https://www.automationanywhere.com/compliance-portal",
-          "https://ai-kb.automationanywhere.com/general/security-compliance"
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-introduces-gdpr-compliance-ready-rpa-ensuring-data-protection-for-the-intelligent-digital-workforce",
+          "https://www.automationanywhere.com/company/blog/product-insights/cloud-security-and-compliance-with-data-privacy",
+          "https://www.automationanywhere.com/rpa/agentic-ai-platforms"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Deployment & Operations",
         "score": 4,
-        "rationale": "Automation Anywhere offers strong deployment flexibility and modern operational architecture, including cloud, multi-cloud, and on-premises support. Its evidence points to mature enterprise operations, though not enough direct operational-depth evidence surfaced to justify best-in-class status.",
-        "reasoning": "Recent first-party 2026 press coverage explicitly says the platform supports cloud, multi-cloud, and on-premises environments, which is important for enterprise deployment choice and sovereignty requirements. Another 2026 result describes a hybrid cloud-native deployment architecture, while the cloud RPA page reinforces cloud-delivery positioning. These findings indicate broad operational deployment support rather than a single-SaaS model. I kept the score at 4 because the snippets do not expose the same level of concrete operational detail around release management, tenancy operations, or admin tooling that would support an exceptional rating on a no-MQ topic.",
-        "evidence": "A 2026 Automation Anywhere press release says the platform supports cloud, multi-cloud, and on-premises environments. A 2026 launch announcement says EnterpriseClaw is powered by Automation Anywhere's hybrid cloud-native deployment architecture. Automation Anywhere's cloud RPA page positions cloud automation as a core deployment model for enterprises.",
+        "rationale": "Automation Anywhere demonstrates mature deployment and operational capabilities through a hybrid cloud-native architecture and 2026 platform enhancements focused on orchestration, governance, and enterprise operation of AI-driven processes. The operational model looks robust, though the snippet set did not surface deep admin/ops documentation such as upgrade, tenancy, or environment-management specifics.",
+        "reasoning": "The strongest recent evidence is the May 2026 platform-enhancement announcement saying new capabilities unify orchestration, context, process design, and governance so enterprises can coordinate AI agents, automations, systems, and people. Another May 2026 release says EnterpriseClaw is powered by Automation Anywhere's hybrid cloud-native deployment architecture, which directly supports deployment-flexibility and operations maturity. The company also reported 61% of Q4 software bookings from AI in April 2026, which is not a feature proof by itself but does suggest operational adoption momentum for the newer platform direction. Because this topic has no dedicated analyst MQ and the search snippets did not expose deeper operational documentation like environment promotion, HA administration, or SRE-grade operations controls, the evidence supports a strong but not exceptional 4.",
+        "evidence": "A May 2026 announcement says Automation Anywhere added capabilities that unify orchestration, context, process design, and governance for AI-driven processes. A May 2026 release says EnterpriseClaw is powered by Automation Anywhere's hybrid cloud-native deployment architecture. Automation Anywhere reported that 61% of Q4 software bookings came from AI as enterprises deploy agentic AI to run core business functions in April 2026.",
         "sources": [
-          "https://www.automationanywhere.com/company/press-room/automation-anywhere-reframes-sovereign-ai-spectrum-control-model",
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-unveils-2026-platform-enhancements-run-ai-driven-processes",
           "https://www.automationanywhere.com/company/press-room/automation-anywhere-collaborates-cisco-nvidia-okta-and-openai-launching",
-          "https://www.automationanywhere.com/rpa/cloud-rpa"
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-reports-61-q4-software-bookings-ai-enterprises-deploy"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Scalability & Reliability",
         "score": 4,
-        "rationale": "Automation Anywhere demonstrates strong scalability and reliability foundations through its cloud-native platform and explicit HA/DR positioning. The capability is clearly enterprise-oriented, although the available evidence is more architectural than operationally benchmarked.",
-        "reasoning": "The most relevant first-party result is the cloud-native platform page, whose snippet explicitly mentions high availability and disaster recovery. A 2023 Automation Anywhere blog on secure cloud automation also highlights faster scaling, higher availability, and HA/DR, reinforcing that these are not incidental claims. Support services mentioning architecture, scalability, and infrastructure health further suggest established enterprise operations. This supports a strong score of 4, but not a 5, because there is no dedicated analyst category and the snippets do not provide concrete uptime SLAs, large-scale benchmarks, or uniquely differentiated resilience claims.",
-        "evidence": "Automation Anywhere's cloud-native platform page says the platform includes high availability and disaster recovery. A company blog on cloud migration says moving to cloud-native architecture enables faster scaling, higher availability, and HA/DR. Automation Anywhere's support page references technical guidance on architecture, scalability, and infrastructure health across the suite.",
+        "rationale": "Automation Anywhere has credible, enterprise-oriented scalability and reliability positioning, with its platform described as supporting large-scale automation and recent orchestration messaging tied to improved scalability and impact. The evidence is clearly enterprise-grade, but the returned snippets did not provide the kind of concrete HA/DR or SLA detail that would justify a higher score.",
+        "reasoning": "The documentation result for Enterprise Platform says the add-on provides advanced capabilities for large-scale automation, directly supporting scalability maturity. A January 2026 blog on orchestration says orchestration delivers the scalability, reliability, and impact that isolated automations cannot, which is current evidence that the vendor is positioning reliability as part of coordinated automation operations. Older 2017 messaging also referenced 'operational scalability' and 'the most reliable' digital workforce platform, but that evidence is dated and therefore only supplemental. Because no dedicated analyst category exists here and the snippets lacked hard architecture specifics such as HA clustering, DR, or uptime commitments, the right absolute assessment is a strong 4 rather than best-in-class.",
+        "evidence": "Automation Anywhere documentation says Enterprise Platform adds advanced capabilities for large-scale automation. A January 2026 orchestration blog says orchestration provides scalability, reliability, and impact beyond isolated automations. A 2017 release highlighted 'operational scalability' and 'the most reliable' digital workforce platform, showing a longstanding enterprise focus even if the source is old.",
         "sources": [
-          "https://www.automationanywhere.com/products/cloud-native",
-          "https://www.automationanywhere.com/company/blog/rpa-thought-leadership/5-steps-secure-compliant-and-safe-automation-environment-cloud",
-          "https://www.automationanywhere.com/customer-support"
+          "https://docs.automationanywhere.com/r/automation-360/enterprise-plus-licenses",
+          "https://www.automationanywhere.com/company/blog/automation-ai/enterprise-automation-how-orchestration-transforms-work",
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-sets-the-highest-standard-for-digital-workforce-platforms-with-its-latest-release"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -2042,29 +2042,29 @@
       {
         "category": "Connectivity & Integration",
         "score": 4,
-        "rationale": "Automation Anywhere has a strong integration posture with iPaaS-oriented positioning, unlimited API connection messaging, and documented API-based integration patterns. The evidence is robust for enterprise connectivity, but I did not find direct analyst leadership in the iPaaS category to justify a 5.",
-        "reasoning": "A dedicated first-party integrations page says the platform supports iPaaS integrations and 'unlimited API connections,' which is a substantive product-positioning claim. Additional results reference REST web service commands and OAuth/API key-based secure connections for CRM and ERP integrations, showing practical enterprise integration mechanics. The broader 2026 buyer-guide snippet also highlights robust connector ecosystems and custom integration capability. This is a strong 4; without a direct-match Gartner MQ for iPaaS or API management leadership surfaced for Automation Anywhere, the score should not round up to 5.",
-        "evidence": "Automation Anywhere's integrations page says customers can automate across systems with iPaaS integrations and unlimited API connections. A community result referencing Automation Anywhere integration docs describes using REST web service commands to call APIs for CRM or ERP systems. A 2024 community post says Automation Anywhere integrations can use OAuth or API keys for secure connections.",
+        "rationale": "Automation Anywhere appears strong on integration breadth, with orchestration across AI agents, RPA, APIs, systems, and human expertise explicitly called out in current product messaging. However, I did not surface direct analyst leadership in the iPaaS or API management categories required for a 5, so this stays at 4.",
+        "reasoning": "The clearest evidence comes from the APA platform page, which says the platform combines and orchestrates goal-based AI agents, RPA, APIs, and human expertise in one system. The process-orchestration page further highlights robust integration capabilities as a core evaluation criterion, and the vendor's 2026 buyer's-guide language says low-code/no-code integration capabilities reduce deployment friction while open APIs help avoid lock-in. Those are strong signals of integration maturity in the product itself. But for this topic, a 5 for a non-UiPath vendor would require direct-match analyst leadership in Gartner iPaaS/API management or equivalent, and the search session did not surface that; strong product evidence therefore supports a 4.",
+        "evidence": "Automation Anywhere's APA platform page says it combines and orchestrates AI agents, RPA, APIs, and human expertise in one system. Automation Anywhere's process-orchestration page lists robust integration capabilities as a key attribute of a solution. A 2026 Automation Anywhere buyer's guide says the platform offers low-code/no-code integration capabilities and open APIs to reduce deployment friction and avoid lock-in.",
         "sources": [
-          "https://www.automationanywhere.com/products/integrations",
-          "https://community.automationanywhere.com/automation-anywhere-university-85038/integrate-automation-anywhere-with-crm-emmanuel-katto-uganda-88416",
+          "https://www.automationanywhere.com/products/agentic-process-automation-system",
+          "https://www.automationanywhere.com/rpa/process-orchestration",
           "https://www.automationanywhere.com/rpa/agentic-ai-platforms"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Time-to-Value & User Experience",
-        "score": 3,
-        "rationale": "Automation Anywhere presents credible low-code and citizen-developer UX claims, but the surfaced evidence is dated and lighter on recent proof points about implementation speed and modern user experience depth. That supports an adequate, not strong, rating.",
-        "reasoning": "The clearest first-party evidence is the Automation 360 blog stating the platform uses a low-code/no-code interface to democratize bot building and deployment. Another older company blog explicitly references time to value and TCO, showing the vendor has long messaged this value proposition. However, the primary relevant snippets here are from 2019-2021 rather than 2025-2026, despite the recency-oriented search, and I did not surface stronger recent product evidence such as templates, copilots, or analyst recognition in enterprise low-code platforms. Because the evidence is credible but not especially fresh or deep, the most defensible maturity judgment is 3.",
-        "evidence": "Automation Anywhere's 2021 Automation 360 blog says the platform offers a low-code/no-code interface to democratize bot building and deployment through citizen developers. A 2019 company blog lists time to value and TCO among key enterprise automation takeaways. Automation Anywhere's getting-started page references a low-code AI Agent Studio and serverless cloud service infrastructure.",
+        "score": 4,
+        "rationale": "Automation Anywhere has strong evidence for ease of adoption and faster build cycles, including AI Studio, democratized AI agent creation, and claimed 3x faster time to automation development. The experience appears modern and productivity-oriented, though the search results did not surface direct low-code platform analyst leadership needed for a 5.",
+        "reasoning": "A June 2024 press release says second-generation GenAI Process Models and new AI Studio enable democratized AI agent creation, rapid automation development, and 3x faster time to automation. An October 2024 product post says new capabilities include structure and logic that drive faster time-to-development and uncover more value from existing BPM tools and BPMN outputs. The no-code automation page also reinforces the vendor's accessibility story for non-programmers, supporting user-experience maturity. Because this topic maps to low-code analyst categories and the search results did not surface a direct Gartner/Forrester leadership claim there, the evidence is strongest for a 4 rather than a 5.",
+        "evidence": "A June 2024 Automation Anywhere announcement says new AI Studio and second-generation GenAI Process Models enable democratized AI agent creation and 3x faster time to automation. An October 2024 product blog says new capabilities drive faster time-to-development and extract more value from BPM tools and BPMN outputs. Automation Anywhere's no-code automation page says no-code platforms empower business users without programming knowledge to create custom automations.",
         "sources": [
-          "https://www.automationanywhere.com/company/blog/company-news/automation-360-everything-you-need-without-compromises",
-          "https://www.automationanywhere.com/company/blog/company-news/top-4-takeaways-from-microsoft-ignite",
-          "https://apeople.automationanywhere.com/s/getting-started"
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-unveils-new-ai-automation-enterprise-system-empowering",
+          "https://www.automationanywhere.com/company/blog/product-insights/5-most-exciting-ai-capabilities-weve-packed-automation-360-v34",
+          "https://www.automationanywhere.com/rpa/no-code-automation"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -2074,13 +2074,13 @@
       {
         "category": "Agentic Capabilities",
         "score": 4,
-        "rationale": "Automation Anywhere has built a strong and clearly differentiated agentic automation story around Agentic Process Automation, multi-agent workflows, governance, and orchestration. The capability appears broad and current, but I did not find a direct-match Gartner/IDC/Forrester leadership citation for agentic platforms, so it should not be scored 5.",
-        "reasoning": "This topic has some of the freshest evidence in the run: first-party pages describe Agentic Process Automation as AI agents completing tasks without human intervention, and the product page positions the system as built for scale with secure governance and real-time workflow orchestration. A May 2026 announcement adds that new capabilities unify orchestration, context, process design, and governance to coordinate AI agents, automations, systems, and people. That is more than a conceptual AI wrapper; it indicates a productized, enterprise-oriented platform motion. Still, because no direct-match analyst leadership in an agentic-platform category surfaced, the correct ceiling here is 4 for a non-UiPath vendor.",
-        "evidence": "Automation Anywhere defines Agentic Process Automation as using AI agents to create flexible workflows capable of completing tasks without human intervention. The Agentic Process Automation product page says the platform combines goal-driven AI agents with secure governance and real-time workflow orchestration. A May 2026 announcement says new platform capabilities unify orchestration, context, process design, and governance so enterprises can coordinate AI agents, automations, systems, and people.",
+        "rationale": "Automation Anywhere has a mature and highly visible agentic automation stack, with 2025-2026 evidence for reasoning AI agents, UI agents, agentic orchestration, parallel process execution, and an APA platform explicitly built around AI agents plus automation. It is clearly strong, but I did not surface a direct-match Gartner/IDC/Forrester leadership category specific enough to qualify this non-UiPath vendor for a 5.",
+        "reasoning": "The May 2026 platform announcement says new capabilities on the APA platform help enterprises coordinate AI agents, automations, systems, and people, which is central agentic-orchestration evidence. A May 2025 release adds reasoning AI agents, UI agents, and agentic orchestration for real-time automations of mission-critical workflows, while the January 2025 v.35 post says AI Skills power agentic process automation and that Agentic Process features were expanded. Community product-club content from April 2026 also references Mozart Orchestrator split-and-merge for parallel process execution, showing workflow-level agent coordination rather than just chatbot-style AI. That breadth supports a strong 4; the ceiling remains 4 because the search session did not produce direct-match analyst leadership for agent orchestration platforms.",
+        "evidence": "A May 2026 announcement says Automation Anywhere's APA platform lets enterprises coordinate AI agents, automations, systems, and people. A May 2025 release says the latest platform release includes reasoning AI agents, UI agents, and agentic orchestration for mission-critical workflows. An April 2026 community post highlights Mozart Orchestrator's split-and-merge feature for parallel process execution.",
         "sources": [
-          "https://www.automationanywhere.com/rpa/agentic-process-automation",
-          "https://www.automationanywhere.com/products/agentic-process-automation-system",
-          "https://www.prnewswire.com/news-releases/automation-anywhere-unveils-2026-platform-enhancements-to-run-ai-driven-processes-across-the-enterprise-302776109.html"
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-unveils-2026-platform-enhancements-run-ai-driven-processes",
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-takes-step-towards-artificial-general-intelligence-work",
+          "https://community.automationanywhere.com/pathfinder-blog-85009/april-2026-product-club-mozart-orchestrator-s-split-and-merge-feature-for-parallel-process-execution-91318"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -2090,13 +2090,13 @@
       {
         "category": "BPM & Orchestration",
         "score": 4,
-        "rationale": "Automation Anywhere has strong workflow and orchestration capabilities, with dedicated process-orchestration positioning and recent agentic workflow orchestration evidence. I found solid product evidence but not direct analyst leadership in BOAT, IDC Business Automation Platforms, or Forrester DPA sufficient for a 5.",
-        "reasoning": "The process orchestration page explicitly states that Automation Anywhere streamlines and synchronizes automated tasks across interdependent workflows, which aligns well to the topic. The agentic platform page adds real-time workflow orchestration and secure governance, showing orchestration is now tied into the vendor's newer AI-led architecture rather than remaining a narrow RPA scheduler. I also checked for Gartner BOAT evidence, but the surfaced Gartner page was a broad market page and did not substantiate leadership for Automation Anywhere. That combination of strong product capability plus lack of direct-match analyst leadership supports a 4, not a 5.",
-        "evidence": "Automation Anywhere's process orchestration page says it streamlines and synchronizes automated tasks across interdependent workflows. The Agentic Process Automation platform page says it includes real-time workflow orchestration with secure governance. The searched Gartner BOAT market result did not surface a leadership claim for Automation Anywhere in the direct orchestration category.",
+        "rationale": "Automation Anywhere shows broad BPM/DPA/orchestration capability with APA, process orchestration, BPMN-related acceleration, and a current DPA narrative. The capability looks enterprise-ready, but I did not surface direct-match BOAT, IDC Business Automation Platforms, or Forrester DPA leadership evidence required for a 5.",
+        "reasoning": "The APA platform page explicitly says the system orchestrates goal-based AI agents, RPA, APIs, and human expertise across systems. The process orchestration page and 2026 DPA guide both reinforce that Automation Anywhere positions itself beyond task automation into end-to-end workflow orchestration and digital process automation. An October 2024 product post also mentions using existing BPM tools and BPMN outputs to drive faster development, which is relevant to BPM ecosystem fit. This is substantial product evidence for strong maturity, but the direct analyst-category searches needed to justify a 5 did not surface a BOAT, IDC Business Automation Platforms, or Forrester DPA leader claim in the returned snippets, so 4 is the defensible absolute score.",
+        "evidence": "Automation Anywhere's APA platform page says it orchestrates AI agents, RPA, APIs, and human expertise in one system. Automation Anywhere's process orchestration page describes orchestration capabilities and highlights scalability, user-friendly interface, integration, and AI enablement. A 2026 Automation Anywhere guide defines digital process automation as end-to-end workflow digitization using low-code, AI, and RPA.",
         "sources": [
-          "https://www.automationanywhere.com/rpa/process-orchestration",
           "https://www.automationanywhere.com/products/agentic-process-automation-system",
-          "https://www.gartner.com/reviews/market/business-orchestration-and-automation-technologies"
+          "https://www.automationanywhere.com/rpa/process-orchestration",
+          "https://www.automationanywhere.com/company/blog/digital-process-automation"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -2106,10 +2106,11 @@
       {
         "category": "Testing & Evaluation (Functional + Performance)",
         "score": 2,
-        "rationale": "Automation Anywhere shows emerging capability for evaluating AI-driven workflows, but the surfaced evidence does not indicate a mature, full-spectrum functional and performance testing product comparable to dedicated enterprise testing platforms. The capability appears narrow and evaluation-centric rather than comprehensive.",
-        "reasoning": "The strongest relevant first-party evidence is the May 2026 platform announcement saying customers can test, monitor, and improve AI-driven workflows, with AI Evaluations available to assess agent performance at design time. That is meaningful, but it reads as agent evaluation rather than a broad software testing suite covering functional UI/API regression and performance engineering. I did not surface direct analyst-category evidence in Gartner AI-Augmented Software Testing Tools or IDC Cloud Testing leadership, nor did I find robust dedicated testing product pages from Automation Anywhere. Because there is some real capability but clear depth gaps for this exact topic, a 2 is more accurate than either 1 or 3.",
-        "evidence": "A May 2026 Automation Anywhere announcement says customers can test, monitor, and improve AI-driven workflows. The same announcement says AI Evaluations are available to assess agent performance at design time. Searches did not surface a dedicated Automation Anywhere functional and performance testing product or direct analyst recognition in the AI-augmented software testing category.",
+        "rationale": "Automation Anywhere shows some evidence of AI agent evaluation thinking, but I did not find a dedicated software-testing product, functional test automation offering, or direct cloud-testing analyst recognition in the returned results. That indicates an emerging or narrow capability rather than a mature enterprise testing platform.",
+        "reasoning": "The most relevant recent evidence is a July 2026 blog on AI agent benchmarks discussing how agent evaluation in 2026 runs through public benchmarks, which supports awareness of evaluation methodology but not a full testing suite. The May 2026 platform-enhancement release speaks more broadly about orchestration, context, design, and governance rather than functional or performance testing capabilities. I also ran topic-specific testing/evaluation searches and did not surface a Gartner AI-Augmented Software Testing Tools or IDC Cloud Testing direct-match leadership claim, nor a clearly named Automation Anywhere testing product. Given that thin and indirect evidence, the correct score is 2 rather than 1 because some evaluation capability is visible, but dedicated testing maturity appears limited.",
+        "evidence": "Automation Anywhere published a July 2026 blog on AI agent benchmarks, indicating the company is addressing evaluation of agent reliability. A May 2026 platform announcement focused on orchestration, context, process design, and governance rather than a dedicated test automation suite. No returned snippet surfaced an Automation Anywhere software-testing product or direct analyst recognition in Gartner AI-Augmented Software Testing Tools or IDC Cloud Testing.",
         "sources": [
+          "https://www.automationanywhere.com/company/blog/ai-agent-benchmarks",
           "https://www.automationanywhere.com/company/press-room/automation-anywhere-unveils-2026-platform-enhancements-run-ai-driven-processes",
           "https://www.automationanywhere.com/rpa/agentic-ai-platforms"
         ],
@@ -2120,30 +2121,30 @@
       },
       {
         "category": "Monitoring & Observability",
-        "score": 3,
-        "rationale": "Automation Anywhere has credible monitoring and analytics capabilities, particularly for AI-agent actions and workflow performance, but the evidence does not show deep observability-platform maturity. It covers core needs adequately without demonstrating category-leading depth.",
-        "reasoning": "A recent first-party product-insights post is the main evidence here, stating that users can monitor AI agent actions with real-time analytics and observability. That suggests the vendor now exposes telemetry for agentic workflows rather than only traditional bot dashboards. However, I did not surface a dedicated observability product with strong evidence around logs, traces, metrics correlation, SRE workflows, or analyst coverage in observability platforms. The result is a 3: credible monitoring exists, but the evidence set does not support strong maturity on this broader observability topic.",
-        "evidence": "A May 2025 Automation Anywhere product blog says users can monitor AI agent actions with real-time analytics and observability. Automation Anywhere's 2026 platform announcement says customers can test, monitor, and improve AI-driven workflows. Automation Anywhere's AI governance messaging references dashboard insights that support investigations and policy adherence.",
+        "score": 4,
+        "rationale": "Automation Anywhere has strong observability and operational-visibility signals, especially for agentic workflows, with live monitoring, detailed process history, AI observability, and operational visibility explicitly named in 2026 materials. The evidence points to solid monitoring maturity, though not to standalone observability-platform leadership.",
+        "reasoning": "An April 2026 Mozart Orchestrator community post explicitly mentions observability including live monitoring and detailed process history, which is direct capability evidence. The AI Governance page adds 'AI Observability,' real-time audit, and complete traceability with complete visibility into every agent interaction and decision. A September 2026 blog also references governance controls and operational visibility in the context of agentic AI. This is broad, recent, and product-relevant evidence, but not the kind of direct Gartner Observability Platforms leadership required to award a 5 to a non-UiPath vendor in a category with a real analyst market.",
+        "evidence": "An April 2026 Mozart Orchestrator post says the product includes observability with live monitoring and detailed process history. Automation Anywhere's AI Governance page advertises AI observability, real-time audit, complete traceability, and visibility into every agent interaction and decision. A September 2026 Automation Anywhere blog references governance controls and operational visibility for agentic AI.",
         "sources": [
-          "https://www.automationanywhere.com/company/blog/product-insights/how-autonomous-enterprise-becomes-real-every-big-product-reveal",
-          "https://www.automationanywhere.com/company/press-room/automation-anywhere-unveils-2026-platform-enhancements-run-ai-driven-processes",
-          "https://www.automationanywhere.com/ai/governance"
+          "https://community.automationanywhere.com/pathfinder-blog-85009/april-2026-product-club-mozart-orchestrator-s-split-and-merge-feature-for-parallel-process-execution-91318",
+          "https://www.automationanywhere.com/ai/governance",
+          "https://www.automationanywhere.com/company/blog/agentic-ai-vs-generative-ai"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Traceability & Governance",
         "score": 4,
-        "rationale": "Automation Anywhere demonstrates strong governance maturity with AI governance, policy controls, audit trails, and dashboard-driven investigations. The evidence is specific and recent, supporting a strong enterprise grade even without an analyst-category anchor.",
-        "reasoning": "This topic surfaced unusually direct governance evidence. The AI Governance page explicitly mentions detailed audit trails and dashboard insights for investigations and regulatory adherence, while another first-party page says APA includes end-to-end audit trails, AI governance guardrails, and policy controls. A 2026 company blog also says APA addresses governance needs through comprehensive audit trails and policy enforcement. That combination supports a strong 4 because governance is clearly productized and current; I did not use lack of analyst leadership as a limiter because this topic structurally has no dedicated MQ.",
-        "evidence": "Automation Anywhere's AI Governance page says detailed audit trails and dashboard insights accelerate investigations and ensure adherence to enterprise policies and regulatory standards. A first-party comparison page says APA provides end-to-end audit trails, AI governance guardrails, and policy controls. A 2026 blog says APA addresses governance through comprehensive audit trails and policy enforcement.",
+        "rationale": "Automation Anywhere is strong on governance and traceability, with current first-party evidence for AI governance, real-time audit, complete traceability, operational visibility, and enterprise governance built into the platform. The case for a 4 is clear; a 5 would need more exceptional and externally validated proof in this no-MQ topic.",
+        "reasoning": "The AI Governance page is directly on point, stating AI observability, real-time audit, and complete traceability with visibility into every agent interaction and decision. The May 2026 platform-enhancement release also says new capabilities unify orchestration, context, process design, and governance, showing that governance is integrated into the current platform direction rather than bolted on. Additional 2026 blog material discusses governance controls and AI centers of excellence for governing agentic workflows. Because this topic lacks a dedicated analyst MQ and the evidence is mainly strong first-party documentation rather than undisputed cross-market validation, the maturity is best assessed as a 4.",
+        "evidence": "Automation Anywhere's AI Governance page says the platform provides real-time audit and complete traceability, with visibility into every agent interaction and decision. A May 2026 platform announcement says new capabilities unify orchestration, context, process design, and governance. An April 2026 AI center of excellence article says a CoE governs agentic workflows and integrates APA.",
         "sources": [
           "https://www.automationanywhere.com/ai/governance",
-          "https://www.automationanywhere.com/rpa/rpa-vs-ipa-vs-apa",
-          "https://www.automationanywhere.com/company/blog/ai-in-procurement"
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-unveils-2026-platform-enhancements-run-ai-driven-processes",
+          "https://www.automationanywhere.com/company/blog/automation-ai/ai-center-of-excellence"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -2153,13 +2154,13 @@
       {
         "category": "Process Intelligence",
         "score": 3,
-        "rationale": "Automation Anywhere has credible process intelligence and process discovery capabilities, but the evidence suggests a practical automation-focused offering rather than best-in-class process mining depth. It appears adequate for core discovery and prioritization use cases.",
-        "reasoning": "Automation Anywhere's own pages describe process intelligence as an AI-driven way to acquire and synthesize process data and workflows in real time, and its Process Discovery page says it reveals hidden patterns, deviations, and high-impact automation opportunities. Those are substantive claims, showing this is more than simple task recording. At the same time, the evidence I found is primarily first-party and centered on discovery, not on direct analyst leadership in process mining platforms or rich proof of advanced simulation/conformance depth. That mix supports a 3: real and useful capability, but not clearly at the strongest market tier from the evidence available.",
-        "evidence": "Automation Anywhere defines process intelligence as an AI-driven approach to acquire and synthesize process data and workflows in real time. Its Process Discovery page says comprehensive process intelligence reveals hidden patterns, deviations, and high-impact automation opportunities. Automation Anywhere's process-discovery page distinguishes broader business process mapping from task mining.",
+        "rationale": "Automation Anywhere has credible process-intelligence foundations through Process Discovery and repeated claims that APA combines process intelligence with reasoning and automation. Still, the evidence returned was lighter and less analyst-validated than for its core automation/orchestration story, so this looks adequate rather than strong.",
+        "reasoning": "A March 2026 partner announcement states APA deploys autonomous agents combining generative AI, process intelligence, and real-time reasoning, indicating that process intelligence is a named architectural component of the newer platform. The Process Discovery documentation says the product accelerates automation by discovering the fastest path to process optimization, and an older 2020 blog contrasts process discovery and process mining as a way to uncover and streamline business processes before automation. That is credible coverage of core discovery/intelligence needs, but the search results did not surface current direct analyst recognition in process mining platforms or richer depth such as conformance checking or simulation from the snippets available. On balance, that supports an adequate 3.",
+        "evidence": "A March 2026 Automation Anywhere release says APA combines generative AI, process intelligence, and real-time reasoning. Automation Anywhere documentation says Process Discovery helps organizations discover the fastest path to process optimization and automation. A 2020 Automation Anywhere blog says understanding and streamlining processes before automation accelerates automation projects.",
         "sources": [
-          "https://www.automationanywhere.com/rpa/process-intelligence",
-          "https://www.automationanywhere.com/products/process-discovery",
-          "https://www.automationanywhere.com/rpa/process-discovery"
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-and-evolutia-deliver-next-generation-ai-agents-reason-and",
+          "https://docs.automationanywhere.com/r/automation-360/process-discovery-intro",
+          "https://www.automationanywhere.com/company/blog/company-news/how-process-discovery-drives-automation"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -2168,27 +2169,13 @@
       },
       {
         "category": "Licensing & TCO",
-        "score": 2,
-        "rationale": "Automation Anywhere's surfaced pricing and TCO evidence is weak and indirect, making this a basic-to-emerging maturity based on transparency. The vendor talks about TCO conceptually, but clear first-party licensing transparency did not surface in the search results.",
-        "reasoning": "This topic is judged on pricing transparency and packaging rather than analyst recognition, and the search results were notably thin. The most relevant first-party evidence was a 2026 buyer's guide mentioning total cost of ownership modeling, plus a comparison page claiming lower TCO, but I did not surface a dedicated Automation Anywhere pricing or packaging page in the results. Because the vendor clearly addresses TCO in messaging but the public evidence remains sparse and comparison-oriented, the score lands at 2 rather than 1. Confidence is low because source coverage is limited and not as directly about licensing structure as preferred.",
-        "evidence": "Automation Anywhere's 2026 buyer's guide mentions total cost of ownership modeling, not just licensing, as an evaluation criterion. A first-party comparison page claims lower TCO by reducing manual effort, headcount dependency, and licensing overhead. Searches did not surface a direct first-party public pricing page or detailed transparent packaging source for Automation Anywhere.",
-        "sources": [
-          "https://www.automationanywhere.com/autonomous-it",
-          "https://www.automationanywhere.com/compare-automation-platforms/servicenow"
-        ],
-        "evidenceType": "Paraphrase",
-        "confidence": "low",
-        "notes": "",
-        "questions": ""
-      },
-      {
-        "category": "Industry applicability / business domain applicability",
         "score": 3,
-        "rationale": "Automation Anywhere shows credible cross-industry applicability with visible use-case coverage such as fintech and IT operations, but the evidence surfaced is narrower than a broad industry-solutions portfolio proof. That supports adequate breadth rather than a clearly strong rating.",
-        "reasoning": "The best recent industry-specific evidence was a 2026 first-party fintech article describing AI use cases for financial institutions. The Autonomous IT buyer's guide also points to enterprise IT applicability, suggesting the platform is being positioned in multiple business domains. However, the searches did not surface a broad library of named industry solution pages or many customer references across sectors from the snippet set. On this no-MQ topic, that places Automation Anywhere at 3: credible multi-domain applicability, but not enough visible breadth in the evidence to earn a 4.",
-        "evidence": "Automation Anywhere published a 2026 article focused on AI in fintech use cases and benefits for financial institutions. Automation Anywhere's Autonomous IT guide positions the platform for enterprise IT operations use cases. The available search results did not expose a broad set of named industry solution pages or many sector-specific customer references in snippet form.",
+        "rationale": "Automation Anywhere has documented cloud licensing and feature-based add-ons, plus guidance on TCO modeling, but the packaging appears somewhat layered rather than especially simple or transparent. That supports an adequate maturity assessment rather than a standout one.",
+        "reasoning": "The cloud licensing FAQ shows multiple license constructs including Bot Runner, Bot Creator, Automation Co-Pilot, Document Automation, Enterprise Platform, and Automator AI Base. Separate documentation for Document Automation license types and Enterprise Platform add-on licensing reinforces that packaging is modular and feature-based, which can be powerful but also introduces complexity into TCO analysis. Automation Anywhere also publishes ROI/TCO guidance and a 2026 buyer's guide referencing total cost of ownership modeling, so the vendor is clearly engaging the topic. In a no-MQ topic where 4 is the default ceiling, this mix of documented licensing depth but nontrivial packaging complexity fits a 3.",
+        "evidence": "Automation Anywhere's cloud licensing FAQ lists Bot Runner, Bot Creator, Automation Co-Pilot, Document Automation, Enterprise Platform, and Automator AI Base licenses. Document Automation has device licenses and consumption limits by document type and volume. Automation Anywhere publishes ROI/TCO guidance and a 2026 buyer's guide that references total cost of ownership modeling.",
         "sources": [
-          "https://www.automationanywhere.com/company/blog/automation-ai/ai-in-fintech",
+          "https://docs.automationanywhere.com/r/automation-360/cloud-licensing-faq",
+          "https://docs.automationanywhere.com/r/automation-360/da-license-consumption",
           "https://www.automationanywhere.com/autonomous-it"
         ],
         "evidenceType": "Paraphrase",
@@ -2197,15 +2184,15 @@
         "questions": ""
       },
       {
-        "category": "Long-term value",
+        "category": "Industry applicability / business domain applicability",
         "score": 4,
-        "rationale": "Automation Anywhere demonstrates strong long-term value signals through continued 2026 product investment, an active partner ecosystem, and a forward-looking shift toward agentic automation. The evidence supports durable platform commitment, though this topic lacks a formal analyst anchor for a 5.",
-        "reasoning": "Long-term value here is inferred from ecosystem durability and roadmap momentum rather than a single feature. Automation Anywhere shows current investment through its 2026 agentic AI platform content, while its partner finder indicates an established ecosystem to support implementations and expansion. The combination of platform evolution and ecosystem support makes the offering look durable rather than transitional. I stopped at 4 because, on this no-MQ topic, the evidence is strong but not so undisputed that it justifies a rare 5.",
-        "evidence": "Automation Anywhere published a 2026 buyer's guide focused on agentic AI platforms and ROI considerations, signaling ongoing strategic platform investment. Automation Anywhere maintains a partner finder page for a global network of trusted partners. A CGI alliance page describes collaboration around business outcomes using the Automation Anywhere ecosystem.",
+        "rationale": "Automation Anywhere shows broad applicability across business domains, with current evidence spanning healthcare, manufacturing, finance, accounts payable, and IT operations. The pattern indicates wide industry relevance and packaged use-case maturity, though the snippets did not reveal a large catalog of industry solutions detailed enough to justify an exceptional score.",
+        "reasoning": "Recent 2025-2026 materials include healthcare AI agents, AI in manufacturing, AI in accounts payable, finance-oriented AI tooling, and autonomous IT/ITSM use cases. That breadth suggests the platform is not confined to a single function and can be applied across both horizontal business processes and industry-specific workflows. The agentic AI platforms guide and partner ecosystem references further imply deployability across multiple enterprise contexts. For this no-MQ topic, the evidence is stronger than basic applicability but not yet so exhaustive and category-defining in the returned snippets that it would warrant more than a 4.",
+        "evidence": "Automation Anywhere has 2025-2026 content and solution messaging for healthcare, manufacturing, accounts payable, finance, and IT service management use cases. A March 2025 healthcare article discusses AI agents transforming paperwork-to-patient-care workflows. A February 2026 accounts-payable article says APA adapts to changing invoice routing, prioritization, and exception handling.",
         "sources": [
-          "https://www.automationanywhere.com/rpa/agentic-ai-platforms",
-          "https://www.automationanywhere.com/partners/find-a-partner",
-          "https://www.cgi.com/en/alliances/automation-anywhere"
+          "https://www.automationanywhere.com/company/blog/automation-ai/paperwork-patient-care-how-ai-agents-are-transforming-healthcare",
+          "https://www.automationanywhere.com/company/blog/automation-ai/ai-in-manufacturing",
+          "https://www.automationanywhere.com/company/blog/automation-ai/ai-accounts-payable-how-ai-transforms-ap"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -2213,15 +2200,31 @@
         "questions": ""
       },
       {
+        "category": "Long-term value",
+        "score": 4,
+        "rationale": "Automation Anywhere shows good long-term value signals through an active 2025-2026 roadmap cadence, ecosystem investment, partner strategy, and evidence that AI is driving a large share of new bookings. The overall durability story is strong, though the evidence is still mostly vendor-originated rather than independently validated customer outcome depth.",
+        "reasoning": "The company has a visible current roadmap cadence: major APA releases in 2025 and 2026, EnterpriseClaw and agentic platform expansion, and AI-center-of-excellence guidance for scaling adoption. It also maintains an established partner network and explicitly describes partnerships as essential to its long-term growth strategy. The April 2026 report that 61% of Q4 software bookings came from AI indicates commercial traction behind the newer product direction, which matters for roadmap durability. In a no-MQ topic, those are strong long-horizon signals, but without richer third-party customer-retention or lifetime-value evidence in the returned snippets, 4 is the balanced score.",
+        "evidence": "Automation Anywhere's April 2026 release says 61% of Q4 software bookings came from AI. Automation Anywhere's technology alliance page says partnerships are an essential part of its long-term growth strategy. Recent 2025-2026 product and strategy content shows continuing investment in APA, EnterpriseClaw, and AI centers of excellence.",
+        "sources": [
+          "https://www.automationanywhere.com/company/press-room/automation-anywhere-reports-61-q4-software-bookings-ai-enterprises-deploy",
+          "https://www.automationanywhere.com/technology-alliance-program",
+          "https://www.automationanywhere.com/company/blog/automation-ai/ai-center-of-excellence"
+        ],
+        "evidenceType": "Paraphrase",
+        "confidence": "medium",
+        "notes": "",
+        "questions": ""
+      },
+      {
         "category": "Business adaptability / Agility",
         "score": 4,
-        "rationale": "Automation Anywhere shows strong adaptability through agentic automation, low-code development, and workflow designs intended to adjust as business conditions change. The evidence indicates meaningful agility strengths for both technical and business users.",
-        "reasoning": "This topic surfaced unusually direct language: Automation Anywhere says agentic automation introduces adaptability to workflows as variables fluctuate, and another page explicitly references business agility measured by adaptation speed to market changes. The 2026 buyer-guide material also highlights no-code/low-code AI-assisted automation development for technical and business users, which supports faster change cycles. These are concrete agility signals rather than generic productivity slogans. A 4 is appropriate because the evidence is strong and recent, but no-MQ topics still need exceptional, undisputed proof to reach 5.",
-        "evidence": "Automation Anywhere says agentic automation introduces adaptability to workflows so business processes remain optimized as variables fluctuate. Its multi-agent systems page references business agility measured by adaptation speed to market changes. A 2026 buyer's guide says the platform supports no-code/low-code AI-assisted automation development for technical and business users.",
+        "rationale": "Automation Anywhere demonstrates strong adaptability via no-code and low-code development, open APIs, BPMN-aware acceleration, and agentic workflows that adjust to changing business conditions. The platform looks well-suited to iterative enterprise change, though the available evidence does not rise to an undisputed best-in-class standard for this no-MQ topic.",
+        "reasoning": "The no-code automation page says business users without programming knowledge can create their own custom automations, which is a core agility signal. The agentic AI platforms guide says low-code/no-code integration reduces deployment friction and open APIs reduce lock-in, while the 2024 v.34 update says new logic and structure features accelerate development from BPM tools and BPMN outputs. On the process side, the 2026 accounts-payable article says APA continuously learns and adapts to changing routing, priorities, and exceptions. Together these indicate a platform with strong business adaptability, appropriately scored at 4 under the no-MQ ceiling framework.",
+        "evidence": "Automation Anywhere says no-code platforms let business users without programming knowledge create custom automations. A 2026 buyer's guide says low-code/no-code integration capabilities reduce deployment friction and open APIs reduce lock-in. A February 2026 AP article says APA continuously learns and adapts to changing invoice routing, prioritization, and exception handling.",
         "sources": [
-          "https://www.automationanywhere.com/rpa/agentic-process-automation",
-          "https://www.automationanywhere.com/rpa/multi-agent-systems",
-          "https://www.automationanywhere.com/rpa/agentic-ai-platforms"
+          "https://www.automationanywhere.com/rpa/no-code-automation",
+          "https://www.automationanywhere.com/rpa/agentic-ai-platforms",
+          "https://www.automationanywhere.com/company/blog/automation-ai/ai-accounts-payable-how-ai-transforms-ap"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
