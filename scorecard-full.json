@@ -778,61 +778,64 @@
       {
         "category": "Security & Compliance",
         "score": 3,
-        "rationale": "n8n shows credible security foundations with a dedicated security page, Trust Center, and SOC 2 materials, but the evidence also surfaced multiple critical 2025–2026 vulnerabilities that temper enterprise confidence. This supports an adequate rather than strong maturity assessment.",
-        "reasoning": "First-party sources show n8n maintains a security portal and Trust Center with compliance information including GDPR and SOC 2 Type 2 / SOC 3 references, which is solid baseline evidence for enterprise security posture. However, multiple 2025–2026 third-party security writeups surfaced critical RCE vulnerabilities affecting n8n, indicating meaningful operational security risk and reducing the case for a 4. Because this topic has no dedicated MQ anchor, the ceiling is normally 4, and the combination of real controls plus recent serious exposure lands best at 3. Confidence is medium because the evidence is recent and relevant, but depth on certifications beyond SOC trust materials was limited in snippets.",
-        "evidence": "n8n's security page says it gathers compliance info, SOC reports, encryption practices, audits, and data protection details. n8n's Trust Center lists GDPR, SOC 2 Type 2, and SOC 3. Third-party security researchers published CVE-2026-21858 and CVE-2025-68613 writeups describing critical n8n RCE vulnerabilities in 2025–2026.",
+        "rationale": "n8n has credible security controls and formal compliance alignment, but its maturity is mid-tier rather than market-leading because evidence points to SOC 2 alignment and configurable controls rather than broad top-tier certifications or deeply proven regulated-enterprise posture. Recent public vulnerability activity also suggests customers need disciplined patching and operational hardening.",
+        "reasoning": "n8n’s first-party security page says its security program aligns to SOC 2, which is meaningful evidence of baseline security governance. Additional first-party and docs evidence shows enterprise controls such as instance-wide 2FA enforcement, data redaction, and workflow reviews, indicating more than a hobbyist-grade posture. However, the available evidence did not surface stronger direct proof of broader compliance depth such as a dedicated trust portal with multiple named certifications in the snippets reviewed, and third-party security coverage highlighted critical 2025-2026 RCE issues, which weighs against a stronger score. That combination supports an adequate, real capability set, but not a clearly enterprise-best security/compliance posture.",
+        "evidence": "n8n states that its security program aligns to SOC 2 on its first-party security page. n8n Enterprise Hub documentation says admins can enforce instance-wide controls for two-factor authentication, personal spaces, workflow reviews, and data controls. n8n docs include execution-data redaction to protect sensitive information and meet compliance requirements. Akamai reported active exploitation of the n8n automation platform in early 2026, and Orca published critical 2025-2026 n8n RCE vulnerability coverage.",
         "sources": [
           "https://n8n.io/legal/security/",
-          "https://trust.n8n.io/",
-          "https://orca.security/resources/blog/cve-2026-21858-n8n-rce-vulnerability/"
+          "https://docs.n8n.io/enterprise-hub",
+          "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/redact-execution-data",
+          "https://www.akamai.com/blog/security-research/zerobot-malware-targets-n8n-automation-platform"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Deployment & Operations",
-        "score": 4,
-        "rationale": "n8n offers strong deployment flexibility, including cloud and self-hosted options across on-premises and private cloud environments with Docker Compose and one-line setup guidance. Operational maturity is solid, though snippets also suggest some friction in Kubernetes and self-hosted production use.",
-        "reasoning": "The strongest evidence is first-party deployment documentation stating n8n can be self-hosted on on-premises or private cloud infrastructure via Docker Compose and other setup options. Community results also show real Kubernetes deployments and active operational usage, which supports enterprise plausibility rather than hobby-only use. That said, forum threads about worker pod crashes and edition/feature confusion indicate operations are not entirely turnkey at scale, which keeps the score from rising beyond 4 on a no-MQ topic. Confidence is medium because the evidence is recent and topic-specific, but a lot of the operational limitation evidence comes from community discussions rather than formal architecture docs surfaced in snippets.",
-        "evidence": "n8n docs state it can be self-hosted on on-premises or private cloud using Docker Compose and one-line setup. A recent docs result explicitly points to self-hosting and deployment guidance for n8n. Community threads show users deploying n8n on Kubernetes clusters and troubleshooting worker pod behavior in self-hosted environments.",
+        "score": 3,
+        "rationale": "n8n offers solid self-hosted operational flexibility with documentation for environments, source control, and multiple deployment patterns, but it still looks more operator-driven than deeply managed for large enterprise operations teams. The evidence supports a capable platform with some enterprise features rather than a highly opinionated operations suite.",
+        "reasoning": "n8n documentation shows explicit support for source control, environments, and enterprise administration workflows, which is a meaningful operational maturity signal. Its deployment docs also cover AWS/Terraform-based deployment and high-availability patterns, showing the product is intended for production operation beyond simple single-node setups. At the same time, community discussions and third-party commentary in the result set suggest some operational responsibilities remain with the customer as usage grows, which is typical of a technically flexible but less turnkey platform. Because this topic has no dedicated analyst MQ and the evidence shows real but not exceptional operational depth, 3 is the right absolute score.",
+        "evidence": "n8n Enterprise Hub documents source control and environments for moving work between development and production. n8n provides deployment documentation for AWS with Terraform and for scaling/high availability. Community discussion references Source Control as a helpful but separately gated feature for deployment/versioning workflows.",
         "sources": [
-          "https://docs.n8n.io/deploy/host-n8n",
-          "https://community.n8n.io/t/self-hosted-environment-with-starter-plan/153350",
-          "https://community.n8n.io/t/self-hosted-n8n-worker-pods-keeps-crashing-with-sigterm/180557?tl=en"
+          "https://docs.n8n.io/enterprise-hub",
+          "https://docs.n8n.io/deploy/host-n8n/install-options/use-a-cloud-provider/deploy-to-aws-with-terraform",
+          "https://community.n8n.io/t/versioning-and-deploying-n8n-workflows-across-dev-staging-and-production/295660?tl=en"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Scalability & Reliability",
-        "score": 3,
-        "rationale": "n8n has credible scaling patterns such as queue mode, workers, and community guidance for high availability, but the evidence also surfaced recurring concerns about reliability under heavier enterprise loads. That points to adequate maturity with notable operational caveats.",
-        "reasoning": "The best evidence here is the presence of queue mode and worker-based scaling guidance, plus community discussions around high availability and Redis-backed reliability tuning. Those are meaningful capabilities and show n8n can be run beyond single-instance toy deployments. But recent community and practitioner results repeatedly mention reliability issues and recommend architectural workarounds or offloading heavy processing, suggesting the platform still has practical limits in demanding production scenarios. With no dedicated analyst category for this topic, a 3 is the most defensible balance between real capability and visible limitations.",
-        "evidence": "Community and ecosystem results reference configuring n8n in queue mode for scale and high availability. A queue-mode setup page mentions monitoring queue depths, tuning worker concurrency, and using Redis replication for high availability. Recent user commentary says n8n can run into reliability issues for more complex or higher-scale use cases.",
+        "score": 4,
+        "rationale": "n8n has strong documented scalability patterns for production, including queue mode, multiple workers, multi-main high availability, and worker autoscaling on AWS. It scores below best-in-class because the evidence is documentation-centric and does not show direct analyst leadership or abundant large-enterprise reliability proof in the snippets reviewed.",
+        "reasoning": "The product documentation is quite explicit here: n8n supports queue mode, multiple worker processes, concurrency controls, and more than one main process for high availability. AWS deployment guidance further references worker autoscaling on Redis queue depth using KEDA and Redis high availability, which is a strong technical sign of production readiness. The same docs also discuss measuring performance under higher loads, suggesting the vendor is addressing scaling operationally rather than leaving it implicit. That breadth is stronger than merely adequate, but without direct market leadership evidence or broad enterprise references surfaced in search snippets, 4 is the ceiling.",
+        "evidence": "n8n docs say queue mode allows running more than one main process for high availability. n8n docs say worker instances in queue mode can scale processing and that concurrency can be controlled. AWS deployment docs reference worker autoscaling using KEDA and Redis high availability. n8n provides performance-measurement guidance for higher-load environments.",
         "sources": [
-          "https://community.n8n.io/t/high-availability-self-hosted-community-edition/220586?tl=en",
-          "https://community-charts.github.io/docs/charts/n8n/queue-mode",
-          "https://www.reddit.com/r/n8n/comments/1mcm9d2/why_i_left_n8n_for_python_and_why_it_was_the_best/"
+          "https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode",
+          "https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling",
+          "https://docs.n8n.io/deploy/host-n8n/install-options/use-a-cloud-provider/deploy-to-aws-with-terraform/scale-and-run-at-high-availability",
+          "https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/measure-performance"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Connectivity & Integration",
         "score": 4,
-        "rationale": "Connectivity is one of n8n's strongest areas: first-party evidence shows a broad integrations catalog plus webhook/API-based extensibility, but direct analyst leadership in iPaaS was not surfaced. That supports a strong score short of best-in-class.",
-        "reasoning": "n8n's integrations page explicitly positions the platform around moving and transforming data across apps, and its webhook documentation shows a built-in way to connect services even when no dedicated trigger exists. The AI agent integration page also references 422+ app and service integrations, reinforcing breadth, while product marketing emphasizes source availability and code support for custom integration patterns. However, the analyst-category searches did not surface any direct Gartner/IDC/Forrester leadership position for n8n in iPaaS, so for a non-UiPath vendor there is no route to a 5 here. The result is a 4: broad, practical integration capability with good extensibility but without direct top-tier analyst validation.",
-        "evidence": "n8n's integrations page says users can connect anything to everything and move/transform data between apps. n8n webhook docs say workflows can be triggered from services that don't have a dedicated app trigger node. The AI Agent integration page says AI Agent can be integrated with 422+ apps and services.",
+        "rationale": "Connectivity is one of n8n’s strongest areas: it has a broad integration catalog and flexible API/tool connectivity, making it strong on practical integration breadth. It stops short of 5 because no direct analyst leadership in iPaaS or API management surfaced for n8n.",
+        "reasoning": "The clearest first-party evidence is n8n’s integrations catalog, which positions the platform around broad app and database connectivity. The docs also show modern connection patterns for AI-era tooling, including the MCP server and AI Agent node integrations, reinforcing that integration is not limited to classic SaaS triggers. Gartner surfaced n8n in adjacent review contexts and alternative lists, but not as a direct Magic Quadrant or MarketScape leader for iPaaS/API management in the evidence found, so a 5 is not justified for a non-UiPath vendor. Still, in absolute terms the breadth and flexibility shown are clearly strong.",
+        "evidence": "n8n maintains a first-party integrations catalog spanning many apps and databases. n8n docs include an MCP server connection option for external tools and manual execution support. n8n docs show an AI Agent node that requires tool sub-nodes, evidencing composable integration with tools/services.",
         "sources": [
           "https://n8n.io/integrations/",
-          "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook",
-          "https://n8n.io/integrations/agent/"
+          "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+          "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent",
+          "https://www.gartner.com/reviews/product/n8n-17289004/alternatives"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -842,13 +845,14 @@
       {
         "category": "Time-to-Value & User Experience",
         "score": 3,
-        "rationale": "n8n offers a visual workflow editor, drag-and-drop building, and reusable templates that help technical users get productive quickly, but evidence also suggests UX and enterprise-user friction as complexity rises. That places it at adequate rather than strong maturity.",
-        "reasoning": "The evidence clearly supports a usable low-code experience: search snippets describe a visual editor, drag-and-drop workflow construction, reusable blocks, debugging support, and a large template ecosystem. That is enough for a credible 3 on time-to-value and UX. Still, several practitioner snippets point to limitations for less experienced users and increasing difficulty as use cases become more enterprise-grade or complex, which prevents a stronger score. Analyst-category searches for low-code platforms did not surface direct leadership for n8n, so there is no basis for a 5 and limited basis for a 4.",
-        "evidence": "Third-party quickstart material describes n8n as offering a visual workflow editor with drag-and-drop building, reusable blocks, and easier debugging. n8n publishes workflow templates that can accelerate initial implementation. Recent practitioner commentary says n8n's limitations become more visible in complex, enterprise-grade automation and may not be ideal for first-time automation users.",
+        "rationale": "n8n appears efficient for technical builders and low-code users, but the evidence also shows UX rough edges and less polish for broad business-user adoption than leading low-code platforms. That places it at adequate rather than strong for overall time-to-value and UX.",
+        "reasoning": "n8n’s positioning and community evidence suggest it can deliver value quickly for users comfortable with node-based workflow design. However, the search results also surfaced community requests around collaboration and autosave behavior, which are small but relevant signals that UX and team ergonomics are still evolving. The n8n vs Power Automate page frames n8n as production-capable, but that is a first-party comparison page and not enough to prove top-tier ease-of-use. With no direct analyst leadership in enterprise low-code platforms and a clearly technical-builder orientation, 3 is the most defensible score.",
+        "evidence": "Community requests in 2024-2026 highlight ongoing UX and collaboration needs such as workflow collaboration and autosave control. n8n’s own comparison messaging emphasizes suitability for production and technical teams rather than broad nontechnical citizen-developer ease. Search results indicate active user enthusiasm, but the strongest UX evidence remains first-party/community rather than analyst recognition.",
         "sources": [
-          "https://elest.io/open-source/n8n/resources/quickstart",
-          "https://n8n.io/workflows/6014-create-faceless-videos-with-gemini-elevenlabs-leonardo-ai-and-shotstack/",
-          "https://www.reddit.com/r/n8n/comments/1mcm9d2/why_i_left_n8n_for_python_and_why_it_was_the_best/"
+          "https://community.n8n.io/t/collaborate-on-workflows-community-version/45483?tl=en",
+          "https://community.n8n.io/t/disable-autosave-got-created/263825?tl=en",
+          "https://n8n.io/vs/power-automate/",
+          "https://www.gartner.com/reviews/market/enterprise-low-code-application-platform"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -858,13 +862,14 @@
       {
         "category": "Agentic Capabilities",
         "score": 4,
-        "rationale": "n8n has moved well beyond basic automation into agent-building, agent integrations, and emerging multi-agent orchestration, but the evidence still describes the capability as maturing. That makes it strong, not best-in-class.",
-        "reasoning": "First-party evidence is strong: n8n has a dedicated AI agents product page, positions itself as an AI agent builder, and exposes an AI Agent integration spanning 422+ apps and services. Search results also surfaced evidence of a newer AI Agent Tool specifically for multi-agent orchestration and user-built multi-agent systems on the platform. At the same time, both practitioner and third-party snippets say n8n's agent capabilities are still maturing and that the current AI Agent behaves more like a tools agent in some scenarios, which is a concrete limiting factor. No direct-match Gartner/IDC/Forrester leadership for agent orchestration was surfaced, so under the non-UiPath rule the score cannot be 5.",
-        "evidence": "n8n's AI agents page says it provides an AI agent builder to build AI agents that work predictably in production. n8n's AI Agent integration page says AI Agent can integrate with 422+ apps and services. Recent results say n8n launched an AI Agent Tool for multi-agent orchestration, while another source says the platform's agent capabilities are still maturing.",
+        "rationale": "n8n has become a strong agentic workflow platform, with AI Agent nodes, human-in-the-loop controls, and explicit agent-development positioning. It does not reach 5 because I did not find a direct-match Gartner/IDC/Forrester leadership citation for agent orchestration or agent-development platforms tied to this exact topic.",
+        "reasoning": "The product evidence is strong and recent: n8n has a dedicated 2026 report on AI agent development tools, AI Agent node documentation, and community-announced human-in-the-loop controls for agentic flows. Gartner also surfaced n8n in AI agent development platform review/alternative contexts, which is useful adjacent validation but not a direct leadership finding. This is therefore stronger than adequate and clearly above emerging/basic. For a non-UiPath vendor, absent direct-match analyst leadership, 4 is the maximum supported score.",
+        "evidence": "n8n has first-party AI Agent node documentation for building agentic workflows with tool sub-nodes. n8n announced new human-in-the-loop capabilities giving more granular AI behavior control in agentic flows. n8n published a 2026 first-party report focused on enterprise AI agent development tools. Gartner surfaced n8n in AI agent development platform review/alternatives context, indicating market relevance but not leadership.",
         "sources": [
-          "https://n8n.io/ai-agents/",
-          "https://n8n.io/integrations/agent/",
-          "https://www.infralovers.com/blog/2026-03-09-n8n-agentic-mcp-hub/"
+          "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent",
+          "https://community.n8n.io/t/new-human-in-the-loop-capabilities-add-fine-grained-control/258423?tl=en",
+          "https://n8n.io/reports/2026-ai-agent-development-tools/",
+          "https://www.gartner.com/reviews/market/ai-agent-development-platforms-for-software-engineering/vendor/n8n/alternatives"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -874,29 +879,30 @@
       {
         "category": "BPM & Orchestration",
         "score": 3,
-        "rationale": "n8n credibly supports workflow and process orchestration, including AI-plus-business-process automation and lightweight human-in-the-loop patterns, but it does not appear to match the depth of full enterprise BPM suites. That supports an adequate score.",
-        "reasoning": "n8n clearly belongs in orchestration conversations: its homepage explicitly combines AI capabilities with business process automation, and its own content frames the product among process orchestration tools. Search snippets also show human-in-the-loop approval patterns and Gartner Peer Insights market presence in BOAT-related categories, which helps validate category relevance. However, the surfaced evidence does not show direct analyst leadership in Gartner BOAT, IDC Business Automation Platforms, or Forrester Digital Process Automation, and the practical evidence suggests lighter-weight orchestration than heavyweight BPM leaders. As a result, 3 is the best absolute maturity score: credible and useful, but not broad/deep enough for 4+ based on the snippets surfaced.",
-        "evidence": "n8n's homepage says it combines AI capabilities with business process automation. n8n's blog discusses process orchestration tools spanning developer-first workflow engines to enterprise BPM suites. The homepage snippet also mentions combining human-in-the-loop approvals with rule-based automation.",
+        "rationale": "n8n is credibly used for workflow and process orchestration, but the evidence points to a developer-centric orchestration tool rather than a full enterprise BPM leader with direct analyst leadership. Its maturity is real, but narrower than top BOAT or DPA suites.",
+        "reasoning": "n8n’s own site and blog explicitly frame the platform around workflow automation and process orchestration, and Gartner Peer Insights describes it as business-process-focused workflow automation software. That supports core orchestration credibility. However, the analyst-category searches did not surface n8n as a Leader in Gartner BOAT, IDC Business Automation Platforms, or Forrester Digital Process Automation; instead, the results mainly surfaced market pages and n8n review presence. Combined with its lighter native BPM/process-governance footprint versus classic enterprise suites, that supports a 3 rather than a 4.",
+        "evidence": "n8n’s site describes it as a workflow automation platform combining AI capabilities with business process automation. n8n’s blog published a 2026 article specifically on process orchestration tools and key capabilities. Gartner Peer Insights describes n8n as workflow automation software focused on enabling business process automation.",
         "sources": [
           "https://n8n.io/",
           "https://blog.n8n.io/process-orchestration-tools/",
-          "https://www.gartner.com/reviews/product/n8n-17289004"
+          "https://www.gartner.com/reviews/product/n8n-17289004",
+          "https://www.gartner.com/reviews/market/business-orchestration-and-automation-technologies"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Testing & Evaluation (Functional + Performance)",
         "score": 2,
-        "rationale": "n8n has emerging evaluation capability focused mainly on AI-agent and LLM workflow evaluation, but the evidence did not show a mature, broad software testing platform for functional and performance testing. This is basic/emerging rather than fully adequate.",
-        "reasoning": "The strongest evidence is recent first-party content on evaluating AI agents, including an Evaluation Trigger node and guidance for offline evaluation before production deployment. There is also a first-party post on building an LLM evaluation framework, which confirms the capability is real rather than hypothetical. But this evidence is narrowly centered on AI workflow evaluation, not a full enterprise testing stack spanning functional UI/API testing and performance testing, and no direct analyst recognition in the AI-augmented software testing category surfaced for n8n. That asymmetry is why the score stays at 2 rather than 3.",
-        "evidence": "n8n's April 2026 blog says its Evaluations feature lets users run test datasets through an agent workflow before deploying changes. n8n's December 2025 blog says users can build a low-code LLM evaluation framework with n8n. Search results did not surface evidence that n8n is a recognized vendor in AI-augmented software testing tools or cloud testing assessments.",
+        "rationale": "n8n has emerging testing/evaluation capability for AI workflows, but it does not appear to offer a mature broad testing platform for functional and performance assurance across enterprise software. The evidence supports a narrow, newer capability rather than full-spectrum test automation maturity.",
+        "reasoning": "The strongest evidence is n8n’s 2026 documentation for testing and improving AI workflows through evaluations against known test cases. That is a real capability, but its scope is specifically AI workflow evaluation rather than an enterprise software testing suite spanning UI, API, regression, and performance testing. Analyst-category searches for AI-augmented software testing and cloud testing did not surface n8n as a recognized vendor in those direct-match markets. Because the capability exists but is comparatively narrow, 2 is a better fit than 1 or 3.",
+        "evidence": "n8n docs say users can build reliable AI workflows by comparing output against known test cases. n8n docs include a section on understanding why to test AI workflows. No direct-match Gartner MQ or IDC MarketScape evidence surfaced placing n8n in AI-augmented software testing or cloud testing leadership.",
         "sources": [
-          "https://blog.n8n.io/how-to-evaluate-the-performance-of-ai-agents/",
-          "https://blog.n8n.io/llm-evaluation-framework/",
-          "https://docs.n8n.io/deploy/host-n8n/community-edition-features"
+          "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows",
+          "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/understand-why-to-test",
+          "https://www.gartner.com/reviews/market/ai-agent-development-platforms"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -906,13 +912,13 @@
       {
         "category": "Monitoring & Observability",
         "score": 3,
-        "rationale": "n8n has workable observability features such as insights, metrics/log export, Prometheus-style monitoring patterns, and ecosystem support for OpenTelemetry, but it is not itself an observability platform leader. That makes the capability adequate rather than strong.",
-        "reasoning": "Recent first-party and community evidence shows n8n can be monitored in production with metrics, logs, insights, and dashboarding patterns. The docs snippet for Insights and community guidance around Prometheus metrics show a meaningful native base, while third-party observability articles around OpenTelemetry show the platform fits into broader monitoring stacks. Still, the evidence suggests users often compose external tooling for robust observability rather than relying on n8n alone, and the analyst-category searches did not surface any direct recognition in observability platforms. That combination supports a 3, not a 4 or 5.",
-        "evidence": "n8n docs describe tracking usage with Insights and note workflow-related metrics. A recent community thread recommends turning on n8n Prometheus metrics for overview across workflows and discusses monitoring failures early. Third-party observability articles show n8n workflow monitoring with OpenTelemetry.",
+        "rationale": "n8n has credible observability building blocks such as log streaming, external monitoring integrations, and community/Grafana support, but the evidence does not show a native observability platform with deep metrics-first capabilities. It is adequate rather than strong.",
+        "reasoning": "Recent docs show n8n can stream logs to external systems, which is a solid operational observability feature. The result set also surfaced a Grafana dashboard for n8n workflow and execution analytics, suggesting workable visibility patterns in production. At the same time, community requests around worker monitoring and first-party content that discusses third-party AI observability tools imply customers often rely on external stacks rather than n8n delivering a comprehensive native observability layer itself. That balance supports a 3.",
+        "evidence": "n8n docs say log streaming can send events from n8n to customers’ own logging tools. Grafana provides an n8n workflow and execution analytics dashboard. Community discussion asked for useful worker-monitoring statistics, signaling monitoring needs beyond core built-ins.",
         "sources": [
-          "https://docs.n8n.io/administer/observe-and-log/track-usage-with-insights",
-          "https://community.n8n.io/t/how-do-you-monitor-n8n-workflows-in-production-and-detect-failures-early/300723?tl=en",
-          "https://signoz.io/blog/n8n-monitoring-with-opentelemetry/"
+          "https://docs.n8n.io/administer/observe-and-log/stream-logs-to-external-systems",
+          "https://grafana.com/grafana/dashboards/24475-n8n-workflow-execution-analytics/",
+          "https://community.n8n.io/t/monitor-workers-docker-deployment/13029?tl=en"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -921,62 +927,15 @@
       },
       {
         "category": "Traceability & Governance",
-        "score": 3,
-        "rationale": "n8n has credible governance controls including RBAC, projects, SSO/audit logging references, and enterprise governance features, but evidence also suggests governance depth is concentrated in higher tiers and remains less comprehensive than top enterprise platforms. That supports an adequate score.",
-        "reasoning": "The strongest direct evidence is from n8n docs and first-party comparison content pointing to RBAC, projects, SSO, audit logging, and advanced governance controls. Those are substantive enterprise features and clearly exceed a basic hobbyist tool posture. However, multiple search results indicate that governance capabilities are limited outside the Enterprise tier, and recent vulnerability chatter puts extra weight on operational governance rigor. Because there is no single analyst MQ for this topic and the evidence shows real but not category-defining depth, 3 is the best fit.",
-        "evidence": "n8n docs say RBAC can be set up with project-based roles and different project roles for different users. n8n's comparison page mentions enterprise features including RBAC, SSO, audit logging, and advanced governance controls. Search results say some governance capabilities are limited outside the Enterprise tier.",
-        "sources": [
-          "https://docs.n8n.io/administer/manage-users-and-access/set-permissions-and-roles-rbac",
-          "https://n8n.io/vs/python/",
-          "https://www.workato.com/the-connector/open-source-gaps/"
-        ],
-        "evidenceType": "Paraphrase",
-        "confidence": "medium",
-        "notes": "",
-        "questions": ""
-      },
-      {
-        "category": "Process Intelligence",
-        "score": 2,
-        "rationale": "The evidence did not show n8n offering a true process mining or process intelligence platform; instead it mainly surfaced adjacent workflow automation and data-handling use cases. That indicates only emerging/basic capability for this topic.",
-        "reasoning": "Search results repeatedly tied n8n to automation, data extraction, and orchestration, but not to core process intelligence capabilities such as process mining, conformance checking, simulation, or task mining. Some snippets show n8n can participate in analytics-oriented workflows or data-mining automations, which is adjacent and enough to avoid a 1. But direct analyst-category evidence for process mining platforms was absent, and no first-party snippet established n8n as a process intelligence product. That leaves the score at 2: adjacent utility, but substantial functional gaps for the topic as defined.",
-        "evidence": "A workflow template shows n8n can be used for structured data extraction and data-mining style automation. n8n's positioning centers on workflow automation and business process automation rather than dedicated process mining. Searches for Gartner, IDC, and Forrester process mining categories did not surface n8n as a process intelligence leader or direct-category vendor.",
-        "sources": [
-          "https://n8n.io/workflows/3853-structured-data-extract-and-data-mining-with-bright-data-and-google-gemini/",
-          "https://n8n.io/",
-          "https://www.gartner.com/reviews/market/business-orchestration-and-automation-technologies/compare/n8n-vs-uipath"
-        ],
-        "evidenceType": "Paraphrase",
-        "confidence": "medium",
-        "notes": "",
-        "questions": ""
-      },
-      {
-        "category": "Licensing & TCO",
-        "score": 3,
-        "rationale": "n8n offers a compelling source-available/self-hosted cost model and published pricing, but enterprise feature licensing and operational overhead can materially raise real TCO. That makes the offering adequate rather than clearly low-cost at enterprise scale.",
-        "reasoning": "The upside is clear in first-party evidence: n8n has a public pricing page, and comparison content frames the model as source-available with predictable infrastructure-based cost. It also publishes a sustainable use license describing free internal use in some scenarios and proprietary licenses for enterprise customers. However, multiple practitioner results point to substantial enterprise pricing and the hidden cost of self-hosting, updates, and operations, which complicates TCO for larger deployments. On a no-MQ topic where 4 is the usual ceiling, that mixed picture lands at 3.",
-        "evidence": "n8n has a public pricing page covering cloud and self-hosted plans including Starter, Pro, and Enterprise. n8n's comparison content describes its licensing/TCO posture as source-available with predictable infra-based cost. Recent user commentary reports enterprise pricing in the tens of thousands of euros and highlights self-hosting overhead as part of real TCO.",
-        "sources": [
-          "https://n8n.io/pricing/",
-          "https://n8n.io/vs/langgraph/",
-          "https://www.reddit.com/r/n8n/comments/1iulwv0/n8n_enterprise_pricing/"
-        ],
-        "evidenceType": "Paraphrase",
-        "confidence": "medium",
-        "notes": "",
-        "questions": ""
-      },
-      {
-        "category": "Industry applicability / business domain applicability",
         "score": 4,
-        "rationale": "n8n demonstrates broad cross-industry applicability through named case studies, category-specific integrations, and evidence of production use in varied business domains. It is strong on breadth, though the snippets surfaced more breadth than deep vertical specialization.",
-        "reasoning": "The best evidence is first-party: n8n has a case studies page with named customer outcomes, including Vodafone threat intelligence use, and it publishes domain/category integration catalogs such as finance and accounting. Additional results and community activity point to use in hospitality, AI support, lead generation, and internal business automation. That breadth is stronger than a generic low-code claim and supports a 4 on this no-MQ topic. It stops short of 5 because the snippets did not establish a uniquely dominant, industry-solution-heavy vertical play across multiple regulated sectors.",
-        "evidence": "n8n's case studies page highlights teams running n8n in production and says Vodafone used it to revolutionize threat intelligence and save £2.2 million. n8n has category-specific integrations such as finance and accounting. Community and user discussions reference use cases in hotels, AI customer support agents, lead generation, and internal business process automation.",
+        "rationale": "n8n has strong governance progress with source control, workflow reviews, 2FA enforcement, data redaction, log streaming, and explicit AI agent governance guidance. It is strong for a technical automation platform, though not clearly category-defining across broader enterprise governance markets.",
+        "reasoning": "The governance evidence is both recent and specific. Enterprise Hub documents source control, environments, workflow reviews, and instance-wide controls, while security docs cover execution-data redaction and log streaming to external systems. n8n also published dedicated 2026 guidance on AI agent governance covering identity, guardrails, logging, and approval gates, which materially strengthens its story for governed AI automation. Since this topic has no dedicated MQ and the evidence is excellent but not indisputably market-defining, 4 is the right ceiling and score.",
+        "evidence": "Enterprise Hub includes source control, environments, workflow reviews, and instance-wide policy controls. n8n docs support redacting execution data for compliance-sensitive workflows. n8n docs support log streaming to external systems for traceability. n8n published AI agent governance guidance mapping identity, guardrails, logging, and approval gates to product capabilities.",
         "sources": [
-          "https://n8n.io/case-studies/",
-          "https://n8n.io/integrations/categories/finance-and-accounting/",
-          "https://community.n8n.io/t/seeking-workflow-ideas-templates-for-hotel-business-automation/156899"
+          "https://docs.n8n.io/enterprise-hub",
+          "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/redact-execution-data",
+          "https://docs.n8n.io/administer/observe-and-log/stream-logs-to-external-systems",
+          "https://blog.n8n.io/ai-agent-governance/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -984,15 +943,64 @@
         "questions": ""
       },
       {
+        "category": "Process Intelligence",
+        "score": 2,
+        "rationale": "The evidence does not show n8n offering native process mining or task mining as a meaningful product capability, so its process intelligence maturity appears basic and indirect. n8n can execute workflows around processes, but that is not the same as owning a process intelligence platform.",
+        "reasoning": "Searches for process intelligence primarily surfaced third-party comparisons and first-party AI-agent/workflow pages rather than n8n-native mining or conformance-analysis features. The strongest market evidence explicitly contrasted broader automation platforms against vendors with built-in process mining, which implies a gap rather than hidden depth. Because there is still some adjacent process visibility possible through workflow execution context, a 2 is safer than a 1; but there is no credible evidence of robust native process intelligence maturity. This is one of the clearest below-average areas in the set.",
+        "evidence": "Search results did not surface first-party n8n pages for native process mining, task mining, or conformance checking. Third-party comparison coverage referenced other platforms as having built-in process mining, implying n8n lacks a comparable native suite. n8n’s surfaced first-party positioning for this area centered on AI workflows and automation rather than process intelligence analytics.",
+        "sources": [
+          "https://n8n.io/ai-agents/",
+          "https://www.gartner.com/en/information-technology",
+          "https://alicelabs.ai/en/insights/ai-automation-platform-comparison"
+        ],
+        "evidenceType": "Paraphrase",
+        "confidence": "low",
+        "notes": "",
+        "questions": ""
+      },
+      {
+        "category": "Licensing & TCO",
+        "score": 4,
+        "rationale": "n8n is strong on licensing and TCO because its source-available/self-hosted model can reduce software-license cost and its pricing clearly packages advanced enterprise capabilities. The main caveat is that infrastructure and operational overhead can shift cost from license to runtime/ops, preventing a perfect score.",
+        "reasoning": "This topic legitimately allows use of the pricing page, and the pricing evidence is helpful: n8n clearly lists enterprise-tier features such as 200+ concurrent executions, 365 days of insights, external secret store integration, and log streaming. n8n’s own comparison messaging also states that the software is source-available with predictable infra-based cost, reinforcing the lower-license-cost angle. However, third-party result snippets explicitly warn that production reality still carries material operating cost, especially for self-hosting and enterprise-scale management. That makes the offering strong on TCO potential, but not universally cheapest or simplest in real-world enterprise ownership.",
+        "evidence": "n8n pricing lists Enterprise features including 200+ concurrent executions, 365 days of insights, external secret store integration, and log streaming. n8n’s own comparison page describes its licensing/TCO posture as source-available with predictable infrastructure-based cost. Third-party 2026 coverage argues that while the software license can be free, production self-hosting introduces real operational cost.",
+        "sources": [
+          "https://n8n.io/pricing/",
+          "https://n8n.io/vs/langgraph/",
+          "https://docs.n8n.io/deploy/host-n8n/community-edition-features",
+          "https://ranksquire.com/2026/05/21/is-n8n-free/"
+        ],
+        "evidenceType": "Paraphrase",
+        "confidence": "high",
+        "notes": "",
+        "questions": ""
+      },
+      {
+        "category": "Industry applicability / business domain applicability",
+        "score": 3,
+        "rationale": "n8n appears broadly applicable across industries that need workflow automation and integration, but the evidence surfaced little in the way of deep vertical solution packaging or many named industry-specific enterprise references. Its applicability is broad in principle, yet lighter in domain specialization.",
+        "reasoning": "The platform’s integration-led architecture and workflow orientation make it adaptable to many business scenarios, and even the FedRAMP Marketplace result suggests n8n can appear in public-sector solution contexts via partner offerings. Academic and industry snippets also describe n8n as suitable for business-process automation and edge/IIoT orchestration use cases, which supports breadth. Still, the reviewed evidence did not show a large catalog of vertical templates, regulated-industry packages, or numerous named enterprise domain solutions. That combination supports an adequate 3, not a stronger vertical-maturity score.",
+        "evidence": "A FedRAMP Marketplace result shows n8n appearing within a government-oriented solution context via Bluescape. Research and academic snippets describe n8n as suitable for business process automation and workflow orchestration use cases. The broader evidence base emphasized general-purpose automation flexibility more than packaged industry-specific solutions.",
+        "sources": [
+          "https://www.fedramp.gov/marketplace/products/FR2035056105/",
+          "https://www.researchgate.net/publication/400370020_Evaluating_Workflow_Automation_Efficiency_Using_n8n_A_Small-Scale_Business_Case_Study",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13210874/"
+        ],
+        "evidenceType": "Paraphrase",
+        "confidence": "medium",
+        "notes": "",
+        "questions": ""
+      },
+      {
         "category": "Long-term value",
         "score": 3,
-        "rationale": "n8n shows promising long-term durability through an active hiring posture, a sustainability-oriented license model, and positioning as an orchestration layer for AI and business systems, but the evidence also surfaced community concern about pricing and reliability over time. That yields an adequate long-term value score.",
-        "reasoning": "Recent first-party evidence is encouraging: n8n's careers page says it is becoming a default orchestration layer between AI models and business systems, and its sustainable use license explicitly frames the commercial model as a way to fund long-term feature delivery, bug fixes, and reliable software at scale. Market demand signals also appear in learning, hiring, and collaborator posts. At the same time, multiple community discussions raise concerns about self-hosted pricing and long-run trust, and some users question reliability in more advanced deployments. For a no-MQ topic, this is enough for a 3 but not enough for a stronger 4.",
-        "evidence": "n8n's careers page says the product is becoming the default orchestration layer between AI models and business systems. n8n's sustainable use license says operating as a business allows it to continue releasing features, fixing bugs, and providing reliable software at scale long-term. Community discussions in 2025–2026 raise concerns about pricing and the long-run attractiveness of the platform for some users.",
+        "rationale": "n8n shows healthy product momentum and expansion into AI/agent workflows, which supports meaningful long-term value, but the evidence package is lighter on durable large-enterprise ecosystem proof than top incumbents. It looks promising and investable, though not fully de-risked at the highest maturity tier.",
+        "reasoning": "Recent first-party and docs evidence shows active investment across AI agents, governance, testing, scaling, and release cadence, all of which are good signs for roadmap durability. Community activity and the existence of structured enterprise documentation also suggest a growing ecosystem rather than a stagnant niche tool. However, the result set did not surface strong investor-relations scale signals, large partner-network evidence, or extensive enterprise-customer proof comparable to more mature category leaders. For a no-MQ topic, that leads to a balanced score of 3 rather than an optimistic 4 by default.",
+        "evidence": "n8n published a 2026 report on enterprise AI agent development tools, showing active category investment. Recent docs and changelog results indicate ongoing feature-level updates and enterprise-focused enhancements. Community activity in 2026 reflects continued adoption and learning momentum around the platform.",
         "sources": [
-          "https://n8n.io/careers/",
-          "https://docs.n8n.io/privacy-and-security/sustainable-use-license",
-          "https://www.reddit.com/r/n8n/comments/1mk07pf/n8ns_new_selfhosted_pricing_is_live_and_its_not/"
+          "https://n8n.io/reports/2026-ai-agent-development-tools/",
+          "https://docs.n8n.io/changelog/release-notes",
+          "https://community.n8n.io/t/starting-point-as-n8n-enthusiast/272817?tl=en"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -1002,16 +1010,17 @@
       {
         "category": "Business adaptability / Agility",
         "score": 4,
-        "rationale": "Business adaptability is a relative strength for n8n because its low-code workflow model, code extensibility, and self-hosting flexibility make it easy to change and extend automations quickly. The main constraint is that very complex enterprise scenarios may still need custom code or surrounding architecture.",
-        "reasoning": "Multiple snippets support a strong agility story: users and partners describe n8n as flexible, low-code, and fast to adapt, while first-party messaging emphasizes code support plus 500+ integrations. This combination gives teams room to iterate quickly without being trapped in pure no-code boundaries. Recent partnership and case-style material also describes n8n as offering maximum flexibility and full data control, which matters when processes need to evolve rapidly. It does not reach 5 because community evidence also notes the limits of no-code abstractions in more demanding scenarios, so the agility advantage is real but not frictionless at scale.",
-        "evidence": "n8n's AI agents page says source availability, 500+ integrations, and support for code provide flexibility. Recent user commentary says n8n can be faster than custom coding for internal applications and values its flexibility and agility when self-hosted. A 2026 partner announcement says n8n offers maximum flexibility and full data control.",
+        "rationale": "n8n is strong on business adaptability because its low-code workflow model, broad integration layer, and developer extensibility make it fast to modify as requirements change. It does not get a 5 because the evidence points more to technical flexibility than universally excellent business-user agility at enterprise scale.",
+        "reasoning": "The platform is repeatedly positioned as low-code workflow automation, and Gartner’s BOAT market definition emphasizes the same general capabilities n8n participates in, such as low-code development and connectivity. Academic literature in the result set also describes n8n as an orchestration system originally developed for business process automation and SaaS integration, which supports adaptability in changing environments. Combined with source control, environments, and modular workflow/AI-node architecture, this is more than merely adequate. The ceiling remains 4 because this topic has no dedicated MQ and the evidence tilts toward technical-team agility more than broad enterprise business agility excellence.",
+        "evidence": "n8n is positioned as a low-code workflow automation platform with business process automation focus. Academic literature describes n8n as a workflow orchestration system for business process automation and SaaS integration. Enterprise Hub includes source control and environments, which support rapid but controlled workflow change.",
         "sources": [
-          "https://n8n.io/ai-agents/",
-          "https://www.reddit.com/r/n8n/comments/1hvaqb5/experienced_developers_n8n_or_roll_your_own/",
-          "https://www.proalpha.com/en/blog/proalpha-enters-into-strategic-partnership-with-n8n"
+          "https://n8n.io/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13210874/",
+          "https://docs.n8n.io/enterprise-hub",
+          "https://www.gartner.com/reviews/market/business-orchestration-and-automation-technologies"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       }
