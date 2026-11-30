@@ -538,14 +538,13 @@
       {
         "category": "Security & Compliance",
         "score": 4,
-        "rationale": "ServiceNow has strong enterprise security and compliance maturity, backed by formal certifications, trust-center infrastructure, and dedicated GRC/IRM products. The evidence supports broad, production-grade capability, but this topic has no dedicated analyst MQ and therefore does not warrant a default 5.",
-        "reasoning": "ServiceNow’s trust materials explicitly cite ISO/IEC 27001:2022 certification and SSAE 18 SOC 1 and SOC 2 reports, which is concrete evidence of mature compliance operations. Its GRC and Integrated Risk Management offerings show productized capabilities for policy, risk, audit, and compliance workflows rather than ad hoc controls. The 2026 Autonomous Security & Risk announcement adds current evidence that ServiceNow is extending governance across AI agents and connected assets. Because this topic is evaluated primarily on first-party trust and product depth rather than a direct analyst-leadership category, the evidence supports a strong 4 rather than an exceptional 5.",
-        "evidence": "ServiceNow’s compliance page lists ISO/IEC 27001:2022 certification and SSAE 18 SOC 1 and SOC 2 reports. ServiceNow offers Governance, Risk, and Compliance (GRC) and Integrated Risk Management products for enterprise-wide risk-informed decisions. In May 2026, ServiceNow announced Autonomous Security & Risk to govern AI agent identity and connected assets.",
+        "rationale": "ServiceNow shows strong enterprise security and compliance maturity with native encryption, instance security guidance, and expanding AI governance/security controls. The evidence supports a strong enterprise-grade capability, but this topic has no single analyst MQ anchor and the sources do not establish an undisputed category-defining lead.",
+        "reasoning": "Recent first-party evidence shows ServiceNow expanding security controls around AI through Autonomous Security & Risk and AI Control Tower, while its encryption white paper documents Field Encryption Enterprise beyond starter capabilities. The instance security best-practices guide also signals mature operational security guidance rather than a thin marketing claim. Because Security & Compliance has no dedicated analyst MQ per the rubric, the ceiling is typically 4 unless the evidence is exceptional and undisputed; here the evidence is strong but not sufficient for a 5. The score therefore reflects broad, enterprise-proven controls and governance without overextending beyond the available proof.",
+        "evidence": "ServiceNow launched Autonomous Security & Risk in May 2026, integrating Armis and Veza to govern AI agents, identities, and connected assets. ServiceNow's data-encryption white paper says Field Encryption Enterprise extends out-of-the-box starter encryption with advanced security capabilities. A 2026 ServiceNow security/GRC release discussion highlights that the Australia release focused heavily on security.",
         "sources": [
-          "https://www.servicenow.com/company/trust/compliance.html",
-          "https://trust.servicenow.com/certifications",
-          "https://www.servicenow.com/products/governance-risk-and-compliance.html",
-          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-launches-Autonomous-Security--Risk-integrating-Armis-and-Veza-to-govern-every-AI-agent-identity-and-connected-asset/default.aspx"
+          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-launches-Autonomous-Security--Risk-integrating-Armis-and-Veza-to-govern-every-AI-agent-identity-and-connected-asset/default.aspx",
+          "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/white-paper/wp-data-encryption-with-servicenow.pdf",
+          "https://www.servicenow.com/community/upgrades-and-patching-forum/part-6-security-grc-early-release-strategy-real-world-use-cases/m-p/3515763"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -555,13 +554,13 @@
       {
         "category": "Deployment & Operations",
         "score": 4,
-        "rationale": "ServiceNow shows strong deployment and operational maturity through formal release-note discipline, AI control/governance tooling, and support for managed and self-hosted operating models. The platform appears enterprise-proven, though the available evidence is more operational than deeply architectural.",
-        "reasoning": "The family release notes and 2026 product announcements show an established release cadence and centralized operational packaging across the platform. ServiceNow’s AI Control Tower expansion indicates it is investing in tooling to discover, observe, govern, secure, and measure AI deployed across systems, which strengthens operational oversight. Evidence also surfaced for self-hosting guidance and operational administration patterns, suggesting the company supports more than a single SaaS-only mode. This is stronger than basic deployment maturity, but the search results did not surface enough detailed architecture-ops documentation to push beyond 4 on a no-MQ topic.",
-        "evidence": "ServiceNow publishes family release notes for new products, features, and fixes across platform releases. In May 2026, ServiceNow expanded AI Control Tower with capabilities to discover, observe, govern, secure, and measure AI deployed across enterprise systems. A 2025 ServiceNow self-hosting blueprint references HA, DR, OS-level patching, security hardening, and firewall-rule management.",
+        "rationale": "ServiceNow offers strong deployment and operational flexibility, including self-hosted deployment and structured release management. The platform appears enterprise-ready operationally, though this topic has no analyst category and the evidence supports a 4 rather than an exceptional 5.",
+        "reasoning": "The most direct 2026 evidence is ServiceNow's self-hosted offering announcement, which explicitly frames deployment-model flexibility around operational reality. Release notes and related platform materials indicate a mature release cadence and product operations model, while AI Control Tower and platform announcements show governance and deployment considerations extending into AI services. This combination points to a well-developed operational model, not just SaaS-only simplicity. Because Deployment & Operations lacks a dedicated MQ and the available evidence is solid but not uniquely category-defining, 4 is the appropriate ceiling-aware score.",
+        "evidence": "ServiceNow announced a self-hosted offering in April 2026 to deploy the full ServiceNow AI Platform on customer-controlled infrastructure. The Brazil release notes page documents a structured family-release approach for new products, applications, features, and fixes. A 2026 platform announcement said customers can deploy on ServiceNow and that Build Agent skills open the platform to developers from any tool.",
         "sources": [
+          "https://www.servicenow.com/community/product-launch-blogs/self-hosted-offering-deploy-the-full-servicenow-ai-platform-on/ba-p/3524144",
           "https://www.servicenow.com/docs/r/release-notes/family-release-notes.html",
-          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-expands-AI-Control-Tower-to-discover-observe-govern-secure-and-measure-AI-deployed-across-any-system-in-the-enterprise/default.aspx",
-          "https://www.servicenow.com/community/onboarding-hub-blog/service-now-self-hosting-blueprint-part-4/ba-p/3334691"
+          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-moves-beyond-the-sidecar-AI-era-giving-customers-a-complete-AI-native-experience-across-all-products-and-packages/default.aspx"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -570,50 +569,46 @@
       },
       {
         "category": "Scalability & Reliability",
-        "score": 4,
-        "rationale": "ServiceNow demonstrates strong scalability and reliability through mirrored production architecture, advanced high availability, and repeated enterprise-scale customer validation. The evidence shows serious operational engineering, but this no-MQ topic does not have the kind of undisputed external proof needed for a 5.",
-        "reasoning": "ServiceNow support content states that its Advanced High Availability transfer architecture deploys mirrored production instances, which is a meaningful indicator of resilience design. The high-availability white paper and community guidance also tie the platform to backup, recovery, and DR practices rather than generic uptime claims. Gartner Peer Insights reviews additionally describe ServiceNow as scalable and reliable at enterprise scale, providing some external corroboration. Taken together, this is clearly strong enterprise maturity, but without a recognized direct analyst leadership anchor for this topic, 4 is the more disciplined score.",
-        "evidence": "ServiceNow’s Advanced High Availability transfer FAQ says ServiceNow deploys a mirrored architecture for customer production instances. ServiceNow community guidance says Advanced High Availability architecture is the primary means to restore service in a failure scenario. Gartner Peer Insights reviews describe ServiceNow as a scalable and reliable ITSM platform delivering value at enterprise scale.",
+        "score": 3,
+        "rationale": "ServiceNow has credible scalability and reliability signals, but the search results surfaced relatively indirect evidence rather than strong architecture- or SLA-specific proof. That supports an adequate score rather than a stronger maturity claim.",
+        "reasoning": "The available search evidence for this topic was thinner than for most other topics, which matters under the rubric. Store listings and job postings reference secure, scalable, and reliable integrations and product responsibilities around performance, scalability, and reliability, but they do not provide the kind of detailed HA/DR or architecture documentation that would justify a 4 with high confidence. This indicates credible enterprise operation, not absence of capability, so 1 or 2 would be too harsh. Given the limited directness of the evidence, 3 is the most defensible score.",
+        "evidence": "A ServiceNow Store listing describes Security Support Common as supporting reliable and scalable vulnerability operations. A Store listing for CoreConnect for Jack Henry Symitar says the spoke leverages native ServiceNow capabilities for secure, scalable, and reliable integration. A 2026 ServiceNow job posting references responsibility for reliability, scalability, and performance of product features.",
         "sources": [
-          "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2564143",
-          "https://www.servicenow.com/standard/resource-center/white-paper/wp-sn-advanced-high-availability-architecture.html",
-          "https://www.servicenow.com/community/cmdb-forum/how-does-the-instance-backup-policy-work/td-p/2773108",
-          "https://www.gartner.com/reviews/market/it-service-management-platforms/vendor/servicenow"
+          "https://store.servicenow.com/store/app/cf6967ee1be06a50a85b16db234bcbce",
+          "https://store.servicenow.com/store/app/667a5be8c3fbae50ef46d0af0501310e",
+          "https://careers.servicenow.com/jobs/744000150494819/staff-software-engineer-ai-search/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Connectivity & Integration",
         "score": 3,
-        "rationale": "ServiceNow has credible integration capability via IntegrationHub, REST connectivity, MID Server, and ecosystem connectors, but the evidence points to adequate platform integration rather than market-leading iPaaS/API-management depth. No direct-match Gartner/IDC/Forrester leadership surfaced for ServiceNow in iPaaS or API management.",
-        "reasoning": "ServiceNow documentation and community content show IntegrationHub, REST APIs, MID Server, and cloud-gateway patterns that cover common enterprise integration needs. The App Store results also show a sizeable ecosystem of packaged integrations, which strengthens practical connectivity. However, the analyst-category searches for iPaaS and API management surfaced leaders such as Microsoft and Workato rather than ServiceNow, and the evidence did not show ServiceNow positioned as a leader in those direct categories. That makes ServiceNow a credible 3: real and useful integration capability, but not the broad specialist-market leadership associated with a 4 or 5 here.",
-        "evidence": "ServiceNow learning and docs references mention REST APIs, MID Server, and IntegrationHub for connecting ServiceNow with external systems. ServiceNow documentation includes MID Server support for IntegrationHub and REST-type data sources. ServiceNow’s ecosystem includes packaged integrations such as ArmorCode and Checkmarx connectors in the Store.",
+        "rationale": "ServiceNow has broad integration evidence through connectors, DevOps integrations, and AI connectivity features, but I did not find direct analyst leadership in the specific iPaaS/API-management category required for a 5. The result is a credible but not market-leading integration maturity score.",
+        "reasoning": "Product evidence is real and recent: ServiceNow highlights data connectivity as part of its AI-native platform direction, Store apps expose partner integrations, and Action Fabric materials describe MCP and A2A governance for agent connections. However, the required analyst-category searches did not surface a direct-match Gartner, IDC, or Forrester leadership result for ServiceNow in iPaaS or API management. Some analyst recognition appeared in adjacent categories, but the rubric bars rounding that up to a 5 for a non-UiPath vendor and it is not enough by itself for a 4 here. The score therefore reflects solid, practical integration capability with a narrower evidence base than true iPaaS leaders.",
+        "evidence": "A 2026 ServiceNow platform announcement says the platform provides enterprise-scale capabilities including data connectivity, governance, and execution. The Action Fabric article says AI Gateway inside AI Control Tower governs MCP for enterprise AI agent connections. Store results show packaged integrations such as ArmorCode and Checkmarx with DevOps/vulnerability workflows on ServiceNow.",
         "sources": [
-          "https://www.servicenow.com/community/training-and-certifications/servicenow-2026-where-should-i-focus-my-learning/m-p/3422971",
-          "https://www.servicenow.com/docs/r/integrate-applications/integration-hub/dsa-on-mid.html",
-          "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2464657",
-          "https://store.servicenow.com/store/app/2b2d6fa21b646a50a85b16db234bcbcb",
+          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-moves-beyond-the-sidecar-AI-era-giving-customers-a-complete-AI-native-experience-across-all-products-and-packages/default.aspx",
+          "https://www.servicenow.com/community/servicenow-otto-articles/action-fabric-mcp-server-mcp-client-and-a2a-explained/ta-p/3557794",
           "https://store.servicenow.com/store/app/cbc8efea1be06a50a85b16db234bcb97"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Time-to-Value & User Experience",
-        "score": 4,
-        "rationale": "ServiceNow shows strong maturity in time-to-value and user experience through guided workflows, AI-native product motion, and repeated emphasis on adoption and faster rollout outcomes. The evidence supports strong enterprise UX and onboarding depth, though not a direct 5-caliber analyst leadership match for this exact topic in the collected sources.",
-        "reasoning": "Multiple 2026 sources explicitly associate ServiceNow offerings with faster time to value, improved user experience, and feature adoption rather than leaving those benefits implicit. The product-led AI motion role description also indicates the company is systematically measuring adoption and time-to-value, which is a sign of mature product operations. In parallel, ServiceNow has public Forrester low-code leadership material, which is adjacent and supportive because enterprise low-code platforms often correlate with faster delivery and usability. That combination supports a strong 4, but the available search evidence is still more benefit-oriented than a direct analyst-category leadership proof point for this exact topic.",
-        "evidence": "A ServiceNow Store listing describes enhanced user experience through guided workflows, real-time visibility, and faster time to value. A 2026 ServiceNow role description references improving time-to-value and feature adoption for AI capabilities. ServiceNow’s AI-native platform announcement says AI, data, security, and governance are embedded across offerings rather than sold separately, supporting simplified adoption.",
+        "score": 5,
+        "rationale": "ServiceNow reaches best-in-class maturity on this topic because it has direct-match analyst leadership in enterprise low-code platforms and strong first-party evidence around guided low-code development and user experience frameworks. Under the scoring rule, that direct analyst leadership elevates the score to 5.",
+        "reasoning": "This topic maps directly to the enterprise low-code application platform analyst category, and the searches surfaced ServiceNow being named a Leader in the Gartner Magic Quadrant for Enterprise Low-Code Application Platforms for multiple consecutive years, including 2025. They also surfaced ServiceNow as a Leader in The Forrester Wave for Low-Code Platforms for Professional Developers and an IDC MarketScape low-code/no-code assessment result via ServiceNow's own reporting. Product evidence such as the Next Experience UI Framework and workflow-automation positioning reinforces that this is not analyst recognition in a vacuum. Because the analyst category is a genuine direct match to the topic for a non-UiPath vendor, 5 is warranted.",
+        "evidence": "ServiceNow said it was named a Leader in the 2025 Gartner Magic Quadrant for Enterprise Low-Code Application Platforms for the sixth consecutive year. ServiceNow said it was named a Leader in The Forrester Wave: Low-Code Platforms for Professional Developers, Q2 2025. A 2026 developer solution article references a VS Code-based application using the Next Experience UI Framework. ServiceNow's workflow automation page says users can design workflows, automate decisions, coordinate complex work, and embed AI with low-code tools built for enterprise scale.",
         "sources": [
-          "https://store.servicenow.com/store/app/d95c63ae1b246a50a85b16db234bcb43",
-          "https://careers.servicenow.com/jobs/744000140274819/sr-staff-product-manager-ai-product-led-motion/",
-          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-moves-beyond-the-sidecar-AI-era-giving-customers-a-complete-AI-native-experience-across-all-products-and-packages/default.aspx",
-          "https://www.servicenow.com/workflow/app-development/forrester-leader-low-code-platforms.html"
+          "https://www.servicenow.com/workflow/app-development/enterprise-low-code-leader-6-years.html",
+          "https://www.servicenow.com/workflow/app-development/forrester-leader-low-code-platforms.html",
+          "https://www.servicenow.com/community/developer-blog/solution-generating-backlog-in-servicenow-using-ai/ba-p/3551617"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -623,14 +618,13 @@
       {
         "category": "Agentic Capabilities",
         "score": 5,
-        "rationale": "ServiceNow is best-in-class on agentic capabilities based on direct-match analyst recognition and substantial first-party evidence of AI-agent lifecycle management. Gartner-ranked leadership for building and managing AI agents satisfies the rubric’s 5-score requirement for a non-UiPath vendor because it directly matches the topic.",
-        "reasoning": "The strongest evidence is direct-match analyst recognition: ServiceNow’s AI Agents page says Gartner ranked ServiceNow #1 for the “Building and Managing AI Agents” use case in 2025 Critical Capabilities for Enterprise Low-Code Applications. That is reinforced by 2025–2026 product evidence showing ServiceNow can build, onboard, manage, and govern thousands of AI agents across workflows. The release notes also reference a centralized AI Admin Center as a control hub for agentic capabilities, which strengthens governance and lifecycle depth. Because the analyst category directly matches the topic rather than merely touching adjacent conversational AI, the score qualifies for 5 under the stated rules.",
-        "evidence": "ServiceNow states Gartner ranked it #1 for the “Building and Managing AI Agents” use case in 2025 Critical Capabilities for Enterprise Low-Code Applications. A March 2025 ServiceNow platform release said it added capabilities to build, onboard, and manage the entire AI agent lifecycle across CRM, HR, IT, and more. ServiceNow release notes describe AI Admin Center as a single control hub bringing together AI capabilities and configuration functions.",
+        "rationale": "ServiceNow demonstrates best-in-class agentic capability with dedicated AI Agents, agent studio experiences, governance via AI Control Tower, and direct-match analyst validation for building and managing AI agents. That combination satisfies the strict non-UiPath bar for a 5.",
+        "reasoning": "The evidence is both product-deep and analyst-specific. ServiceNow's AI Agents page, 2025-2026 community materials, and November 2026 press release show active investment in agentic execution, agentic monitoring, and packaged use cases. Crucially, the searches surfaced Gartner Critical Capabilities recognition where ServiceNow ranked #1 for the 'Building and Managing AI Agents' use case, which is a direct match to this topic rather than a merely adjacent conversational AI category. IDC materials also surfaced the dedicated 2026 Agentic AI Platforms report, strengthening the market context; with direct-match Gartner evidence already in hand, 5 is justified.",
+        "evidence": "ServiceNow's AI Agents page shows AI Agent Studio and cites Gartner 2025 Critical Capabilities for low-code in the context of building and managing AI agents. ServiceNow's analyst page says it ranked #1 for the Building and Managing AI Agents use case in Gartner's 2025 Critical Capabilities for Enterprise Low-Code Applications. A November 2026 press release says ServiceNow brought agentic monitoring to every control in the enterprise at machine speed. A June 2025/2026 HR community post says ServiceNow released multiple agentic AI capabilities, including March 2026 updates.",
         "sources": [
           "https://www.servicenow.com/products/ai-agents.html",
-          "https://newsroom.servicenow.com/press-releases/details/2025/ServiceNows-latest-platform-release-adds-to-thousands-of-AI-agents-across-CRM-HR-IT-and-more-for-faster-smarter-workflows-and-maximum-business-impact-03-12-2025-traffic/default.aspx",
-          "https://www.servicenow.com/docs/r/release-notes/now-assist-rn-landing.html",
-          "https://www.servicenow.com/workflow/app-development/enterprise-low-code-leader-6-years.html"
+          "https://www.servicenow.com/lpayr/gartner-critical-capabilities-enterprise-low-code-app-platforms.html",
+          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-Brings-Agentic-Monitoring-to-Every-Control-in-the-Enterprise-at-Machine-Speed/default.aspx"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -640,15 +634,13 @@
       {
         "category": "BPM & Orchestration",
         "score": 5,
-        "rationale": "ServiceNow is best-in-class in BPM and orchestration because it has direct-match leadership evidence in both IDC Business Automation Platforms and Forrester Digital Process Automation, alongside broad workflow and process automation product depth. This exceeds simple workflow support and meets the rubric for a 5.",
-        "reasoning": "The decisive evidence is direct analyst alignment to the topic. ServiceNow’s Q2 2025 results announcement says it was recognized as a Leader in the IDC MarketScape: Worldwide Business Automation Platforms 2025 Vendor Assessment, which directly maps to BPM & Orchestration per the topic reference. In parallel, Forrester’s 2025 DPA coverage surfaced ServiceNow among Leaders in Digital Process Automation, and ServiceNow’s own workflow/BPM pages show broad cross-functional automation depth on the Now Platform. With both direct-match analyst evidence and extensive platform capability, the strongest score is 5.",
-        "evidence": "ServiceNow disclosed that it was recognized as a Leader in the IDC MarketScape: Worldwide Business Automation Platforms 2025 Vendor Assessment. A 2025 industry report summary states Forrester named ServiceNow a Leader in Digital Process Automation Software, Q3 2025. ServiceNow’s BPM and workflow automation pages describe digital workflows, task tracking, notifications, and cross-department business process automation.",
+        "rationale": "ServiceNow is best-in-class for BPM and orchestration based on direct-match analyst leadership in Gartner BOAT and Forrester Digital Process Automation, reinforced by workflow-automation product breadth. This is exactly the kind of topic where the analyst-leadership rule applies strongly.",
+        "reasoning": "This topic has a real analyst-category mapping, and the required separate searches surfaced direct evidence across firms. ServiceNow states Gartner named it a Leader in the Magic Quadrant for Business Orchestration and Automation Technologies, and results also surfaced ServiceNow as a Leader in Forrester's Digital Process Automation evaluation. Product evidence from BPM and workflow pages shows task tracking, human-centric BPM, and enterprise workflow orchestration depth beyond simple ticketing. Since the analyst categories directly match BPM & Orchestration for a non-UiPath vendor, 5 is required absent contradicting evidence, and none appeared.",
+        "evidence": "ServiceNow said Gartner named it a Leader in the Magic Quadrant for Business Orchestration and Automation Technologies in 2025, with 2026 analyst-report hub language indicating it was a Leader again. A Forrester-related result states ServiceNow was named a Leader in The Forrester Wave: Digital Process Automation Software. ServiceNow's BPM page describes human-centric BPM with user-friendly interfaces, real-time notifications, and task tracking capabilities. ServiceNow's workflow automation page says the platform can design workflows, automate decisions, and coordinate complex work.",
         "sources": [
-          "https://newsroom.servicenow.com/press-releases/details/2025/ServiceNow-Reports-Second-Quarter-2025-Financial-Results/default.aspx",
-          "https://automationtoday.net/news/forrester-names-appian-ibm-pegasystems-salesforce-and-servicenow-as-dpa-leaders/",
-          "https://www.servicenow.com/platform/what-is-business-process-management.html",
-          "https://www.servicenow.com/platform/workflow-automation.html",
-          "https://www.servicenow.com/company/analyst-reports.html"
+          "https://www.servicenow.com/workflow/ai/gartner-business-orchestration-automation.html",
+          "https://newsroom.servicenow.com/press-releases/details/2024/ServiceNow-named-a-Leader-in-Task-Centric-Automation-Software-by-independent-research-firm-12-10-2024-traffic/default.aspx",
+          "https://www.servicenow.com/platform/what-is-business-process-management.html"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -658,14 +650,13 @@
       {
         "category": "Testing & Evaluation (Functional + Performance)",
         "score": 2,
-        "rationale": "ServiceNow appears to have only emerging, indirect capability on testing and evaluation for this topic. The evidence shows internal AI evaluation and prompt-performance tooling, but no direct-match software-testing product or analyst recognition in AI-augmented testing surfaced.",
-        "reasoning": "The research did surface prompt performance evaluation and internal AI evaluation harnesses for accuracy, regression, and hallucination checks, which indicates ServiceNow is not absent from evaluation practices. However, those signals are internal/platform-adjacent and not equivalent to a dedicated functional-plus-performance software testing suite with market recognition. Direct-match analyst searches for AI-Augmented Software Testing Tools and IDC Cloud Testing did not surface ServiceNow as a leader or meaningful presence, while the category results strongly surfaced specialist testing vendors. That makes 2 the right score: an emerging, narrow capability footprint rather than a mature testing platform.",
-        "evidence": "ServiceNow community content references custom skills and prompt performance testing through the Now Assist Skill Kit. A 2026 ServiceNow engineering role mentions evaluation harnesses for accuracy, regression, and hallucination checks for AI features. Analyst-category searches for AI-Augmented Software Testing Tools surfaced specialist vendors rather than ServiceNow.",
+        "rationale": "ServiceNow has some native functional/UI test capability, but the evidence does not show a broad, leader-class testing platform covering functional and performance testing comparable to dedicated testing suites. The capability appears emerging to basic rather than enterprise-leading.",
+        "reasoning": "The strongest first-party evidence is that ServiceNow's Zurich release notes say UI testing extends existing functional test capability to cover browser testing. That is real functionality, but it is much narrower than a full software testing platform with clear evidence of performance testing, deep AI-augmented test authoring, and direct analyst recognition in the testing category. The analyst-category searches surfaced leaders like Tricentis and OpenText instead of ServiceNow, and no direct-match Gartner/IDC/Forrester testing leadership for ServiceNow was found. Because there is credible capability rather than complete absence, 2 is more accurate than 1.",
+        "evidence": "ServiceNow Zurich release notes state that UI testing extends existing functional test capability to cover browser testing. A ServiceNow page on test automation says test automation increases test coverage and supports continuous testing in Agile and DevOps workflows. The required Gartner and IDC testing-category searches surfaced other vendors as leaders, not ServiceNow, indicating weak direct analyst standing in this topic.",
         "sources": [
-          "https://www.servicenow.com/community/servicenow-otto-articles/now-assist-skill-kit-nask-faq/ta-p/3007953",
-          "https://careers.servicenow.com/jobs/744000144386100/software-engineer/",
-          "https://www.tricentis.com/news/tricentis-named-a-leader-2025-gartner-magic-quadrant-ai-augmented-software-testing-tools",
-          "https://www.gartner.com/reviews/market/enterprise-low-code-application-platform"
+          "https://www.servicenow.com/docs/r/zurich/release-notes/rn-summary-new-features.html",
+          "https://www.servicenow.com/au/platform/workflow-data-fabric/what-is-test-automation.html",
+          "https://www.gartner.com/reviews/market/ai-augmented-software-testing-tools"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -675,14 +666,13 @@
       {
         "category": "Monitoring & Observability",
         "score": 4,
-        "rationale": "ServiceNow has strong observability maturity, with a dedicated Service Observability product and external analyst recognition as a Visionary in APM/observability. The evidence supports enterprise-grade capability, though not direct current-category leadership in Gartner Observability Platforms.",
-        "reasoning": "ServiceNow has a specific Service Observability offering focused on integrating observability into alerting and incident workflows, which is much stronger than generic monitoring claims. Its ITOM and observability-related content also points to AI-driven operations and cross-team operational response. Crucially, ServiceNow has public analyst evidence showing it was named a Visionary in the 2023 Gartner Magic Quadrant for APM and Observability, which is close and supportive but not the same as being a current direct-match leader in the newer Observability Platforms MQ. Under the scoring rules, that adjacent analyst signal plus solid product evidence supports a strong 4, not 5.",
-        "evidence": "ServiceNow offers a dedicated Service Observability product to integrate observability into alerting and incident workflows. ServiceNow’s ITOM page says it was named a leader in the IDC MarketScape worldwide AIOps 2026. ServiceNow has public material stating it was named a Visionary in the 2023 Gartner Magic Quadrant for Application Performance Monitoring and Observability.",
+        "rationale": "ServiceNow has strong observability maturity through Service Observability, Control Tower observability features, and analyst recognition in adjacent AIOps/IT operations contexts. However, I did not find a direct-match Observability Platforms leadership result needed for a 5.",
+        "reasoning": "Recent product evidence is substantial: ServiceNow markets a dedicated Service Observability product, release notes mention network metrics dashboards, and Control Tower claims unified AI discovery and observability. The analyst searches also surfaced ServiceNow as a Leader in IDC's Worldwide AIOps 2026 assessment, which is powerful but adjacent rather than a direct match to Gartner/IDC/Forrester observability-platform leadership. Under the non-UiPath 5-score rule, adjacent leadership supports a strong 4 rather than a 5. This score reflects broad enterprise observability capabilities with a direct-match analyst gap at the top end.",
+        "evidence": "ServiceNow's observability product page says it integrates observability capabilities into existing workflows for alerting and incident response. Service Observability release notes say the product can now display metrics from network performance monitoring systems. Super Intelligence Control Tower is described as unifying AI discovery and observability. ServiceNow is named a Leader in the IDC MarketScape: Worldwide AIOps 2026, an adjacent but not direct observability category.",
         "sources": [
           "https://www.servicenow.com/products/observability.html",
-          "https://www.servicenow.com/products/it-operations-management.html",
-          "https://www.servicenow.com/lpayr/gartner-mq-apm-observability.html",
-          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-named-a-Leader-in-the-2026-IDC-MarketScape-for-worldwide-AIOps/default.aspx"
+          "https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-service-observability.html?contentId=zAIQgSTadXh35dGqEGdNUg",
+          "https://www.servicenow.com/standard/resource-center/analyst-report/ar-servicenow-idc-marketscape-ww-aiops-2026.html"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -692,14 +682,13 @@
       {
         "category": "Traceability & Governance",
         "score": 4,
-        "rationale": "ServiceNow is strong in traceability and governance, with AI Control Tower, identity governance, and governance tasking across platform changes and architecture. The evidence points to broad governance instrumentation, but this no-MQ topic still fits better at 4 than 5.",
-        "reasoning": "The May 2026 AI Control Tower expansion is highly relevant because it explicitly centers on discovering, observing, governing, securing, and measuring AI across systems. Supporting evidence also surfaced for identity and access governance patterns and for ensuring traceability between platform changes and approved governance actions. Enterprise Architecture Workspace material further suggests governance over technology landscapes and future-state planning, which broadens the scope beyond narrow compliance checklists. These are strong governance and traceability signals, but without a dedicated analyst anchor for the topic, the most defensible score is 4.",
-        "evidence": "ServiceNow expanded AI Control Tower in 2026 to discover, observe, govern, secure, and measure AI across enterprise systems. A ServiceNow Store listing for SkyControl says it includes governance tasks and schedules and ensures traceability between platform changes and approved governance tasks. ServiceNow community architecture content discusses identity and access management and governance capabilities.",
+        "rationale": "ServiceNow is strong in traceability and governance through AI Control Tower, governance workflows, and risk/compliance products that emphasize governed AI and enterprise control planes. The evidence supports a mature governance story, but this no-MQ topic defaults to a ceiling of 4 absent extraordinary proof.",
+        "reasoning": "The most relevant 2026 evidence centers on Super Intelligence Control Tower and AI Control Tower, both framed around discovery, governance, risk, and control of AI assets across environments. Additional governance-linked evidence appears in integrations like Oracle Access Governance and platform community materials describing Control Tower as the ServiceNow control plane. This is clearly more than a generic claim, because the snippets specify governance, discovery, and enterprise control mechanisms. Still, without an analyst category for this topic and without uniquely undisputed evidence that would break the no-MQ ceiling, 4 is the right maturity assessment.",
+        "evidence": "ServiceNow's Super Intelligence Control Tower page says many vendors focus on one area while its platform unifies governance and related capabilities. A May 2026 press release says ServiceNow expanded AI Control Tower to discover, observe, govern, secure, and measure AI deployed across any system in the enterprise. A September 2026 community update says Control Tower is the ServiceNow control plane for discovering and governing AI. Store results include Oracle Access Governance integration for identity governance and administration capabilities.",
         "sources": [
-          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-expands-AI-Control-Tower-to-discover-observe-govern-secure-and-measure-AI-deployed-across-any-system-in-the-enterprise/default.aspx",
-          "https://store.servicenow.com/store/app/18dd1d7a4739721882f632c4f16d43b4",
-          "https://www.servicenow.com/community/architect-articles/identity-amp-access-management-on-with-servicenow/ta-p/2850542",
-          "https://www.servicenow.com/community/enterprise-architecture-blog/zurich-enterprise-architecture-workspace-monitor-and-use-ai/ba-p/3332510"
+          "https://www.servicenow.com/products/super-intelligence-control-tower.html",
+          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-expands-AI-Control-Tower-to-discover-observe-govern-secure-and-measure-AI-deployed-across-any-system-in-the-enterprise/",
+          "https://www.servicenow.com/community/si-control-tower-articles/what-s-new-in-super-intelligence-control-tower-for-august-amp/ta-p/3597749"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -708,32 +697,30 @@
       },
       {
         "category": "Process Intelligence",
-        "score": 4,
-        "rationale": "ServiceNow has strong process intelligence maturity through a dedicated Process Mining product, task-mining expansion via UltimateSuite, and analyst visibility in Gartner’s process-intelligence market. The evidence is substantial, but direct leadership proof in a matching analyst report did not surface, so 4 is more appropriate than 5.",
-        "reasoning": "ServiceNow clearly has a real product here: its Process Mining materials describe using enterprise event logs to reveal bottlenecks, variations, and inefficiencies, and its docs reference automated business process flows from process-mining analysis. The 2023 UltimateSuite acquisition strengthens the task-mining side and shows strategic investment in expanding the process-intelligence stack. Gartner market and product-review results also confirm ServiceNow’s presence in the process-intelligence space, but the search results did not establish direct leader status in a matching Gartner/IDC/Forrester category. That combination points to a strong 4 rather than a market-leading 5.",
-        "evidence": "ServiceNow offers a dedicated Process Mining product that uses enterprise event-log data to show how processes actually run and reveal bottlenecks and variations. ServiceNow said its acquisition of UltimateSuite would enhance process mining and intelligent automation on the Now Platform. Gartner has both a process-intelligence market listing and a ServiceNow Process Mining product review page, confirming recognizable market presence.",
+        "score": 3,
+        "rationale": "ServiceNow has credible process-mining capability, but the evidence did not surface direct analyst leadership in process intelligence platforms. That places it in the adequate range rather than the upper tiers.",
+        "reasoning": "ServiceNow clearly has a real product here: Gartner Peer Insights and Gartner market results explicitly refer to ServiceNow Process Mining as software for analyzing and visualizing business processes using digital-system data. However, the analyst-category searches did not surface ServiceNow as a Leader in the direct process intelligence/process mining reports, while competitor-oriented sources pointed to other leaders. That means the evidence supports capability presence but not top-tier market standing. Because the product is established rather than merely speculative, 3 is more appropriate than 2.",
+        "evidence": "Gartner Peer Insights lists ServiceNow Process Mining as a product. Gartner market text says ServiceNow Process Mining is designed to analyze and visualize business processes using data from digital systems. ServiceNow's HR analyst page references process mining alongside workflows and AI agents, indicating process-mining participation within the broader platform.",
         "sources": [
-          "https://www.servicenow.com/products/process-mining.html",
-          "https://www.servicenow.com/docs/r/now-intelligence/process-mining/process-mining.html",
-          "https://newsroom.servicenow.com/press-releases/details/2023/ServiceNow-to-acquire-task-mining-company-UltimateSuite-to-enhance-process-mining-and-intelligent-automation-on-the-Now-Platform-12-18-2023-traffic/default.aspx",
           "https://www.gartner.com/reviews/product/servicenow-process-mining",
-          "https://www.gartner.com/reviews/market/process-intelligence-platforms"
+          "https://www.gartner.com/reviews/market/process-intelligence-platforms",
+          "https://www.servicenow.com/workflow/hr/idc-leader-employee-experiences.html"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Licensing & TCO",
         "score": 3,
-        "rationale": "ServiceNow’s licensing appears mature but relatively complex, with multiple license families, edition tiers, and feature-packaging changes in 2026. The evidence suggests adequate transparency for existing customers, but not unusually simple or low-TCO packaging.",
-        "reasoning": "The 2026 ServiceNow community articles provide concrete detail on AI-native licensing changes and ITSM tiering across Foundation, Advanced, and Prime, which shows the model is structured and documented. At the same time, the need for practical guides to explain licensing changes suggests real complexity in packaging and cost governance. The evidence therefore supports an adequate 3 rather than a strong 4: buyers can understand the model, but it is not especially lightweight or straightforward from a TCO perspective. This topic has no analyst-MQ anchor, so the ceiling is governed by the specifics of pricing clarity and packaging, not vendor scale.",
-        "evidence": "A June 2026 ServiceNow guide says the company shifted to AI-native licensing and frames the change as something admins and platform owners must manage operationally. A May 2026 ServiceNow article details ITSM licensing across Foundation, Advanced, and Prime editions and names included capabilities. Search results repeatedly describe ServiceNow pricing as role-based, subscription-based, and organized into multiple license families.",
+        "rationale": "ServiceNow shows real TCO-related capabilities and licensing signals, but pricing transparency in the surfaced evidence is limited and somewhat fragmented. That supports an adequate rather than strong maturity score for Licensing & TCO.",
+        "reasoning": "The evidence here is mixed: ServiceNow documents Asset Total Cost of Ownership functionality, and store listings expose licensing requirements for TCO-related apps, while community discussion points to licensing changes around Now Assist agents. That indicates ServiceNow can model and track TCO operationally, but the public evidence does not show unusually transparent, simple packaging or strong comparative cost clarity. Because this topic has no analyst MQ and is judged on packaging and pricing specifics, the absence of clearer pricing detail limits the score. The result is a balanced 3 reflecting genuine functionality but incomplete transparency in the evidence surfaced.",
+        "evidence": "ServiceNow documentation says Asset Total Cost of Ownership helps asset managers account for initial capital and operational costs across the lifecycle. A community post discusses licensing cost for Now Assist agents and references ServiceNow licensing changes in 2026. Store listings for TCO-related applications show explicit licensing requirements and platform license dependencies.",
         "sources": [
-          "https://www.servicenow.com/community/upgrades-and-patching-forum/servicenow-ai-native-licensing-in-2026-a-practical-guide-to/td-p/3565858",
-          "https://www.servicenow.com/community/itsm-articles/itsm-licensing-in-april-2026-foundation-advanced-and-prime-in/ta-p/3544380",
-          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-moves-beyond-the-sidecar-AI-era-giving-customers-a-complete-AI-native-experience-across-all-products-and-packages/default.aspx"
+          "https://www.servicenow.com/docs/r/it-asset-management/hardware-asset-management/asset-mgmt-tco.html",
+          "https://www.servicenow.com/community/servicenow-ai-platform-forum/licensing-cost-for-customers-for-utilization-of-now-assist/m-p/3457002",
+          "https://store.servicenow.com/store/app/c5dd67a61b646a50a85b16db234bcbc6"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -743,13 +730,13 @@
       {
         "category": "Industry applicability / business domain applicability",
         "score": 4,
-        "rationale": "ServiceNow has strong industry applicability, with dedicated industry-solution packaging and broad customer-story coverage across sectors. The breadth is clearly enterprise-ready, though the evidence also hints that some industries still have shallower solution messaging than others.",
-        "reasoning": "ServiceNow’s industries hub shows explicit industry-solution packaging rather than generic horizontal positioning, which is a good indicator of domain maturity. Its customer-stories page adds proof that the platform is applied across multiple industries in real deployments. At the same time, 2026 job postings for industry marketing note that several industries still have limited solution-level messaging, suggesting some unevenness in vertical depth. Because this topic has no analyst MQ and the evidence is strong but not indisputably category-defining across every vertical, 4 is the right score.",
-        "evidence": "ServiceNow has a dedicated industries page positioning industry solutions built with AI. ServiceNow’s customer stories page organizes references by industry, including sectors such as automotive and other verticals. A 2026 ServiceNow industry-marketing role notes that several industries have limited solution-level messaging today, implying breadth is real but not perfectly uniform.",
+        "rationale": "ServiceNow demonstrates broad industry applicability through domain-specific workflows, industry vertical engineering, and solutions spanning IT, risk, financial services, and OT-linked use cases. The breadth is strong enough for a 4, though this no-MQ topic does not have the sort of undisputed evidence needed for a 5.",
+        "reasoning": "The results show ServiceNow applying the platform across multiple business domains: financial services operations, integrated risk management, industrial/OT visibility via Cisco Cyber Vision, and internal references to industry vertical engineering. This suggests a platform that is not limited to ITSM but has repeatable applicability across business functions and industries. The evidence is recent and first-party, which strengthens confidence. Still, because this topic lacks an analyst category and the search results are more illustrative than exhaustive, 4 is a sound upper-tier score.",
+        "evidence": "A ServiceNow Store connector for Cisco Cyber Vision says it can map devices to production processes, run industrial workflows from the Now Platform, and unify IT/OT visibility. A 2026 financial services article says ServiceNow can orchestrate complex financial workflows across front, middle, and back office personas with AI-driven assistance. ServiceNow's IRM page positions the platform for risk-informed decisions and business-goal trust across organizations. A 2026 careers result references an Industry Vertical Engineering team at ServiceNow.",
         "sources": [
-          "https://www.servicenow.com/industries.html",
-          "https://www.servicenow.com/customers.html",
-          "https://careers.servicenow.com/jobs/744000135542804/director-industry-marketing-defense/"
+          "https://store.servicenow.com/store/app/8f1f6b6e1b646a50a85b16db234bcb6d",
+          "https://www.servicenow.com/community/fso-articles/what-is-financial-services-operations-fso/ta-p/3501765",
+          "https://www.servicenow.com/products/integrated-risk-management.html"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -759,30 +746,29 @@
       {
         "category": "Long-term value",
         "score": 4,
-        "rationale": "ServiceNow shows strong long-term value through sustained roadmap investment, analyst visibility, and platform expansion into AI, automation, and industry workflows. The evidence supports durability and continued strategic investment, but this no-MQ topic still falls short of the extraordinary proof needed for 5.",
-        "reasoning": "The 2026 AI-native platform announcement and the continuous stream of platform, AI, and architecture updates show active roadmap investment rather than maintenance-only evolution. Community and enterprise-architecture content also suggest ServiceNow is reducing documentation overhead and continuously expanding workflow and AI capabilities, which supports long-run customer value. The company’s analyst-reports hub indicates ongoing visibility across multiple software categories, reinforcing market durability. This is a strong long-term-value profile, but the evidence remains directional and portfolio-based rather than an undisputed best-in-class proof on this exact no-MQ topic.",
-        "evidence": "ServiceNow’s April 2026 announcement says AI, data, security, and governance are now embedded across all ServiceNow offerings. A January 2026 ServiceNow article frames continuous value assessment as essential to long-term trust in AI. A May 2026 enterprise-architecture update highlights features meant to reduce the burden of producing and maintaining architecture documentation.",
+        "rationale": "ServiceNow presents a strong long-term value story through customer success investment, measurable value claims, and continued roadmap expansion into AI-native workflows. The evidence is persuasive, but this topic has no analyst category and the surfaced proof is not sufficiently undisputed for a 5.",
+        "reasoning": "The 2026 Enterprise AI Maturity Index white paper includes concrete customer-outcome style metrics such as accelerated time to value and reduced costs, while customer-success roles explicitly emphasize predictable, long-term results and partnership. Combined with ongoing platform expansion into agentic AI, self-hosting, and governance, this suggests durable investment and ecosystem continuity rather than a short-lived product push. The weakness is that much of the value framing is first-party and not independently benchmarked in the search results. Under the no-MQ rule, that supports a strong 4 rather than a maximal score.",
+        "evidence": "ServiceNow's 2026 Enterprise AI Maturity Index white paper cites 87% accelerated time to value and 84% reduced costs in the context surfaced by search. A 2026 customer success executive role says the position is crucial to driving long-term value by accelerating customers' journey to success and ensuring predictable outcomes. A 2026 principal customer success executive role says customers should realize the full value of their ServiceNow investment and view ServiceNow as a long-term digital transformation partner.",
         "sources": [
-          "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-moves-beyond-the-sidecar-AI-era-giving-customers-a-complete-AI-native-experience-across-all-products-and-packages/default.aspx",
-          "https://www.servicenow.com/community/ceg-ai-coe-articles/generative-ai-on-servicenow-why-value-is-a-continuous/ta-p/3474821",
-          "https://www.servicenow.com/community/enterprise-architecture-blog/what-s-new-in-enterprise-architecture-australia-and-q1-2026/ba-p/3536934",
-          "https://www.servicenow.com/company/analyst-reports.html"
+          "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/white-paper/wp-enterprise-ai-maturity-index-2026.pdf",
+          "https://careers.servicenow.com/jobs/744000126022149/customer-success-executive-german-speaking/",
+          "https://careers.servicenow.com/jobs/744000158123737/principal-customer-success-executive-manufacturing-vertical/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Business adaptability / Agility",
         "score": 4,
-        "rationale": "ServiceNow is strong on business adaptability and agility, with low-code workflow capabilities, AI-enabled change acceleration, and broad automation across business functions. The evidence supports enterprise configurability and change velocity, but not an exceptional 5 on this no-MQ topic.",
-        "reasoning": "ServiceNow’s workflow and low-code evidence, including Forrester low-code leadership material, shows the platform can support rapid process change rather than just static IT workflows. External coverage from Knowledge 2026 also explicitly ties ServiceNow to enterprise demands for speed and agility, which matches the topic well. Product breadth across AI, automation, and departmental workflows reinforces adaptability because customers can reconfigure multiple domains on one platform. Still, since this topic has no dedicated analyst MQ and the evidence is strong but not singularly category-defining, 4 is the disciplined score.",
-        "evidence": "ServiceNow has public Forrester-leader material for low-code platforms, with the report noting mature capabilities in both process automation and integration. Coverage of ServiceNow Knowledge 2026 says organizations are seeking speed and agility and highlights ServiceNow automation capabilities across business needs. ServiceNow’s workflow automation materials describe automating business processes as digital workflows across the enterprise.",
+        "rationale": "ServiceNow is strong on business adaptability and agility because its low-code workflow platform, automation tools, and AI-native development experience support rapid change. The evidence points to enterprise-ready configurability, but this no-MQ topic still fits a 4 rather than a 5.",
+        "reasoning": "The platform evidence is direct: ServiceNow's low-code materials position it as an alternative to slower traditional app development, and its workflow-automation page highlights designing workflows, automating decisions, coordinating complex work, and embedding AI with low-code tools. Analyst backing in low-code platforms also indirectly strengthens the adaptability story, even though this topic itself has no dedicated MQ and should not be scored purely on that basis. The product appears well suited to quick iteration across enterprise processes, not just isolated app building. Because the topic has no analyst anchor and the evidence does not prove undisputed category-defining superiority in agility itself, 4 is appropriate.",
+        "evidence": "ServiceNow's low-code page says traditional app-development processes may no longer be effective and promotes building software solutions with low-code approaches. ServiceNow's workflow automation page says users can design workflows, automate decisions, coordinate complex work, and embed AI into business processes with low-code tools built for enterprise scale. A 2026 release summary says agent instructions can reference credentials securely at execution time, indicating ongoing platform adaptability for AI-driven workflows.",
         "sources": [
-          "https://www.servicenow.com/workflow/app-development/forrester-leader-low-code-platforms.html",
-          "https://biztechmagazine.com/article/2026/05/servicenow-knowledge-2026-enterprises-look-fast-track-automation",
-          "https://www.servicenow.com/platform/workflow-automation.html"
+          "https://www.servicenow.com/workflows/creator-workflows/what-is-low-code.html",
+          "https://www.servicenow.com/platform/workflow-automation.html",
+          "https://www.servicenow.com/docs/r/release-notes/rn-summary-new-features.html"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
