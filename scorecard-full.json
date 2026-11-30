@@ -1516,13 +1516,14 @@
       {
         "category": "Security & Compliance",
         "score": 4,
-        "rationale": "OpenAI shows strong enterprise security and compliance maturity with dedicated business privacy controls, enterprise privacy commitments, and 2026 healthcare/HIPAA-oriented packaging. The evidence supports a strong enterprise-grade posture, but this topic has no direct analyst MQ anchor and the public evidence is mostly first-party trust material rather than independent validation.",
-        "reasoning": "Recent OpenAI first-party materials point to a mature enterprise security program: the business data page describes controls to ensure only authorized personnel have access, while the security and privacy page foregrounds compliance and accreditation. A January 2026 enterprise privacy page adds that ChatGPT for Healthcare is designed to support HIPAA compliance, which is a meaningful vertical compliance signal. Release notes also surface security features such as Active sessions for enterprise workspaces, indicating continuing operational hardening rather than static claims. Because Security & Compliance has no dedicated MQ and the evidence is mainly first-party rather than analyst-led, 4 is the right ceiling here rather than 5.",
-        "evidence": "OpenAI's business data privacy page says features help ensure that only authorized personnel have access to business data. OpenAI's January 2026 enterprise privacy page says ChatGPT for Healthcare is a secure workspace designed to support HIPAA compliance. ChatGPT Enterprise & Edu release notes say OpenAI is rolling out Active sessions as a new security feature and point to enterprise-grade security, compliance, and data privacy programs.",
+        "rationale": "OpenAI shows strong enterprise security and compliance maturity with dedicated business data, privacy, security, and compliance resources plus an enterprise compliance platform. It is strong rather than best-in-class because this topic has no single direct analyst MQ anchor and the public evidence is primarily first-party.",
+        "reasoning": "Recent first-party evidence is substantial: OpenAI's business data page says trust, security, and privacy are core and that customer organizational data remains confidential and owned by the customer. Its security and privacy page points users to a trust portal and product compliance status, and the Help Center describes a compliance platform for Enterprise and Edu customers with authenticated request logging for security and compliance. The January 2026 enterprise privacy page also says ChatGPT for Healthcare is designed to support HIPAA compliance, indicating vertical compliance packaging beyond generic claims. Under the no-MQ rule for this topic, that body of evidence supports a strong 4, but not a 5.",
+        "evidence": "OpenAI's business data page states that organizational data remains confidential, secure, and entirely owned by the customer. OpenAI's security and privacy page directs users to a trust portal and a product compliance page showing compliance status by product. OpenAI's Compliance Platform for Enterprise and Edu customers logs authenticated API requests for security and compliance purposes. OpenAI's January 2026 enterprise privacy page says ChatGPT for Healthcare is a secure workspace designed to support HIPAA compliance.",
         "sources": [
           "https://openai.com/business-data/",
-          "https://openai.com/enterprise-privacy/",
-          "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+          "https://openai.com/security-and-privacy/",
+          "https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers",
+          "https://openai.com/enterprise-privacy/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1532,13 +1533,13 @@
       {
         "category": "Deployment & Operations",
         "score": 3,
-        "rationale": "OpenAI has credible deployment and operations capabilities through its API, enterprise products, and increasingly deployment-oriented agent platform messaging, but the public evidence is thinner on enterprise operational controls than on model capability. That supports an adequate rather than strong score.",
-        "reasoning": "The March and April 2026 model launch pages emphasize deployment and operating agents across applications, showing OpenAI is moving from pure model access toward operationalized agent deployment. The July 2026 OpenAI Presence launch explicitly positions the offering as an enterprise AI agent platform to help organizations deploy trusted voice and chat agents. Still, the surfaced evidence is more go-to-market and product-announcement oriented than detailed architecture or admin-operability documentation about lifecycle management, environment promotion, rollback, or enterprise runbook depth. For a topic with no dedicated analyst category, that combination fits a 3: credible and usable, but with less documented operational depth than top enterprise platform vendors.",
-        "evidence": "The GPT-5.4 launch says new capabilities enable agents to operate computers and carry out complex workflows across applications. The July 2026 OpenAI Presence announcement calls it a proven enterprise AI agent platform that helps organizations deploy trusted voice and chat agents. The GPT-5.5 launch says OpenAI is deploying industry-leading safeguards for this level of cyber capability, indicating operational controls are part of deployment of advanced capabilities.",
+        "rationale": "OpenAI has credible enterprise deployment support and expanding operational enablement, but the public evidence is still more partner- and services-oriented than detailed platform-operations documentation. That supports an adequate maturity score rather than a clearly enterprise-leading one.",
+        "reasoning": "The May 2026 OpenAI announcement about launching the OpenAI Deployment Company shows explicit investment in helping businesses build around its technology and rethink operations and workflows. External partner announcements from IBM and Leidos indicate OpenAI is being deployed into enterprise and federal operational contexts, which is a meaningful enterprise signal. However, the search results did not surface equally concrete first-party operational detail on lifecycle management, admin controls, environment promotion, or deployment architecture depth for this topic. Given that limitation, OpenAI clears the bar for a 3 but the evidence base is not deep enough for a 4.",
+        "evidence": "OpenAI announced the OpenAI Deployment Company in May 2026 to help businesses build around intelligence. The announcement says field deployment engineers will work with business, technology, and frontline teams to rethink critical operations, processes, and workflows. IBM announced a strategic partnership with OpenAI in August 2026 to help enterprises deliver secure AI deployment across core operations. Leidos announced a January 2026 partnership with OpenAI to deploy AI in support of national priorities and operations.",
         "sources": [
-          "https://openai.com/index/introducing-gpt-5-4/",
-          "https://openai.com/index/introducing-openai-presence/",
-          "https://openai.com/index/introducing-gpt-5-5/"
+          "https://openai.com/index/openai-launches-the-deployment-company/",
+          "https://newsroom.ibm.com/2026-08-13-ibm-partners-with-openai-to-accelerate-secure-ai-deployment-for-enterprises-across-core-operations",
+          "https://investors.leidos.com/news-releases/news-release-details/leidos-openai-deploying-ai-transform-federal-operations/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -1548,28 +1549,14 @@
       {
         "category": "Scalability & Reliability",
         "score": 4,
-        "rationale": "OpenAI demonstrates strong scale and reliability engineering, including public evidence of infrastructure scaled to support hundreds of millions of users and dedicated resilience engineering. The maturity is strong, though this topic has no analyst MQ and the evidence does not establish an undisputed best-in-class benchmark for reliability governance specifically.",
-        "reasoning": "The January 2026 engineering post on scaling PostgreSQL to power 800 million ChatGPT users is unusually concrete evidence of large-scale production maturity, and it discusses performance issues from new feature launches affecting shared database CPU. A dedicated resilience engineering career posting further indicates OpenAI treats reliability as an explicit engineering discipline rather than an implicit byproduct of model hosting. Together those signals go well beyond basic elasticity marketing. However, the public evidence surfaced here is still partial on formal HA/DR architecture patterns, uptime commitments, or customer-facing reliability SLAs, so 4 is stronger than 3 but still more justified than 5.",
-        "evidence": "OpenAI published a January 2026 engineering post titled 'Scaling PostgreSQL to power 800 million ChatGPT users.' That post notes new feature launches can introduce inefficient queries that heavily consume PostgreSQL CPU and slow other requests, showing active reliability engineering at scale. OpenAI has a dedicated Resilience Engineering role focused on reliability, partnering with product and research teams.",
+        "rationale": "OpenAI demonstrates strong scale and reliability engineering, with public evidence of infrastructure serving hundreds of millions to over a billion ChatGPT users and performance improvements from architectural changes. The score stays at 4 because the evidence is excellent but this topic has no analyst category and the public record also includes some user-reported reliability friction.",
+        "reasoning": "OpenAI published 2026 engineering content on scaling PostgreSQL to power 800 million ChatGPT users and scaling online storage for over 1 billion ChatGPT users. The storage post specifically cites reliable multi-tenancy, global caching, and Azure Cosmos DB delivering 12x faster reads, which is unusually concrete operational evidence. That said, a community thread about production API reliability and another heavy-user reliability complaint suggest that scale does not eliminate operational pain points at the user edge. On balance, OpenAI looks strong and enterprise-proven here, but the no-MQ topic and mixed reliability signals keep it at 4 rather than 5.",
+        "evidence": "OpenAI said in January 2026 that it scaled PostgreSQL to power 800 million ChatGPT users while minimizing latency and improving performance. An October 2026 OpenAI engineering post said its Habitat storage architecture used reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12x faster reads for ChatGPT. A 2024 OpenAI community thread discusses making OpenAI API usage reliable for production, indicating practical reliability concerns still matter for enterprise users. A 2026 user report in the OpenAI community describes reliability problems affecting heavy, long-term users.",
         "sources": [
           "https://openai.com/index/scaling-postgresql/",
-          "https://openai.com/careers/software-engineer-resilience-engineering-san-francisco/"
-        ],
-        "evidenceType": "Paraphrase",
-        "confidence": "medium",
-        "notes": "",
-        "questions": ""
-      },
-      {
-        "category": "Connectivity & Integration",
-        "score": 3,
-        "rationale": "OpenAI offers credible connectivity through ChatGPT apps/connectors and ecosystem integrations, but the surfaced evidence still shows some notable gaps in breadth and enterprise completeness. That supports an adequate score rather than a strong one.",
-        "reasoning": "The OpenAI Help Center article on apps in ChatGPT states that apps remain the integrations that connect ChatGPT or Codex to external data and actions, which is direct evidence of a real integration framework. The January 2026 ChatGPT Health launch also references medical record integrations and Apple Health connectivity, showing OpenAI is enabling specific domain integrations rather than only generic APIs. At the same time, community results surfaced an unresolved 'last mile' GitHub connector gap and customer demand for other Git providers such as Bitbucket, suggesting connector breadth and maturity are still evolving. Given the absence of direct iPaaS/API-management analyst leadership evidence and the visible integration gaps, 3 is the most defensible score.",
-        "evidence": "OpenAI's Help Center says apps are the integrations that connect ChatGPT or Codex to external data and actions. The January 2026 ChatGPT Health launch says medical record integrations and some apps are available in the U.S. only, and Apple Health can be connected on iOS. A May 2026 OpenAI community thread describes ChatGPT's GitHub connector as having a 'last mile' gap, while another thread requests Bitbucket support for enterprises.",
-        "sources": [
-          "https://help.openai.com/en/articles/11487775-connectors-in-chatgpt",
-          "https://openai.com/index/introducing-chatgpt-health/",
-          "https://community.openai.com/t/feature-idea-direct-github-connection-from-chatgpt/1380428"
+          "https://openai.com/index/scaling-storage-one-billion-users-part-two/",
+          "https://community.openai.com/t/scaling-openai-api-for-production-use/885399",
+          "https://community.openai.com/t/a-warning-from-a-heavy-chatgpt-user-what-happens-when-ai-becomes-your-daily-workplace-but-the-app-can-no-longer-open/1405180"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1577,15 +1564,31 @@
         "questions": ""
       },
       {
-        "category": "Time-to-Value & User Experience",
+        "category": "Connectivity & Integration",
         "score": 3,
-        "rationale": "OpenAI's end-user experience is broadly strong and improving, but the evidence also shows product transition friction and gaps for power users, which tempers the maturity score. The result is an adequate-to-good UX maturity rather than clearly enterprise-best-in-class on this topic.",
-        "reasoning": "OpenAI's ChatGPT release notes show ongoing UX enhancements such as Computer History in the macOS app, where ChatGPT and Codex can reference selected activity from apps and websites. The November 2025 shopping research launch also frames when a simple response is quick versus when deeper research is needed, indicating product attention to workflow fit and user task design. However, surfaced community feedback around model replacement and trust from heavy users suggests real friction in consistency and migration for advanced users. Since this topic has no direct analyst anchor and the evidence is mixed between innovation and transition pain, 3 is more justified than 4.",
-        "evidence": "ChatGPT release notes say Computer History lets ChatGPT and Codex reference selected activity from apps and websites. OpenAI's shopping research announcement distinguishes simple quick answers from deeper research workflows, showing UX tailoring by task complexity. A May 2026 community thread from a power user argues OpenAI is breaking trust in model replacement and migration, indicating some UX continuity issues.",
+        "rationale": "OpenAI has credible integration momentum through protocols, SDK integrations, and app security foundations, but the evidence points to a growing ecosystem rather than a mature, broad integration platform. That makes it adequate rather than strong on absolute maturity.",
+        "reasoning": "The Agentic Commerce Protocol page shows OpenAI supporting an open standard for AI integrations in commerce scenarios, and the Temporal announcement says the OpenAI Agents SDK integration with Temporal's Python SDK reached general availability in March 2026. The app security whitepaper also mentions OAuth permissions and secure app foundations, which supports enterprise integration hygiene. Even so, the result set does not show the breadth typical of mature iPaaS or API-management leaders, nor did the searches surface direct Gartner/IDC/Forrester leadership in the relevant integration categories. OpenAI therefore looks usable and growing, but not yet deeply mature as an integration platform in its own right.",
+        "evidence": "OpenAI's Agentic Commerce Protocol is described as an open standard for AI integrations tied to instant checkout in ChatGPT. Temporal stated that integration between the OpenAI Agents SDK and Temporal's Python SDK became generally available on March 23, 2026. OpenAI's app security whitepaper says apps are designed with a secure foundation using OAuth permissions and encryption.",
+        "sources": [
+          "https://openai.com/index/buy-it-in-chatgpt/",
+          "https://temporal.io/blog/announcing-openai-agents-sdk-integration",
+          "https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf"
+        ],
+        "evidenceType": "Paraphrase",
+        "confidence": "medium",
+        "notes": "",
+        "questions": ""
+      },
+      {
+        "category": "Time-to-Value & User Experience",
+        "score": 4,
+        "rationale": "OpenAI shows strong UX velocity and broad usability through frequent ChatGPT product releases across web, desktop, iOS, and Android, plus an explicit product stance prioritizing user trust and experience. It stops short of 5 because the evidence does not show direct analyst leadership in a matching low-code UX category, and OpenAI is not primarily a low-code application platform.",
+        "reasoning": "The ChatGPT release notes demonstrate continuous UX iteration, including a new mobile experience and cross-platform editing capabilities. OpenAI's advertising/access principles explicitly say it prioritizes user trust and user experience over revenue, which matters because it signals product governance around adoption and retention rather than pure monetization. The Help Center article on ads repeats that same user-experience principle, reinforcing consistency. The offering is clearly easy to adopt and improving quickly, but because this topic maps more naturally to enterprise low-code platforms than to LLM products, OpenAI's evidence supports a strong 4 rather than a category-defining 5.",
+        "evidence": "OpenAI's ChatGPT release notes describe ongoing product updates across web, desktop, iOS, and Android, including a new mobile experience. The January 2026 OpenAI article on advertising and access says the company does not optimize for time spent and prioritizes user trust and user experience over revenue. The ChatGPT Help Center article on ads repeats that OpenAI prioritizes user trust and user experience over revenue.",
         "sources": [
           "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "https://openai.com/index/chatgpt-shopping-research/",
-          "https://community.openai.com/t/restore-5-1-in-chatgpt-replacement-is-not-migration-openai-is-breaking-power-user-trust/1381767"
+          "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
+          "https://help.openai.com/en/articles/20001047-ads-in-chatgpt"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1595,13 +1598,14 @@
       {
         "category": "Agentic Capabilities",
         "score": 4,
-        "rationale": "OpenAI has strong agentic capabilities, with 2026 evidence spanning agentic coding, computer use, agent deployment infrastructure, and commerce workflows. It stops at 4 because the research surfaced strong product evidence but not a direct-match Gartner/IDC/Forrester leadership designation for agentic orchestration.",
-        "reasoning": "The GPT-5.3-Codex launch explicitly states that its agentic capabilities go beyond software, and the GPT-5.4 launch adds native computer-use capability in Codex and the API. OpenAI further describes itself as building global infrastructure for agentic AI in the GPT-5.5 launch, while the 2025 commerce announcement references an Agentic Commerce Protocol for instant checkout in ChatGPT. These are substantial, current, first-party signals of real multi-step autonomous action, not just chatbot rhetoric. Under the scoring rules for non-UiPath vendors, though, a 5 would require direct-match analyst leadership in an agentic-platform category, which the search results did not surface, so 4 is the proper cap.",
-        "evidence": "The February 2026 GPT-5.3-Codex launch says its agentic capabilities go beyond software. The March 2026 GPT-5.4 launch says the model has native, state-of-the-art computer-use capabilities in Codex and the API. The April 2026 GPT-5.5 launch says OpenAI is building the global infrastructure for agentic AI.",
+        "rationale": "OpenAI is strong in agentic capabilities, with clear evidence of delegated long-horizon task execution, web browsing, code execution, agent infrastructure, and business-facing agent experiences. The score is capped at 4 because the surfaced evidence did not establish direct-match Gartner/IDC/Forrester leadership for agentic orchestration, which is required for a non-UiPath 5.",
+        "reasoning": "OpenAI's June 2026 article explicitly frames agentic AI as delegated, long-horizon work rather than one-off chat interactions. Additional 2026 materials say ChatGPT includes agentic capabilities such as web browsing and code execution, while the GPT-5.5 announcement says OpenAI is building global infrastructure for agentic AI. The Businesses in ChatGPT launch also signals productization of these capabilities for commercial use cases. This is substantial evidence of strong product maturity, but without direct-match analyst leadership in an AI-agent orchestration category, the strict non-UiPath rule caps the score at 4.",
+        "evidence": "OpenAI's June 2026 article says agentic AI changes the unit of knowledge work from single interactions to delegated, long-horizon tasks. A June 2026 OpenAI paper says ChatGPT includes agentic capabilities such as web browsing and code execution. The April 2026 GPT-5.5 announcement says OpenAI is building the global infrastructure for agentic AI. OpenAI launched Businesses in ChatGPT in November 2026, extending agentic capabilities into business use cases.",
         "sources": [
-          "https://openai.com/index/introducing-gpt-5-3-codex/",
-          "https://openai.com/index/introducing-gpt-5-4/",
-          "https://openai.com/index/introducing-gpt-5-5/"
+          "https://openai.com/index/how-agents-are-transforming-work/",
+          "https://cdn.openai.com/pdf/5d1e1489-21c0-43e4-9d42-f87efdbf0082/the-shift-to-agentic-ai-evidence-from-codex.pdf",
+          "https://openai.com/index/introducing-gpt-5-5/",
+          "https://openai.com/index/introducing-businesses-chatgpt/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1611,12 +1615,12 @@
       {
         "category": "BPM & Orchestration",
         "score": 2,
-        "rationale": "OpenAI has emerging orchestration-adjacent capabilities through its agents SDK ecosystem, but the evidence does not show a mature BPM or business orchestration platform of its own. This is a real but narrow capability set, so 2 fits better than either 1 or 3.",
-        "reasoning": "The strongest surfaced evidence is an ecosystem integration: Temporal announced production-ready integration between the OpenAI Agents SDK and Temporal's Python SDK, which implies OpenAI participates in orchestrated workflows rather than owning the orchestration layer. The search results did not surface first-party BPMN/process orchestration product evidence, nor any Gartner BOAT, IDC Business Automation Platforms, or Forrester DPA leadership tied directly to OpenAI. That absence matters because this topic is specifically about BPM and orchestration, not general agent capability. OpenAI therefore shows relevant building blocks but not a broad, enterprise BPM/orchestration platform, which is characteristic of a 2.",
-        "evidence": "Temporal said its integration with the OpenAI Agents SDK and Temporal's Python SDK was generally available as of March 23, 2026. Search results for BPM and orchestration surfaced third-party workflow platforms discussing agentic orchestration rather than an OpenAI-native BPM suite. The available evidence supports OpenAI as an orchestration component within partner platforms more than as a standalone BPM/orchestration platform.",
+        "rationale": "OpenAI has emerging orchestration-adjacent capability through its Agents SDK ecosystem, but the evidence does not show a mature BPM suite with native process modeling, human workflow, or direct analyst recognition in BOAT/DPA/Business Automation Platforms. This is meaningful but still basic relative to the enterprise BPM/orchestration rubric.",
+        "reasoning": "The strongest evidence is the Temporal integration, which reached general availability and helps make OpenAI agents production-ready within a durable execution environment. That is useful orchestration plumbing, but it is not the same as OpenAI itself offering a full business process management platform. The Gartner BOAT page surfaced as a category reference, yet the search results did not show OpenAI named as a Leader or even a participant in a directly matching analyst market. Because OpenAI contributes to orchestration patterns but lacks clear first-party BPM depth, 2 is the most accurate score.",
+        "evidence": "Temporal said the OpenAI Agents SDK integration with Temporal's Python SDK became generally available in March 2026. The result set surfaced Gartner's Business Orchestration and Automation Technologies market page, but not evidence of OpenAI leadership or direct participation as a BPM suite vendor. The available evidence centers on agent execution and integrations rather than first-party BPM capabilities such as process modeling or digital process automation suites.",
         "sources": [
           "https://temporal.io/blog/announcing-openai-agents-sdk-integration",
-          "https://temporal.io/"
+          "https://www.gartner.com/reviews/market/business-orchestration-and-automation-technologies"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -1625,14 +1629,15 @@
       },
       {
         "category": "Testing & Evaluation (Functional + Performance)",
-        "score": 3,
-        "rationale": "OpenAI has credible internal model evaluation and safety testing practices, including human red teaming and automated testing, but the evidence is about evaluating OpenAI models rather than providing a full enterprise testing platform for customer applications. That makes the capability adequate but not category-leading for this topic.",
-        "reasoning": "The GPT-5.6 page states OpenAI combined human red teaming with large-scale automated testing during the evaluation period, while the GPT-5.5 launch references evaluations for advanced biology and cybersecurity capabilities and robust testing with external experts. The GPT-5.3-Codex launch also references testing long-running agentic capabilities. These are meaningful signals of evaluation maturity inside OpenAI's own development lifecycle. However, the searches did not surface direct-match analyst leadership in AI-augmented software testing tools or cloud testing, nor evidence of a broad customer-facing testing suite comparable to dedicated functional/performance testing platforms, so 3 is the right level.",
-        "evidence": "The July 2026 GPT-5.6 page says OpenAI combined human red teaming with large-scale automated testing. The April 2026 GPT-5.5 launch says OpenAI used evaluations for advanced biology and cybersecurity capabilities and robust testing with external experts. The February 2026 GPT-5.3-Codex launch says OpenAI tested the model's web development and long-running agentic capabilities.",
+        "score": 4,
+        "rationale": "OpenAI has strong native evaluation capability for AI systems, including structured evals, external-expert testing, and public benchmarking work. It is not scored 5 because the surfaced evidence did not show direct-match leadership in AI-augmented software testing or cloud testing analyst categories, and the public proof is stronger for model evaluation than broad enterprise functional/performance testing.",
+        "reasoning": "OpenAI's API documentation defines evals as structured tests for measuring model performance and describes them as a way to ensure systems behave as expected. The GPT-5.5 announcement adds evidence of targeted evaluations for advanced biology and cybersecurity plus robust testing with external experts. OpenAI also publicly reported GPT-5.3-Codex performance on SWE-Bench Pro and published methodology criticism on SWE-bench Verified, suggesting sophistication in evaluation discipline. That is stronger than a basic offering, but the evidence is centered on AI/model testing rather than a full-spectrum enterprise test automation suite, so 4 is appropriate.",
+        "evidence": "OpenAI's evaluation best practices guide says evals are structured tests for measuring a model's performance. The GPT-5.5 announcement cites targeted evaluations for advanced biology and cybersecurity capabilities and robust testing with external experts. OpenAI said GPT-5.3-Codex achieved state-of-the-art performance on SWE-Bench Pro, a rigorous evaluation of real-world software engineering. OpenAI published a February 2026 critique of SWE-bench Verified, showing active investment in evaluation methodology quality.",
         "sources": [
-          "https://openai.com/index/gpt-5-6/",
+          "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
           "https://openai.com/index/introducing-gpt-5-5/",
-          "https://openai.com/index/introducing-gpt-5-3-codex/"
+          "https://openai.com/index/introducing-gpt-5-3-codex/",
+          "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1642,12 +1647,14 @@
       {
         "category": "Monitoring & Observability",
         "score": 3,
-        "rationale": "OpenAI has meaningful monitoring controls, especially around API data controls and abuse monitoring, but the surfaced evidence is thinner on a full-fledged native observability product for enterprise operators. The capability is credible, though not as deep as dedicated observability platforms.",
-        "reasoning": "The strongest first-party evidence comes from OpenAI's data controls documentation, which says abuse monitoring logs are generated by default for all API feature usage and retained for up to 30 days unless law requires otherwise. That is a concrete operational control relevant to monitoring. External press coverage also suggests competitors are raising the bar with more explicit observability features, implying the market expects richer native tooling than what surfaced here for OpenAI itself. Because the evidence demonstrates real monitoring but limited public depth on traces, dashboards, metrics correlation, and operator tooling, 3 is the best fit.",
-        "evidence": "OpenAI's data controls documentation says abuse monitoring logs are generated by default for all API feature usage. Those logs are retained for up to 30 days unless longer retention is required by law or permitted under another arrangement. A 2026 SiliconANGLE article on enterprise-grade controls references observability as an area where market expectations are rising.",
+        "rationale": "OpenAI has some observability and monitoring support around agents, logs, and safety monitoring, but much of the operational observability ecosystem around OpenAI appears to be supplied by partners and third-party tooling. That indicates adequate maturity, not deep platform-native observability leadership.",
+        "reasoning": "The OpenAI Frontier page says customers can govern and run agents in production with built-in monitoring and detailed logs that provide traceability and accountability. OpenAI's 'An Alien Mind' article references chain-of-thought monitoring, showing internal monitoring sophistication on frontier-safety issues. At the same time, result quality here leaned heavily on ecosystem tooling such as Splunk, Honeycomb, and Elastic building observability around OpenAI usage patterns, which suggests customers often rely on partners for day-two operations. Because native evidence exists but is not especially deep, 3 fits best.",
+        "evidence": "OpenAI Frontier says the platform includes built-in monitoring and detailed logs for running agents in production. OpenAI's 'An Alien Mind' article says the company understood the significance of chain-of-thought monitoring as it developed its systems. Splunk documents OpenAI-specific AI infrastructure monitoring workflows, and Elastic documents OpenAI rate-limit monitoring with an 80% throttling alert, showing an ecosystem need for third-party observability layers.",
         "sources": [
-          "https://developers.openai.com/api/docs/guides/your-data",
-          "https://siliconangle.com/2026/04/09/anthropic-openai-target-big-businesses-enterprise-grade-controls-lower-pricing/"
+          "https://openai.com/business/frontier/",
+          "https://openai.com/index/an-alien-mind/",
+          "https://help.splunk.com/en/splunk-observability-cloud/observability-for-ai/splunk-ai-infrastructure-monitoring/set-up-ai-infrastructure-monitoring/openai",
+          "https://www.elastic.co/observability-labs/blog/openai-rate-limit-monitoring"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "medium",
@@ -1657,13 +1664,13 @@
       {
         "category": "Traceability & Governance",
         "score": 4,
-        "rationale": "OpenAI shows strong forward momentum in governance and traceability, including data controls and a 2026 move to acquire Promptfoo to strengthen safety and governance workflows. The score stops at 4 because this topic lacks a standard analyst MQ and the public evidence, while strong, does not prove undisputed best-in-class governance depth across all enterprise needs.",
-        "reasoning": "OpenAI's March 2026 announcement to acquire Promptfoo is a notable governance signal because it explicitly says the combination will bring stronger security, safety, and governance capabilities. Separately, the OpenAI platform's data controls documentation provides a concrete traceability mechanism through default abuse-monitoring logs for API feature usage. Those signals together indicate OpenAI is investing in auditability and governance as productized platform concerns, not just policy statements. Still, the evidence is not yet as comprehensive on enterprise policy orchestration, lineage visualization, or multi-team governance workflows as the very top governance platforms would typically document, so 4 is appropriate.",
-        "evidence": "OpenAI announced in March 2026 that it would acquire Promptfoo to accelerate stronger security, safety, and governance capabilities. OpenAI's data controls documentation says abuse monitoring logs are generated for all API feature usage by default. OpenAI's business data page highlights controls for access to business data, supporting governance over enterprise usage.",
+        "rationale": "OpenAI shows strong governance and traceability maturity through production logging, accountability messaging, enterprise governance language, and an acquisition aimed at agentic security testing and evaluation. It remains a 4 because this topic lacks a dedicated analyst anchor and the public evidence, while good, is still concentrated in OpenAI's own framing.",
+        "reasoning": "The OpenAI Frontier page explicitly mentions governance, repeatable production patterns, built-in monitoring, and detailed logs for clear traceability and accountability. The March 2026 Promptfoo acquisition announcement ties OpenAI to accelerated agentic security testing, evaluation, governance, and accountability capabilities over time. Separately, the compliance platform logs authenticated requests for security and compliance, which is directly relevant to traceability. Those signals together are stronger than merely adequate, but absent an external category-defining benchmark, 4 is the right ceiling and fit.",
+        "evidence": "OpenAI Frontier says customers can govern and run agents in production with repeatable patterns plus detailed logs for traceability and accountability. OpenAI announced in March 2026 that it would acquire Promptfoo to accelerate agentic security testing, evaluation, governance, and accountability in OpenAI Frontier. OpenAI's Compliance Platform for Enterprise and Edu customers logs authenticated requests for security and compliance purposes.",
         "sources": [
+          "https://openai.com/business/frontier/",
           "https://openai.com/index/openai-to-acquire-promptfoo/",
-          "https://developers.openai.com/api/docs/guides/your-data",
-          "https://openai.com/business-data/"
+          "https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1672,44 +1679,47 @@
       },
       {
         "category": "Process Intelligence",
-        "score": 1,
-        "rationale": "The research did not surface credible evidence that OpenAI offers a process mining or process intelligence platform. OpenAI may support reasoning over workflows, but that is not the same as productized process intelligence, so this topic scores as not supported.",
-        "reasoning": "I checked general process-intelligence-oriented searches and narrower feature evidence, and the results that surfaced were about model intelligence, token efficiency, and coding assistance rather than process mining, conformance checking, event-log analysis, or variant analysis. The available first-party pages focus on model capability, not discovery of enterprise processes. Because this topic has a real analyst lineage around process mining platforms and the search results did not surface any OpenAI-native offering in that space, the most evidence-based conclusion is a 1. This is a confident absence judgment rather than merely thin documentation because the narrower feature-level search still failed to reveal a credible process intelligence product.",
-        "evidence": "The surfaced OpenAI results for this topic focused on model intelligence and coding capability rather than process mining or conformance checking. No first-party OpenAI result in the search set described event-log mining, process discovery, variant analysis, or conformance analysis. The search results did not surface analyst recognition or product pages placing OpenAI in the process mining platform market.",
+        "score": 2,
+        "rationale": "Public evidence for OpenAI on process intelligence is thin and indirect, focusing more on deployment into workflows than on native process mining, conformance checking, or task mining. That supports an emerging/basic score rather than a credible full-featured process intelligence platform assessment.",
+        "reasoning": "The best first-party signal is OpenAI's Deployment Company announcement, which says teams will help customers rethink operations, processes, and workflows. That is strategically relevant, but it is not the same thing as offering native process mining or process intelligence tooling. The broader search results surfaced research and policy material rather than product evidence for mining, simulation, conformance, or task capture. Since the capability appears adjacent rather than direct, OpenAI lands at 2 here.",
+        "evidence": "OpenAI's Deployment Company announcement says field deployment engineers will help organizations rethink critical operations, processes, and workflows. The available result set did not surface first-party OpenAI product claims for process mining, task mining, conformance checking, or process simulation. Other surfaced OpenAI materials under this topic were research or policy oriented rather than product evidence for process intelligence.",
         "sources": [
-          "https://openai.com/index/introducing-gpt-5-4/",
-          "https://openai.com/index/gpt-5-6/"
+          "https://openai.com/index/openai-launches-the-deployment-company/",
+          "https://openai.com/research/",
+          "https://openai.com/index/industrial-policy-for-the-intelligence-age/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "low",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Licensing & TCO",
-        "score": 2,
-        "rationale": "OpenAI's licensing and TCO posture appears relatively immature from a transparency standpoint based on the search results, with terms pages visible but little clear first-party pricing evidence surfaced in this session. That supports an emerging/basic score rather than a stronger one.",
-        "reasoning": "The strongest first-party result available here is OpenAI's January 2026 terms of use page, which notes that business terms govern ChatGPT Enterprise, APIs, and other services for businesses and developers. That confirms formal commercial packaging, but the search results did not surface a clear first-party pricing page or transparent TCO tooling that I could cite under the source rules. Most other surfaced results were third-party pricing commentary or procurement-style material, which are disallowed or low quality for this workflow. Given that source coverage on concrete licensing structure is limited and pricing transparency appears weaker than best practice, 2 is the safest evidence-based score.",
-        "evidence": "OpenAI's January 2026 terms of use say business terms govern ChatGPT Enterprise, APIs, and other services for businesses and developers. The search results in this session did not surface a strong first-party OpenAI pricing page suitable for citation under Licensing & TCO. Most pricing-related results surfaced were third-party commentary rather than first-party transparent packaging evidence.",
+        "score": 3,
+        "rationale": "OpenAI has clear commercial packaging and contractual structure, but the public evidence surfaced here is stronger on plans, terms, and service agreement boundaries than on transparent TCO optimization tools or packaging simplicity for enterprises. That makes the offer credible but not especially mature on this topic.",
+        "reasoning": "The ChatGPT pricing page provides an official pricing anchor, which is necessary for this topic and appropriately citable here. The January 2026 Terms of Use and Services Agreement give structure to which products and services the commercial terms cover, showing enterprise contractual maturity. However, the search results did not surface comparably detailed first-party TCO guidance, cost-management levers, or packaging calculators that would strengthen the case for a 4. On balance, OpenAI is adequate on licensing clarity but less fully developed on TCO transparency.",
+        "evidence": "OpenAI publishes an official ChatGPT plans and pricing page. The OpenAI Services Agreement, effective January 1, 2026, explicitly applies to APIs, ChatGPT Enterprise, and ChatGPT Business, showing formal enterprise commercial packaging. OpenAI's January 2026 Terms of Use establish a current contractual baseline for customers using ChatGPT and other OpenAI services.",
         "sources": [
-          "https://openai.com/policies/row-terms-of-use/",
-          "Publisher — Search results for OpenAI Licensing & TCO 2026 features capabilities surfaced mainly third-party pricing commentary rather than topic-specific first-party pricing detail"
+          "https://chatgpt.com/pricing/",
+          "https://openai.com/policies/services-agreement/",
+          "https://openai.com/policies/row-terms-of-use/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "low",
+        "confidence": "medium",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Industry applicability / business domain applicability",
         "score": 4,
-        "rationale": "OpenAI shows strong cross-industry applicability through enterprise offerings, healthcare-specific packaging, finance-oriented spreadsheet integrations, and broad business terms coverage. The score remains 4 because this no-MQ topic lacks evidence of uniquely unmatched, category-defining industry solution depth.",
-        "reasoning": "OpenAI's January 2026 enterprise privacy page introduces ChatGPT for Healthcare, a secure workspace for healthcare organizations and clinicians, which is a concrete verticalized solution signal. The March 2026 ChatGPT for Excel announcement adds financial data integrations and later Google Sheets support, pointing to strong business-domain applicability in knowledge work and analytics contexts. Release notes for ChatGPT Enterprise & Edu also show enterprise administrators can configure workspace model defaults, suggesting product adaptation for different organizational settings. That breadth supports a strong score, but the surfaced evidence is still more platform-and-use-case oriented than a deep catalog of named, industry-packaged solutions across many sectors, so 4 is more defensible than 5.",
-        "evidence": "OpenAI's January 2026 enterprise privacy page says ChatGPT for Healthcare is built for healthcare organizations and clinicians. The March 2026 ChatGPT for Excel announcement adds financial data integrations and later support for Google Sheets. ChatGPT Enterprise & Edu release notes say workspace owners and admins can configure the starting chat model and reasoning level.",
+        "rationale": "OpenAI demonstrates strong cross-industry applicability, with healthcare-specific privacy positioning and major enterprise/federal deployment partnerships across different operating contexts. The score remains 4 because this topic has no analyst category and the evidence is breadth-oriented rather than a dense catalog of packaged industry solutions.",
+        "reasoning": "The January 2026 enterprise privacy page specifically references ChatGPT for Healthcare as a secure workspace designed to support HIPAA compliance, giving a concrete vertical example rather than generic cross-industry rhetoric. Leidos and IBM both announced 2026 partnerships centered on operational deployments in federal and enterprise environments, which broadens the applicability signal. OpenAI's release notes also show continuing product evolution for plugins and workspace-connected experiences that can fit varied knowledge-work domains. That breadth is strong, but the evidence does not quite show the deeply packaged industry solution library associated with a best-in-class 5.",
+        "evidence": "OpenAI's enterprise privacy page says ChatGPT for Healthcare is a secure workspace designed to support HIPAA compliance. Leidos announced a January 2026 partnership with OpenAI to deploy AI in support of federal priorities and operations. IBM announced an August 2026 partnership with OpenAI to accelerate secure AI deployment across enterprise core operations. ChatGPT release notes mention plugins, account connections, and workspace permissions, supporting applicability across multiple business contexts.",
         "sources": [
           "https://openai.com/enterprise-privacy/",
-          "https://openai.com/index/chatgpt-for-excel/",
-          "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+          "https://investors.leidos.com/news-releases/news-release-details/leidos-openai-deploying-ai-transform-federal-operations/",
+          "https://newsroom.ibm.com/2026-08-13-ibm-partners-with-openai-to-accelerate-secure-ai-deployment-for-enterprises-across-core-operations",
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
         ],
         "evidenceType": "Paraphrase",
         "confidence": "high",
@@ -1718,32 +1728,33 @@
       },
       {
         "category": "Long-term value",
-        "score": 3,
-        "rationale": "OpenAI offers credible long-term value through continued product investment and broad business adoption signals, but the surfaced evidence also reflects platform volatility and evolving monetization choices. That mix supports a middle score.",
-        "reasoning": "The evidence shows OpenAI is continuously shipping and expanding product capabilities in 2025-2026, which is a positive sign for roadmap investment and ecosystem durability. At the same time, user-community results surfaced demand for more durable long-term collaboration features, suggesting that persistent workflow value and continuity are still evolving. OpenAI's ad-testing announcement also signals experimentation with monetization and platform economics, which may support sustainability but does not by itself prove strong long-term enterprise value capture. For a no-MQ topic, the combination of high investment and some workflow continuity uncertainty lands at 3.",
-        "evidence": "OpenAI continues to release new platform capabilities through 2025-2026, indicating sustained roadmap investment. A May 2026 community thread argues ChatGPT could fundamentally change long-term human collaboration with AI, highlighting user demand for deeper persistent value. OpenAI's February 2026 ad-testing announcement discusses capabilities offered over time, indicating active experimentation with long-run business models.",
+        "score": 4,
+        "rationale": "OpenAI presents a strong long-term value case through large ongoing investment, ecosystem expansion, and an explicit product principle that prioritizes trust and user experience over short-term engagement metrics. Under the no-MQ ceiling, the evidence supports strong durability but not an undisputed 5.",
+        "reasoning": "OpenAI's March 2026 funding announcement points to very large continued investment capacity for the next phase of AI, which matters for roadmap durability. Its January 2026 advertising/access statement says it does not optimize for time spent and instead prioritizes trust and user experience over revenue, indicating a long-horizon product stance. The Microsoft partnership update also signals continued strategic flexibility and major ecosystem backing. Those factors together support strong long-term value potential, but because this topic lacks a direct analyst market and the evidence is partly strategic rather than outcome-specific, 4 is the right score.",
+        "evidence": "OpenAI announced in March 2026 that it raised $122 billion to accelerate the next phase of AI. OpenAI's January 2026 advertising/access article says the company does not optimize for time spent in ChatGPT and prioritizes user trust and user experience over revenue. Microsoft's April 2026 blog described the next phase of the Microsoft-OpenAI partnership while giving both companies flexibility to pursue new opportunities.",
         "sources": [
-          "https://community.openai.com/t/chatgpt-as-a-long-term-collaborative-companion/1380980",
-          "https://openai.com/index/testing-ads-in-chatgpt/"
+          "https://openai.com/index/accelerating-the-next-phase-ai/",
+          "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
+          "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       },
       {
         "category": "Business adaptability / Agility",
-        "score": 3,
-        "rationale": "OpenAI is adaptable at the model and feature layer, but the search evidence is lighter on enterprise-grade configurability and change-management depth as a business platform. That supports an adequate score.",
-        "reasoning": "Across the 2026 product results, OpenAI shows a pattern of frequent model releases and feature iteration, which is a real agility strength. However, the search results for this specific topic did not surface strong first-party documentation on low-code business reconfiguration, structured workflow adaptation, or admin tools specifically aimed at rapid organizational process change. This matters because business agility is broader than raw model velocity. In the absence of deeper evidence on configurable enterprise change mechanisms, 3 is the most balanced score.",
-        "evidence": "OpenAI released multiple significant model and product updates in 2026, showing rapid feature and capability iteration. The surfaced results for this topic were more about OpenAI's general adaptive pace than about productized enterprise configurability. No strong first-party evidence in this session showed a low-code or business-rule-oriented agility layer comparable to dedicated enterprise application platforms.",
+        "score": 4,
+        "rationale": "OpenAI appears strong on adaptability because it ships frequent product changes, supports extensibility through apps/plugins and agent patterns, and is investing in deployment teams that rework customer workflows. It is not a 5 because the evidence does not show the depth of configurable low-code business change tooling associated with category-leading agility platforms.",
+        "reasoning": "ChatGPT release notes show a rapid release cadence across product surfaces, which is a practical indicator of agility. The app security whitepaper and release-note references to plugins/account connections show that the product can adapt to existing work contexts rather than remaining a standalone chat interface. OpenAI's Deployment Company announcement goes a step further by saying engineers will work with frontline and technology teams to rethink critical workflows and operations. That combination supports a strong 4, but the public evidence still emphasizes AI adaptability more than full business-process configurability.",
+        "evidence": "OpenAI's ChatGPT release notes show frequent product changes and feature rollouts across platforms. OpenAI's app security whitepaper says apps use OAuth 2.1 flows and enterprise-oriented controls, supporting extensibility into enterprise environments. OpenAI's Deployment Company announcement says deployment engineers will work with leaders and frontline teams to rethink critical operations, processes, and workflows.",
         "sources": [
-          "https://openai.com/index/introducing-gpt-5-4/",
-          "https://openai.com/index/introducing-gpt-5-5/",
-          "https://openai.com/index/gpt-5-6/"
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf",
+          "https://openai.com/index/openai-launches-the-deployment-company/"
         ],
         "evidenceType": "Paraphrase",
-        "confidence": "medium",
+        "confidence": "high",
         "notes": "",
         "questions": ""
       }
